@@ -1,0 +1,1491 @@
+id_hotel,nama,lokasi,aktual,prediksi,set,peluang_rating_tinggi,skor
+1,ARTOTEL Haniman Ubud,Ubud,2493180.0,1283926.0,latih,0.89,50.0
+2,Abipraya Ubud,Ubud,886163.0,971353.0,latih,0.6914,62.0
+3,Adiwana Svarga Loka - A Retreat Resort,Ubud,1274846.0,1302025.0,latih,0.7754,63.0
+4,Adyatma Ubud,Ubud,1533600.0,989103.0,latih,0.7688,48.0
+5,Aksara Ubud,Ubud,1092208.0,1313273.0,latih,0.6726,65.0
+6,Alamdini Resort Ubud,Ubud,1118880.0,1261294.0,latih,0.8063,69.0
+7,Amantra Ubud,Ubud,677455.0,796147.0,latih,0.5297,57.0
+9,Amori Villas,Ubud,4445233.0,2406580.0,latih,0.9485,54.0
+10,AnandaDara Ubud Resort & Spa,Ubud,1823439.0,1734900.0,latih,0.891,66.0
+11,Anhera Suite Ubud,Ubud,2336400.0,2085713.0,uji,0.8843,63.0
+12,Anumana De Suite,Ubud,2922776.0,1791746.0,latih,0.9265,55.0
+13,Anumana Ubud Hotel,Ubud,2477053.0,2129033.0,latih,0.9244,65.0
+14,Anumana Village Ubud,Ubud,1521561.0,1704048.0,latih,0.8729,72.0
+15,Argasoka Ubud - Ubud City Center,Ubud,324000.0,831984.0,latih,0.1923,58.0
+16,Arimba at Bisma,Ubud,677280.0,996195.0,latih,0.6331,71.0
+17,Artini 2 Cottage Ubud,Ubud,1732687.0,925494.0,latih,0.8421,48.0
+18,Artini Bisma Ubud Hotel,Ubud,2667670.0,926433.0,latih,0.9162,48.0
+19,Artropeace Ubud Retreat & Villas,Ubud,2586457.0,1894185.0,latih,0.8656,56.0
+20,Arya Arkananta Resort & Spa,Ubud,1620873.0,1750334.0,latih,0.8508,70.0
+21,Arya Villas Ubud,Ubud,1879733.0,1757890.0,latih,0.8617,64.0
+22,As I Am Ubud Retreat,Ubud,1144800.0,1114917.0,latih,0.8132,63.0
+23,Askara Guest House & Hostel,Ubud,500175.0,1008332.0,latih,0.5336,73.0
+24,Atelier Ubud Art Lofts,Ubud,1050000.0,963650.0,latih,0.691,55.0
+25,Awatara Boutique Resort Ubud,Ubud,1564000.0,1225793.0,latih,0.7823,54.0
+26,B Saya Villas,Ubud,1105000.0,2353812.0,latih,0.724,83.0
+27,BELALU Bali Boutique & SPA experience,Ubud,10062411.0,5020247.0,latih,0.9913,54.0
+28,Bakung Ubud Resort and Villa,Ubud,494444.0,736053.0,latih,0.2985,54.0
+29,Bali Sila Bisma,Ubud,1543950.0,949551.0,uji,0.8368,50.0
+30,Bali View Ubud Hotel,Ubud,657558.0,1550415.0,latih,0.5474,75.0
+31,Bamboo Asri Ubud,Ubud,3882083.0,2932276.0,latih,0.9344,61.0
+32,Banana Home Stay Ubud,Ubud,200000.0,838220.0,uji,0.3115,65.0
+33,Barong Bali Villa with Floating Breakfast,Ubud,1094400.0,912125.0,latih,0.6058,47.0
+34,Bejraee Kumar Guest House Ubud,Ubud,352005.0,479689.0,latih,0.2681,49.0
+35,Belvilla Chaitanya Niketan,Ubud,794181.0,675586.0,uji,0.4058,38.0
+36,Belvilla Nirvana Near Monkey ForestNearCampuhan Ridge Walk,Ubud,1936391.0,253967.0,latih,0.7027,35.0
+37,Belvilla Padma Legian Resort Near Monkey ForestNearUbud Palace,Ubud,876572.0,411770.0,latih,0.5889,34.0
+38,Belvilla Ratna Resort Ubud PalaceNearUbud Palace,Ubud,472826.0,584495.0,latih,0.2303,44.0
+39,Belvilla Y Resort Near Central Ubud,Ubud,584381.0,568449.0,latih,0.439,45.0
+40,Belvilla near Manuaba Waterfall formerly The Puriana Mantun,Ubud,985401.0,539431.0,latih,0.4851,31.0
+42,Bhuwana Ubud Hotel and Farm,Ubud,1429684.0,941108.0,latih,0.6875,44.0
+43,Big Dragon Villas Ubud,Ubud,1275000.0,1116002.0,uji,0.6997,54.0
+44,Bije Boutique & Gallery,Ubud,1060370.0,1270806.0,latih,0.703,67.0
+45,Bije Suite Villa Ubud,Ubud,787370.0,1206722.0,latih,0.6567,73.0
+46,Bisma Eight Ubud,Ubud,7017601.0,2269662.0,latih,0.9851,51.0
+47,Biyukukung Suite & Spa,Ubud,937500.0,1066190.0,latih,0.7114,65.0
+48,Bliss Ubud Spa Resort,Ubud,1744400.0,1396796.0,latih,0.8949,61.0
+49,Brata Cottage Ubud,Ubud,2698988.0,900851.0,uji,0.9359,48.0
+50,Brata Inn Ubud,Ubud,798988.0,512126.0,latih,0.7591,47.0
+51,Bubu Suite by Prasi,Ubud,1069200.0,1067602.0,uji,0.7561,61.0
+52,Bucu View Resort,Ubud,2723760.0,1325734.0,latih,0.9357,51.0
+53,Bumi Kinar Heritage,Ubud,2245084.0,2676628.0,latih,0.8435,73.0
+54,Bumi Muwa Ubud Katiklantang,Ubud,1524239.0,921044.0,latih,0.786,48.0
+55,Cahaya Indah Villas - Adults Only,Ubud,3038784.0,3332145.0,latih,0.9291,74.0
+56,"Calma Ubud Suite & Villas - Rice Fields View, Infinity Pool !",Ubud,1556264.0,1358989.0,latih,0.8589,62.0
+57,Canvas Escape Resort,Ubud,625909.0,1023381.0,uji,0.5227,68.0
+58,Casa Art Ubud,Ubud,760000.0,1181541.0,latih,0.6011,71.0
+59,Casa Dewa Suite Villa Ubud,Ubud,796211.0,1246384.0,latih,0.489,65.0
+60,Casa Veranda Ubud,Ubud,2450706.0,2980255.0,latih,0.7602,70.0
+61,Catra Wellness Hotel Ubud,Ubud,550000.0,599075.0,latih,0.5803,56.0
+62,Cendana Resort & Spa Ubud by Mahaputra,Ubud,804100.0,1062401.0,latih,0.6607,68.0
+63,Chakra Living Ubud,Ubud,2880000.0,1192379.0,uji,0.9631,51.0
+64,Champlung Sari Hotel and Spa Ubud,Ubud,719100.0,971375.0,latih,0.6278,67.0
+65,Champlung Sari Villa & Spa Ubud,Ubud,2384847.0,3576105.0,latih,0.8459,82.0
+66,Clan Living - The Founder Ubud,Ubud,899999.0,930140.0,latih,0.7917,65.0
+67,Dauh Nyuh,Ubud,855000.0,1413202.0,latih,0.5778,71.0
+68,Dede Cottage Ubud,Ubud,326430.0,411182.0,latih,0.2995,48.0
+69,Deswa inn,Ubud,360000.0,750797.0,latih,0.3479,64.0
+71,Dinara Ubud,Ubud,1893007.0,1401640.0,latih,0.8534,56.0
+72,EC House Ubud,Ubud,2268000.0,821560.0,latih,0.8759,46.0
+73,Element by Marriott Bali Ubud,Ubud,2153800.0,1953286.0,latih,0.9245,66.0
+74,Emana Akatara,Ubud,1993020.0,1616642.0,latih,0.7958,56.0
+77,Firefly Eco Lodge,Ubud,324000.0,926232.0,latih,0.1972,59.0
+78,"Fivelements Retreat Bali, Ubud",Ubud,8050001.0,2324191.0,latih,0.9908,51.0
+79,Flamboyant Villa Ubud,Ubud,820787.0,998249.0,latih,0.6443,64.0
+80,GRIYA KCB VILLA,Ubud,810000.0,742153.0,latih,0.6116,51.0
+81,Gayatri,Ubud,2000000.0,1060109.0,latih,0.9369,53.0
+82,Gayatri Retreat Ubud,Ubud,900900.0,1242316.0,latih,0.6611,70.0
+83,Gerindem Cottages,Ubud,1075250.0,973262.0,latih,0.7045,55.0
+84,Gita Maha Ubud Hotel by Mahaputra,Ubud,585225.0,976836.0,uji,0.4701,66.0
+85,Goya Courtyard Ubud,Ubud,1057319.0,917075.0,latih,0.5633,47.0
+88,"Grand Sehati & Spa, Ubud",Ubud,1741500.0,1172315.0,latih,0.9197,56.0
+89,Green Field Hotel and Restaurant,Ubud,1412187.0,1267094.0,latih,0.7822,59.0
+90,Green Flow Villa 03 - Romantic Hideaway,Ubud,3024000.0,1027164.0,latih,0.892,46.0
+92,Green Lander Ubud,Ubud,5180817.0,4346133.0,latih,0.9498,65.0
+93,Greha Natha Villa Ubud by Mahaputra,Ubud,656100.0,1113060.0,uji,0.4451,65.0
+94,Grey House Monkey Forest,Ubud,450000.0,621709.0,latih,0.4915,61.0
+95,Gunung An Retreat,Ubud,780001.0,1323823.0,latih,0.5868,72.0
+96,Gusde House Villas,Ubud,1641600.0,1390535.0,latih,0.8605,61.0
+97,Gyanesh Villa,Ubud,1589572.0,2306019.0,latih,0.8046,79.0
+98,Gynandha Ubud Cottage,Ubud,1345500.0,1005994.0,latih,0.8493,56.0
+99,Harmony Heaven Ubud by The Travel Ubud Bali,Ubud,960450.0,689798.0,latih,0.5848,42.0
+100,Harum Sari Retreat Centre,Ubud,990000.0,1001525.0,latih,0.6432,56.0
+101,Hening suites Ubud,Ubud,1325455.0,784069.0,latih,0.7045,43.0
+102,Hidden Padma Retreat,Ubud,550184.0,990336.0,latih,0.4068,64.0
+103,"Hiliwatu, Bali Ubud, a Tribute Portfolio Resort",Ubud,7865000.0,2146571.0,latih,0.9751,50.0
+104,Hotel Eden Ubud,Ubud,4189500.0,1922352.0,uji,0.8974,49.0
+105,Hotel Puriartha Ubud,Ubud,577778.0,667392.0,uji,0.5015,55.0
+106,Huts Rock Ubud,Ubud,534979.0,1061584.0,latih,0.3416,63.0
+107,Inara Alas Harum,Ubud,2620160.0,2086492.0,latih,0.9136,61.0
+108,Jungle Retreat by Kupu Kupu Barong,Ubud,1440000.0,1381599.0,latih,0.6907,57.0
+109,Juwuk Manis,Ubud,760320.0,1096860.0,latih,0.689,73.0
+110,Kahayana Suites Ubud,Ubud,917910.0,1197588.0,latih,0.6116,65.0
+111,Kailash Suites Ubud,Ubud,770355.0,1030807.0,latih,0.5556,63.0
+112,Kaki Uma Villa,Ubud,2401200.0,3294398.0,uji,0.8662,80.0
+113,Kampoeng Joglo Abangan Ubud,Ubud,577125.0,1271908.0,uji,0.3801,66.0
+114,Kano Sari Ubud Villas,Ubud,3061800.0,1741187.0,latih,0.9454,54.0
+115,Karang Lila Bhuana Ubud,Ubud,1354500.0,1410574.0,uji,0.7792,64.0
+116,Kastara Resort,Ubud,6025515.0,1874121.0,latih,0.9811,50.0
+117,Kayun Retreat Mas Suite,Ubud,2019600.0,1048208.0,latih,0.7364,43.0
+118,Kebun Indah Ubud,Ubud,2828031.0,958820.0,latih,0.9315,48.0
+119,Keliki Luxury Lodge,Ubud,4655000.0,3455711.0,latih,0.9511,61.0
+120,Ketut's Place Cottage Ubud,Ubud,765000.0,1136637.0,uji,0.7216,75.0
+122,Kiskenda Cottages & Restaurant,Ubud,882057.0,1241367.0,uji,0.743,75.0
+124,Korurua Dijiwa Ubud,Ubud,1843488.0,1455357.0,uji,0.8617,59.0
+125,Kubera Villa Kemenuh by Prasi,Ubud,688500.0,783076.0,latih,0.5156,55.0
+126,Kubu Kirana,Ubud,946111.0,1065133.0,latih,0.7522,67.0
+127,Kudesa Bali,Ubud,374850.0,1053260.0,latih,0.3119,65.0
+128,Labak River Hotel by EPS,Ubud,810000.0,1134791.0,latih,0.6653,71.0
+129,Lembah Sentosa,Ubud,700000.0,743342.0,latih,0.6037,57.0
+130,Lili Cottage Ubud,Ubud,487350.0,783509.0,latih,0.6732,75.0
+131,Living Ubud,Ubud,567000.0,965812.0,uji,0.3393,60.0
+132,Lula Boutique by The Studios Ubud Adult Only,Ubud,801900.0,1031771.0,uji,0.344,51.0
+133,Lumbung Sari Ubud Hotel,Ubud,1028075.0,893814.0,uji,0.692,53.0
+134,Lumina Sanctuary,Ubud,3748322.0,3042189.0,latih,0.9547,64.0
+135,MATHIS Retreat Ubud,Ubud,3213309.0,1360826.0,uji,0.9285,50.0
+136,MJ House,Ubud,712800.0,739770.0,latih,0.64,57.0
+137,Made Punia's Hidden Jungle Ubud,Ubud,765000.0,897415.0,latih,0.4771,55.0
+138,Mahadana Ubud,Ubud,2405160.0,955089.0,latih,0.8915,47.0
+139,Mamora Ubud Villas,Ubud,653225.0,663334.0,latih,0.7199,60.0
+140,Mana Earthly Paradise,Ubud,1952384.0,1026771.0,latih,0.9321,52.0
+141,Manah Shanti Suites by GenuineHost,Ubud,1238783.0,940533.0,latih,0.6918,49.0
+142,Mandalore Villas Ubud - Adults Only,Ubud,2403673.0,3717464.0,latih,0.8796,85.0
+143,Manyi Village Ubud,Ubud,729600.0,1358665.0,latih,0.6066,75.0
+144,Matahari Lumbung Resort,Ubud,1088143.0,1411045.0,latih,0.6515,67.0
+145,Merak Village by Prasi,Ubud,907736.0,1144338.0,latih,0.6837,68.0
+146,Meruhdani Boutique Hotel Ubud,Ubud,1064606.0,1321918.0,uji,0.7521,71.0
+147,Murni's Houses & Spa,Ubud,1276143.0,1527298.0,latih,0.8408,74.0
+148,NAVA Ubud Villas,Ubud,2803950.0,2167620.0,latih,0.9002,60.0
+149,Naata Villas Ubud,Ubud,608580.0,789717.0,latih,0.4982,59.0
+150,Nagasari Bloom Ubud,Ubud,612000.0,1378143.0,latih,0.4577,70.0
+151,Nata Ubud,Ubud,896427.0,858517.0,latih,0.6848,56.0
+152,Nawa Sakti Resort,Ubud,444690.0,1148009.0,latih,0.3519,66.0
+153,Nick's Pension,Ubud,823360.0,960858.0,latih,0.6362,62.0
+154,Niki House Ubud Bali,Ubud,314218.0,417257.0,latih,0.2439,48.0
+155,Nivaluma,Ubud,375476.0,886605.0,uji,0.2431,60.0
+156,Om Ham Retreat and Resort,Ubud,844231.0,1593908.0,latih,0.7812,84.0
+157,Om Wellness Resort,Ubud,684684.0,1089139.0,latih,0.4748,65.0
+158,Oma Ubud,Ubud,885063.0,919590.0,latih,0.6696,59.0
+159,Outpost Ubud Nyuh Kuning,Ubud,1040114.0,866976.0,latih,0.7355,54.0
+160,Outpost Ubud Penestanan,Ubud,1396683.0,1219533.0,uji,0.7956,58.0
+161,PB Pondok Gandalangu Suite Villas Ubud Bali,Ubud,1087500.0,1353285.0,uji,0.6684,67.0
+162,Paisa Ubud,Ubud,536085.0,964597.0,latih,0.472,67.0
+163,Paon Desa Ubud,Ubud,958165.0,1113494.0,latih,0.6978,65.0
+164,Pertiwi Bisma 1,Ubud,1965600.0,1243220.0,latih,0.8804,53.0
+165,Pertiwi Bisma Ubud,Ubud,720000.0,1032880.0,latih,0.6308,70.0
+166,"Pitu, a Bongkasa Kutaraga Village Escape",Ubud,1474200.0,1399101.0,uji,0.6979,57.0
+167,Plataran Ubud Hotel & Spa,Ubud,3088800.0,2162722.0,latih,0.9258,58.0
+168,Poka Ubud Hidden Paradise & Spa by EPS,Ubud,2333760.0,2204587.0,latih,0.8806,66.0
+169,Pondok Massas Ubud,Ubud,573091.0,1057843.0,latih,0.4831,69.0
+170,Pondok Naples Ubud,Ubud,701865.0,1008276.0,latih,0.3901,58.0
+171,Pondok Wana Ubud,Ubud,424150.0,965500.0,latih,0.5667,76.0
+172,Pondok Wisata Amerta Semaya Agung,Ubud,750295.0,895373.0,latih,0.5832,61.0
+173,Pondok loji villa,Ubud,1417500.0,1242870.0,latih,0.6678,52.0
+174,Portobello Villa Ubud,Ubud,2358634.0,3660207.0,latih,0.8676,84.0
+175,Pulu Sari Suite Ubud,Ubud,690200.0,1018092.0,uji,0.5729,68.0
+176,Purana Suite Ubud,Ubud,1800000.0,1543330.0,latih,0.9094,64.0
+177,Puri Andong Villa,Ubud,1029333.0,1058220.0,latih,0.7339,62.0
+178,Puri Kantor Legacy - Heritage Palace,Ubud,2604604.0,847685.0,latih,0.9399,49.0
+179,Puri Kasih Gottlieb,Ubud,1309000.0,1405991.0,latih,0.8377,69.0
+180,Puri Mandala Kaleran,Ubud,222364.0,404533.0,latih,0.1968,54.0
+181,Puri Padma Hotel,Ubud,737100.0,1066583.0,uji,0.5272,65.0
+182,Puri Pudak Pondong Sari Villa,Ubud,408204.0,989653.0,latih,0.2464,60.0
+183,Puri Saraswati Dijiwa Ubud,Ubud,2611211.0,1455985.0,latih,0.9208,53.0
+184,Rahayu Bisma Ubud,Ubud,850050.0,1096692.0,latih,0.6409,66.0
+185,Rahayu Hanoman Ubud,Ubud,506250.0,833347.0,latih,0.3934,62.0
+186,Rana Suite,Ubud,773500.0,1133618.0,latih,0.5617,67.0
+187,RedDoorz at Pondok Kampung Harmony Ubud,Ubud,222490.0,441173.0,latih,0.17,54.0
+188,Renjana Boutique Villas Ubud by Premier Hospitality Asia,Ubud,6107270.0,1166792.0,latih,0.938,47.0
+190,River Sakti Ubud by Prasi,Ubud,1147500.0,942644.0,latih,0.7987,57.0
+191,Riviera Boutique Hotel Ubud - Prime Location,Ubud,1260000.0,866501.0,latih,0.8322,53.0
+192,Rudra Sahashrara Bali - Ayurvedic - Health and Wellness Resort,Ubud,2128091.0,1352711.0,uji,0.8368,51.0
+193,Sabana Bliss,Ubud,2772000.0,1484773.0,latih,0.8995,51.0
+194,Sagitarius Inn,Ubud,339624.0,752632.0,latih,0.2334,59.0
+195,Samhita Garden Ubud,Ubud,3250000.0,1054438.0,uji,0.9653,50.0
+196,Sampara Ubud with Mindrum Group,Ubud,782460.0,854940.0,latih,0.6726,61.0
+197,Sanubari Ubud,Ubud,922500.0,854249.0,latih,0.7176,57.0
+198,Sapodilla Ubud,Ubud,1824000.0,1545885.0,latih,0.8765,61.0
+199,Saraswati Ubud,Ubud,1056400.0,1172138.0,latih,0.7214,64.0
+200,Saren Indah Hotel,Ubud,688000.0,1149737.0,latih,0.6194,73.0
+201,Sari Villa Ubud,Ubud,689520.0,953619.0,latih,0.5374,64.0
+202,Sarva Ubud Villas & Spa,Ubud,5001750.0,5094717.0,latih,0.8993,69.0
+203,Seken Cottages Ubud,Ubud,403247.0,900463.0,latih,0.3916,67.0
+204,SenS Hotel and Spa,Ubud,1060544.0,1612203.0,uji,0.6969,75.0
+205,Serenity Villa & Spa,Ubud,700000.0,1272998.0,latih,0.3722,63.0
+206,Shankara D'Uma,Ubud,1296000.0,3325668.0,latih,0.5154,74.0
+207,Soka Suarsena Monkey Forest,Ubud,258720.0,724962.0,latih,0.1737,58.0
+208,Soulstar Villa Ubud,Ubud,1480275.0,998794.0,latih,0.6707,44.0
+209,Sri Aksata Ubud Resort,Ubud,684000.0,996792.0,latih,0.5443,66.0
+210,"Sri Ratih Cottages, CHSE Certified",Ubud,1666984.0,1714247.0,latih,0.9033,70.0
+211,Sridewi Villas Ubud,Ubud,900000.0,1104867.0,latih,0.7142,68.0
+212,Suara Alam Suite Ubud by Ini Vie Hospitality,Ubud,2461706.0,1366313.0,uji,0.8974,52.0
+214,Sujiwa Ubud Hotel & Villa,Ubud,631800.0,1225832.0,latih,0.4962,70.0
+215,Sundhara View Ubud,Ubud,585000.0,969522.0,latih,0.4521,65.0
+216,Sunset Villas Bungalow Ubud,Ubud,774563.0,841364.0,uji,0.4363,49.0
+217,Sunshine dijoglo villa,Ubud,765000.0,2114125.0,uji,0.5633,77.0
+218,Suralaya Villas,Ubud,2025000.0,3527947.0,latih,0.8323,85.0
+219,Suwar Bungalows,Ubud,250000.0,600655.0,latih,0.3328,65.0
+220,Svarga Bebek Villas,Ubud,2193694.0,1562687.0,latih,0.897,57.0
+221,Swahita Ubud,Ubud,1300000.0,1057339.0,latih,0.8378,58.0
+222,Taman Amartha Hotel,Ubud,1331345.0,1513596.0,uji,0.8755,73.0
+223,Taman Rahasia Tropical Sanctuary and Spa,Ubud,900000.0,1004785.0,latih,0.6922,63.0
+224,Taru Sebatu Villa,Ubud,1204350.0,4210291.0,latih,0.5589,78.0
+225,Tattva Ubud Retreat & Wellness,Ubud,1425000.0,1639237.0,latih,0.7563,68.0
+226,Tegal Sari Accommodation Ubud,Ubud,1019480.0,1437313.0,latih,0.6489,70.0
+227,Telaga Inn Ubud,Ubud,378000.0,1005574.0,latih,0.1838,58.0
+228,Tenggala Villa Ubud by Mahaputra,Ubud,2349000.0,2340346.0,latih,0.8532,66.0
+229,Tetirah Boutique Hotel,Ubud,1399410.0,1364134.0,latih,0.7999,63.0
+230,The Allure Ubud Villas & Spa crafted by freshWater Asia,Ubud,1632510.0,1389663.0,latih,0.7951,58.0
+231,The Artini Dijiwa Ubud,Ubud,2331420.0,1600695.0,latih,0.9272,58.0
+232,The CIVYT,Ubud,1078000.0,837381.0,latih,0.8009,55.0
+233,The Calm Ubud - 1BR Romance Villa with Rice Field View,Ubud,1200000.0,1543518.0,uji,0.7727,73.0
+235,The Craft Hotel Ubud,Ubud,3329836.0,1491188.0,uji,0.9143,50.0
+236,The Gantari Ubud Hotel & Villa,Ubud,1606500.0,875563.0,latih,0.7559,44.0
+237,The Hidden Paradise Ubud - CHSE Certified,Ubud,1999598.0,1701411.0,latih,0.88,62.0
+238,The Iyang Ubud,Ubud,922500.0,851119.0,latih,0.6071,51.0
+239,The Kalyana Ubud Resort,Ubud,1640820.0,1403436.0,latih,0.8504,61.0
+240,The Kanndra Villa Ubud,Ubud,1993992.0,1296329.0,latih,0.7654,48.0
+241,The Kayuan Lumbur Resort Ubud,Ubud,2236248.0,1334304.0,uji,0.8802,52.0
+242,The Kemilau Ubud,Ubud,5439744.0,1432773.0,latih,0.9589,49.0
+243,The Moonci,Ubud,464738.0,1373203.0,uji,0.2866,64.0
+244,The Mudru Resort by GenuineHost,Ubud,1061288.0,1089301.0,latih,0.6783,59.0
+245,The Pari Sudha,Ubud,649999.0,955254.0,latih,0.5193,65.0
+246,The Peacock Inn,Ubud,1286063.0,851049.0,latih,0.779,49.0
+247,The Peacock Room Ubud,Ubud,600000.0,710344.0,latih,0.5216,57.0
+248,The Pesaren Ubud,Ubud,1127124.0,1372074.0,latih,0.7345,69.0
+249,The Rimba Villa - 1 Bedroom Private Villa Ubud by Serenity Property,Ubud,2376000.0,925114.0,latih,0.8167,43.0
+250,The Santa Ubud Resort,Ubud,690391.0,1230466.0,latih,0.4552,66.0
+251,The Shanti Graha Villas,Ubud,1500000.0,3038100.0,latih,0.8243,87.0
+252,The Suarsena Escape,Ubud,1353750.0,1052480.0,uji,0.9123,61.0
+253,The Valerian Villa Ubud,Ubud,2868750.0,1487763.0,uji,0.9425,53.0
+254,The Vinaya Boutique Hotel,Ubud,1863000.0,941609.0,latih,0.8577,48.0
+255,"The Westin Resort & Spa Ubud, Bali",Ubud,4840000.0,2394863.0,uji,0.9822,54.0
+256,Tiara Guest House Ubud,Ubud,1216720.0,871848.0,uji,0.5497,40.0
+257,Titik Dua Ubud,Ubud,2883000.0,1353024.0,latih,0.9253,50.0
+259,Tropical Kasbah Ubud City Center,Ubud,3520000.0,2678217.0,latih,0.9357,61.0
+260,Tropical Kasbah Ubud Surroundings,Ubud,540000.0,902836.0,latih,0.5032,68.0
+261,Tropical Space,Ubud,590596.0,1112645.0,latih,0.3977,65.0
+262,"Ubad Stay, Ubud",Ubud,390364.0,1124256.0,latih,0.3591,67.0
+263,Ubud Diary Villa,Ubud,934691.0,735741.0,uji,0.5915,45.0
+264,Ubud Hidden Villa Yone village,Ubud,1275750.0,1240416.0,latih,0.8092,63.0
+265,Ubud Inn Cottage by Prasi,Ubud,863940.0,1163299.0,latih,0.69,70.0
+266,Ubud Paras Ayu Villa,Ubud,1485000.0,1628322.0,uji,0.7128,63.0
+267,Ubud Raya Boutique Hotel,Ubud,787950.0,1673450.0,latih,0.6463,79.0
+268,Ubud Sensasi Bungalow,Ubud,275500.0,655763.0,latih,0.3002,63.0
+269,Ubud Shanti Rice Field House By Supala,Ubud,897858.0,943744.0,uji,0.7046,61.0
+270,Ubud Tropical Garden,Ubud,892500.0,821582.0,latih,0.7101,56.0
+271,Ubud Tropical Garden 2,Ubud,446250.0,933592.0,latih,0.3521,64.0
+272,Ubud Village Hotel,Ubud,1929203.0,1400303.0,latih,0.9143,59.0
+273,Uma Dana Ubud,Ubud,765853.0,863688.0,uji,0.5038,54.0
+274,Uma Kalai,Ubud,7458750.0,2134886.0,latih,0.9748,50.0
+278,Umah Tirta Estate,Ubud,1500000.0,1026472.0,latih,0.8698,54.0
+279,Umahan Ubud,Ubud,1232500.0,915271.0,latih,0.7573,52.0
+280,Unagi Mas Villa by Emana,Ubud,3187296.0,3413775.0,latih,0.916,73.0
+281,Vije Boutique Resort & Spa,Ubud,2720413.0,1114235.0,latih,0.8914,48.0
+282,Villa Cella Bella Ubud,Ubud,8942667.0,1462290.0,latih,0.9863,50.0
+284,Villa Mama 1 Ubud - Villa Pool View Ubud by Serenity Property,Ubud,1111500.0,924225.0,latih,0.6262,48.0
+285,Villa Mandi Resort & spa,Ubud,296617.0,881011.0,latih,0.1579,57.0
+287,Villa Sabandari,Ubud,3625000.0,1470646.0,latih,0.9641,51.0
+288,Villa Silas Boutique Hotel & Spa Ubud,Ubud,912551.0,1351191.0,latih,0.5524,67.0
+289,Villa Sonia Bisma,Ubud,548416.0,867825.0,latih,0.5377,68.0
+290,Villa Tamaro Bali,Ubud,3599100.0,1012680.0,latih,0.932,48.0
+291,Vimala Ubud Hotel,Ubud,351000.0,369988.0,uji,0.3204,42.0
+292,Wadari Retreat Villa Ubud,Ubud,1161216.0,1057240.0,latih,0.7081,56.0
+293,Wana Karsa Ubud Hotel,Ubud,1049458.0,778921.0,latih,0.6685,47.0
+294,Weda Cita Resort and Spa Ubud by Mahaputra,Ubud,2187000.0,1198405.0,latih,0.8795,51.0
+295,Yoga Sri Ubud Hotel & Spa,Ubud,689891.0,1158968.0,latih,0.4123,63.0
+296,Yulia Village Inn Ubud,Ubud,1275001.0,1025657.0,latih,0.7878,55.0
+297,d'Bulih Villa Ubud,Ubud,1072913.0,738403.0,latih,0.7399,48.0
+298,d'kamala by Prasi,Ubud,1306450.0,1021658.0,uji,0.7715,54.0
+299,20 Suites Umalas,Canggu,1477810.0,1155229.0,latih,0.7576,53.0
+300,Aahana Village Bali,Canggu,3292326.0,1294625.0,latih,0.9022,48.0
+301,Allende Canggu,Canggu,543919.0,654313.0,latih,0.2772,46.0
+302,Alsava Villa and Suites Canggu,Canggu,765000.0,1334812.0,latih,0.5586,71.0
+303,Amandaya Canggu,Canggu,1063702.0,970702.0,latih,0.8106,61.0
+304,Amankara Canggu,Canggu,1190178.0,1151184.0,latih,0.818,63.0
+305,AmantraNa Canggu,Canggu,950000.0,1062718.0,latih,0.6189,60.0
+306,Antana Hotel,Canggu,1451291.0,2001551.0,uji,0.754,74.0
+307,Apartment Kak Okoh,Canggu,571500.0,307585.0,latih,0.5412,33.0
+308,Aston Canggu Beach Resort,Canggu,1372628.0,1485388.0,uji,0.8042,67.0
+309,BLive Coliving Canggu,Canggu,701282.0,1530768.0,latih,0.4458,69.0
+310,Bali Invest Living,Canggu,569735.0,895377.0,latih,0.5044,66.0
+311,Belajar Bali Boutique Hotel and Retreat,Canggu,2784434.0,1152767.0,latih,0.9079,49.0
+312,BoHo Canggu,Canggu,861300.0,903757.0,latih,0.464,49.0
+313,Brown Feather Pererenan,Canggu,3190000.0,785921.0,latih,0.8424,43.0
+314,Canggu Bona Kubu by Kamara,Canggu,567000.0,864839.0,latih,0.4819,64.0
+315,Canggu Dream Studios & Villas,Canggu,1732590.0,910841.0,latih,0.8807,50.0
+316,Canggu Dream Village Hotel and Suites,Canggu,765450.0,1088075.0,latih,0.5083,63.0
+317,Canggu Hype,Canggu,1149444.0,1183732.0,latih,0.6789,59.0
+318,Canggu Village Accommodation,Canggu,1270243.0,1041581.0,latih,0.6848,51.0
+319,Capila Villa Bali,Canggu,700000.0,562994.0,latih,0.5223,42.0
+320,Casa Due,Canggu,440572.0,744091.0,latih,0.3685,61.0
+321,Casa Sol Pererenan Beach,Canggu,1529216.0,2095202.0,latih,0.4832,60.0
+322,Casavina Guest House Batu Bolong,Canggu,244800.0,573793.0,latih,0.1708,56.0
+323,Chesa Canggu,Canggu,2350000.0,1580994.0,latih,0.8845,55.0
+324,Cove Asanaya,Canggu,620154.0,708710.0,latih,0.3919,49.0
+325,Cove Belle Asana,Canggu,538494.0,637101.0,latih,0.5431,58.0
+326,Cove Dadeka,Canggu,717188.0,695815.0,latih,0.4721,46.0
+327,Cove Meraya,Canggu,784688.0,840215.0,latih,0.45,49.0
+328,Cove Riendu Guesthouse,Canggu,511392.0,1062924.0,uji,0.2555,59.0
+329,Cove Ume Nerus Residences & Villa,Canggu,746806.0,720176.0,latih,0.559,50.0
+330,Cove Valtari Canggu,Canggu,917034.0,1086372.0,latih,0.4641,54.0
+331,D'jineng Rice Terrace Canggu,Canggu,300000.0,640156.0,latih,0.2087,57.0
+332,Damano Livin,Canggu,560000.0,804388.0,latih,0.3784,57.0
+333,Desa Hay Canggu,Canggu,6727406.0,2115926.0,uji,0.9544,49.0
+335,EHOA NYANYI BEACH Boutique Hotel - In front of entrance to NUANU,Canggu,2850000.0,1987498.0,latih,0.8449,54.0
+336,Eastin Ashta Resort Canggu,Canggu,1716626.0,1620161.0,latih,0.8765,65.0
+337,Ecozy Dijiwa Canggu,Canggu,1366959.0,1225550.0,latih,0.8455,62.0
+338,Elia's House renovated,Canggu,500000.0,960397.0,latih,0.4709,69.0
+339,FRii Bali Echo Beach,Canggu,1072188.0,934386.0,latih,0.6619,52.0
+340,FULLMOON CANGGU Nelayan,Canggu,569045.0,1080922.0,latih,0.3897,65.0
+341,Frontera Nyanyi,Canggu,704214.0,1384417.0,latih,0.2467,58.0
+342,Further Hotel,Canggu,4008600.0,1146787.0,uji,0.9216,47.0
+343,Govardan Homestay,Canggu,404756.0,1173002.0,latih,0.3837,68.0
+345,Guru Canggu Art Hotel,Canggu,1050668.0,1281633.0,latih,0.7274,69.0
+346,Hanupis Canggu Apartment,Canggu,3062813.0,884725.0,latih,0.8431,43.0
+347,Happy Days Villa,Canggu,514800.0,950241.0,latih,0.2629,57.0
+349,Holiday Inn Resort Bali Canggu by IHG,Canggu,3840823.0,1697322.0,latih,0.9602,52.0
+351,Hotel Sages,Canggu,2904000.0,1338531.0,latih,0.8908,49.0
+352,"Hotel Tugu Bali, Canggu",Canggu,4812618.0,1663004.0,latih,0.9574,50.0
+353,IZE Canggu by LifestyleRetreats,Canggu,1701000.0,1210348.0,uji,0.8039,52.0
+354,JJ JIVANA Bali,Canggu,994500.0,1379286.0,latih,0.3987,57.0
+355,JMP Canggu,Canggu,942840.0,933818.0,latih,0.5293,50.0
+356,Jaladhi Echo Beach Villa,Canggu,891000.0,958085.0,latih,0.497,52.0
+357,KALM Bali,Canggu,2306880.0,1680810.0,latih,0.9028,58.0
+358,Kalpa Tree Co-living,Canggu,860704.0,1189964.0,latih,0.5423,64.0
+359,Koa D Surfer Hotel,Canggu,597480.0,1056868.0,latih,0.515,69.0
+360,Kubu Belona Canggu,Canggu,1448402.0,863667.0,latih,0.7328,44.0
+361,Kudus Boutique Estate in Canggu 100m to Beach,Canggu,6840000.0,1288473.0,latih,0.9637,48.0
+362,La Reserve 1785 Canggu - Adults Only,Canggu,8158725.0,1998629.0,latih,0.9676,49.0
+363,Lebak Bali Residence,Canggu,702522.0,1066964.0,latih,0.6119,71.0
+364,Legong Keraton Beach Hotel,Canggu,951575.0,1637452.0,uji,0.403,63.0
+366,Lokale Pererenan Resort Hotels & Villa,Canggu,1215000.0,1046889.0,latih,0.5837,48.0
+367,Lovecho Villa & Room Unit Canggu,Canggu,474193.0,984091.0,latih,0.4869,71.0
+368,Luna Ola Villa Berawa,Canggu,1940355.0,1049730.0,latih,0.8638,50.0
+369,MAJA Canggu,Canggu,4613805.0,1097009.0,latih,0.9406,47.0
+370,Made Canggu 77,Canggu,570378.0,889084.0,latih,0.37,59.0
+371,"Magia de Uma, a Member of Design Hotels",Canggu,5009400.0,1565404.0,latih,0.9407,48.0
+372,Mai Mucuk Lumbung,Canggu,365310.0,937890.0,latih,0.2982,63.0
+373,Maisaba Canggu Hotel & Coworking Space,Canggu,461256.0,877148.0,latih,0.3131,61.0
+374,Makia Penthouse by Alfred in Bali,Canggu,10206000.0,2426906.0,latih,0.9634,49.0
+375,Marea Bali Guesthouse,Canggu,267300.0,719442.0,latih,0.2334,60.0
+376,Merta Luwih Villa,Canggu,1337600.0,1615772.0,latih,0.7168,68.0
+377,Mokko Suites Batubelig,Canggu,854682.0,1797089.0,latih,0.582,76.0
+378,Mondo Surf Village,Canggu,2537189.0,1777538.0,latih,0.7584,50.0
+379,Morabito Art Villa,Canggu,2732453.0,2303892.0,latih,0.5618,45.0
+380,Munno Villa,Canggu,6454663.0,3248653.0,latih,0.9735,54.0
+381,Natya Hotel Tanah Lot,Canggu,1838322.0,1989449.0,latih,0.6157,58.0
+382,Navilera Canggu,Canggu,1282500.0,1837417.0,latih,0.5357,65.0
+383,Nesara Villa,Canggu,2152000.0,1341528.0,latih,0.8325,50.0
+384,New Little Ripper Boutique Hotel,Canggu,1140156.0,1459954.0,latih,0.6739,68.0
+385,Nimis Villa,Canggu,7323136.0,1684414.0,latih,0.931,47.0
+386,Noema Resort Pererenan,Canggu,1896065.0,1940713.0,uji,0.8389,67.0
+387,Nunu Bali Eco Friendly Retreat,Canggu,668250.0,2086430.0,latih,0.4894,74.0
+388,Oka's Guest House Canggu,Canggu,405000.0,1241707.0,latih,0.2059,60.0
+389,Om Villas Kedungu,Canggu,1128600.0,1575612.0,latih,0.5614,65.0
+390,Padi Villa Canggu,Canggu,998325.0,1377747.0,latih,0.5916,66.0
+391,Papillon Echo Beach,Canggu,756508.0,969296.0,uji,0.5582,62.0
+392,Paripadi Studio Canggu,Canggu,547705.0,894372.0,latih,0.5139,68.0
+393,Perissos Echo Beach,Canggu,749331.0,1044616.0,latih,0.5186,63.0
+395,Plawa Laguna Bali - Boutique Hotel & Suites,Canggu,2064667.0,1242893.0,uji,0.8739,52.0
+396,Pondok Uma Jero,Canggu,536900.0,890868.0,latih,0.266,55.0
+397,Premaloka,Canggu,1752939.0,1279868.0,uji,0.8126,54.0
+398,SOKO' Stay at Kedungu,Canggu,1228500.0,1130051.0,latih,0.7891,60.0
+399,Sakura Guest House,Canggu,454886.0,648578.0,latih,0.5289,64.0
+400,Samada Work Life Canggu,Canggu,326190.0,1241431.0,latih,0.181,59.0
+401,Sammy's Canggu,Canggu,2231230.0,978262.0,latih,0.8799,48.0
+402,Sanata Luxury Villa,Canggu,4340952.0,3283671.0,latih,0.9377,61.0
+403,Sau Bali Beach House Canggu,Canggu,715000.0,1088784.0,latih,0.3135,56.0
+405,Sekar Arum Riverside Resort in Canggu,Canggu,339924.0,704448.0,uji,0.2452,59.0
+406,Shanti Boutique Retreat,Canggu,1170312.0,1205274.0,latih,0.5353,52.0
+407,Songbird Boutique Inn,Canggu,366672.0,698940.0,latih,0.4044,65.0
+408,Spaces Bali Unique Boutique Hotel,Canggu,1543883.0,1122079.0,latih,0.7699,51.0
+409,Sunshine Village Canggu,Canggu,793638.0,932383.0,latih,0.3889,50.0
+410,Surf Motel Bali,Canggu,1174500.0,1555002.0,uji,0.7379,72.0
+411,"Swarga Suites Bali Berawa, Marclan Collection",Canggu,2814339.0,2878335.0,latih,0.8103,65.0
+412,TUI BLUE Berawa Hotel and Villas,Canggu,2249097.0,1601591.0,latih,0.871,56.0
+413,Tapa Tepi Kali Canggu,Canggu,1045812.0,1294127.0,latih,0.7572,71.0
+414,The Apartments Umalas,Canggu,1407524.0,1193631.0,latih,0.7413,55.0
+415,The Chillhouse Canggu by BVR Bali Holiday Rentals,Canggu,966986.0,1287406.0,latih,0.6498,68.0
+416,The Corduroy Hotel,Canggu,2025000.0,1142288.0,latih,0.9023,52.0
+417,The Kemilau Hotel & Villa Canggu Bali,Canggu,2787072.0,704366.0,latih,0.8134,41.0
+418,The Kirana Canggu Hotel,Canggu,736355.0,977093.0,latih,0.5982,65.0
+419,The Komu Canggu Bali,Canggu,1379890.0,1655686.0,latih,0.8113,72.0
+420,The Line Canggu,Canggu,2245950.0,1073271.0,latih,0.8265,46.0
+421,The Living Canggu by Anagata,Canggu,1980000.0,282885.0,latih,0.7241,36.0
+423,The Nomad Canggu,Canggu,565773.0,1747774.0,uji,0.3854,69.0
+424,The Palms Canggu,Canggu,881719.0,1012682.0,uji,0.6485,62.0
+425,The Rinaya Canggu by ecommerceloka,Canggu,563112.0,841895.0,latih,0.2807,54.0
+426,The Saren,Canggu,1568895.0,1147976.0,latih,0.806,53.0
+427,The Slow,Canggu,2864822.0,782108.0,uji,0.9696,49.0
+428,The Umalas Signature,Canggu,1141997.0,1113192.0,latih,0.6675,56.0
+429,Tibah,Canggu,595000.0,1020961.0,latih,0.4248,64.0
+430,Tirtha Khayangan,Canggu,531675.0,1184363.0,latih,0.3104,63.0
+431,UNIT Nuanu Village,Canggu,1002044.0,1291267.0,uji,0.4878,59.0
+432,Umpadhi Canggu,Canggu,508735.0,1059353.0,latih,0.4729,70.0
+433,ValStar Hotel Canggu,Canggu,473836.0,1657641.0,latih,0.3693,68.0
+434,Villa Lotus 8,Canggu,650000.0,653636.0,uji,0.4158,45.0
+435,Wasabi,Canggu,838350.0,1265335.0,latih,0.6388,72.0
+436,White Goose Boutique Hotel,Canggu,2026012.0,1025778.0,latih,0.7814,44.0
+437,YUGA NYANYI SUITE Boutique Hotel with Pool & Ricefield View,Canggu,1669091.0,1070789.0,uji,0.7699,48.0
+438,ZIN Berawa Villas & Bungalows,Canggu,1422489.0,1186870.0,latih,0.7818,56.0
+439,Zee House,Canggu,191130.0,306995.0,latih,0.1653,50.0
+440,100 Sunset Kuta Hotel & Ballroom,Kuta,639816.0,735746.0,latih,0.1454,37.0
+441,AB Hotel Kuta,Kuta,864000.0,293535.0,latih,0.1951,12.0
+442,Adi Dharma Hotel Kuta,Kuta,940593.0,1074331.0,latih,0.3032,45.0
+443,Aloft by Marriott Bali Kuta at Beachwalk,Kuta,2238500.0,968468.0,latih,0.6463,36.0
+444,Alron Hotel Kuta,Kuta,428669.0,806904.0,uji,0.1319,51.0
+445,Amaris Hotel Sunset Road - Bali,Kuta,378000.0,399381.0,latih,0.0378,28.0
+446,Amnaya Resort Kuta,Kuta,2004649.0,1379663.0,latih,0.7089,47.0
+447,Anathera Resort Kuta,Kuta,1277745.0,915791.0,uji,0.3113,28.0
+448,Angkul Angkul Beach Inn Kuta,Kuta,427784.0,549301.0,latih,0.1665,42.0
+449,Angkul Angkul Segara Beach Kuta,Kuta,551070.0,487380.0,latih,0.2432,31.0
+450,Aryaduta Bali,Kuta,1778601.0,899996.0,latih,0.4918,30.0
+451,Asher Bali Transit,Kuta,350000.0,280244.0,latih,0.152,23.0
+452,Aston Kuta Hotel and Residence,Kuta,857616.0,692203.0,latih,0.3148,32.0
+453,Atanaya Kuta Bali,Kuta,904988.0,521333.0,latih,0.218,18.0
+454,Ayu Lili Garden Hotel Kuta,Kuta,186879.0,347907.0,latih,0.029,46.0
+455,Bakung Beach Resort,Kuta,418041.0,424569.0,latih,0.0883,29.0
+456,Bakung Sari Resort,Kuta,413967.0,431361.0,latih,0.0984,30.0
+457,Bali Bungalo Hotel,Kuta,405287.0,967596.0,latih,0.029,49.0
+458,Bali Diva Hotel Kuta,Kuta,282355.0,527722.0,latih,0.0613,48.0
+460,Bali Rani Hotel,Kuta,985231.0,673112.0,uji,0.281,25.0
+461,Bali Sandy Resort,Kuta,373049.0,445205.0,latih,0.0884,36.0
+462,Bali Summer Hotel by Amerta,Kuta,645661.0,582005.0,uji,0.1829,29.0
+463,Bedrock Hotel Kuta,Kuta,500410.0,741127.0,latih,0.1331,46.0
+464,Bendesa Accommodation,Kuta,350000.0,543172.0,latih,0.077,45.0
+465,Berlian Inn Kuta Beach,Kuta,360000.0,520246.0,uji,0.1219,44.0
+466,Best Western Kuta Villa,Kuta,595000.0,520752.0,latih,0.135,26.0
+467,Bintang Kuta Hotel,Kuta,1676771.0,1005170.0,uji,0.54,35.0
+468,Bustle Base Coliving and Coworking Space,Kuta,825467.0,888011.0,latih,0.1544,35.0
+469,Cara Cara Inn,Kuta,507318.0,473896.0,latih,0.1698,30.0
+470,Casa Mysa Hotel Kuta,Kuta,972079.0,944597.0,uji,0.1814,32.0
+471,"Casa Wina Kuta, Close to Beachwalk Shopping Center and I Gusti Ngurah Rai Airport",Kuta,940947.0,607076.0,latih,0.3041,25.0
+472,"City Garden Bali Dwipa Hotel, Kuta",Kuta,440820.0,454098.0,latih,0.1652,33.0
+473,Coast Boutique Hotel,Kuta,966049.0,620634.0,latih,0.2925,24.0
+474,Collection O Kuta Near Airport Ngurah Rai,Kuta,350978.0,207765.0,latih,0.1066,13.0
+475,Cross Vibe Paasha Atelier Bali Kuta,Kuta,821734.0,837794.0,latih,0.2219,36.0
+476,Crystalkuta Hotel - Bali,Kuta,651507.0,847059.0,latih,0.2168,45.0
+477,D'Green Nirava Kuta By Reccoma,Kuta,764519.0,576330.0,latih,0.1546,22.0
+478,Dekuta,Kuta,556916.0,617609.0,latih,0.1114,34.0
+479,Dream of Aventus Hotel Kuta,Kuta,1483161.0,882039.0,uji,0.4166,29.0
+480,EDEN Hotel Kuta Bali,Kuta,698625.0,537939.0,latih,0.2011,25.0
+481,Easy Surf Camp,Kuta,1100000.0,983342.0,latih,0.2037,30.0
+482,Episode Kuta Bali,Kuta,767708.0,881987.0,uji,0.1975,40.0
+483,Everyday Hotel Kuta Central,Kuta,282886.0,413665.0,uji,0.0843,43.0
+484,Fairfield by Marriott Bali Kuta Ngurah Rai,Kuta,943800.0,1046101.0,latih,0.2217,39.0
+485,Fairfield by Marriott Bali Kuta Sunset Road,Kuta,1445950.0,994606.0,latih,0.4192,32.0
+486,Fairfield by Marriott Bali South Kuta,Kuta,1270500.0,904084.0,latih,0.3797,31.0
+487,Fame Hotel Sunset Road,Kuta,688500.0,571148.0,latih,0.1449,24.0
+488,Famous Hotel Kuta Formerly Permata Kuta Hotel,Kuta,507672.0,929162.0,latih,0.1363,51.0
+489,Febri's Hotel & Spa,Kuta,697031.0,793510.0,uji,0.29,44.0
+490,"Four Points by Sheraton Bali, Kuta",Kuta,1839200.0,1205019.0,latih,0.6466,42.0
+491,Gemini Star Hotel Kuta,Kuta,303353.0,463222.0,uji,0.0325,42.0
+492,Golden Tulip Jineng Resort Bali,Kuta,1120563.0,1040007.0,latih,0.4083,41.0
+493,Gora Beach Inn,Kuta,324691.0,477914.0,latih,0.09,43.0
+494,Graha Wedha Suite Kuta,Kuta,320598.0,450951.0,latih,0.0657,41.0
+495,Grand Barong Resort,Kuta,818015.0,677265.0,uji,0.2818,31.0
+496,Grand Ixora Kuta Resort,Kuta,1020003.0,602035.0,latih,0.224,19.0
+497,Grand Mega Resort & Spa Bali,Kuta,505369.0,616683.0,latih,0.0928,37.0
+498,Grand Zuri Kuta Bali,Kuta,562584.0,969876.0,latih,0.1159,49.0
+499,Grandmas Plus Hotel Airport,Kuta,595354.0,761525.0,latih,0.2411,46.0
+500,Green Garden Hotel,Kuta,656112.0,857120.0,uji,0.2153,45.0
+501,Guna Graha Kuta,Kuta,393951.0,457531.0,latih,0.1137,36.0
+502,Guyana Hotel,Kuta,256847.0,575602.0,latih,0.0305,49.0
+503,"HARRIS Hotel & Residences Riverview Kuta, Bali",Kuta,562407.0,845644.0,latih,0.1432,47.0
+504,HARRIS Hotel & Residences Sunset Road,Kuta,553019.0,809978.0,uji,0.148,46.0
+505,HARRIS Hotel Kuta Tuban Bali,Kuta,950000.0,771098.0,uji,0.314,32.0
+506,Hard Rock Hotel Bali,Kuta,3332285.0,1798639.0,latih,0.573,35.0
+507,Hilton Garden Inn Bali Ngurah Rai Airport,Kuta,992200.0,920445.0,latih,0.406,41.0
+508,Holiday Inn Express Bali Sunset Road by IHG,Kuta,1008410.0,842134.0,latih,0.2798,31.0
+509,Horison Kuta Bali,Kuta,550000.0,633781.0,latih,0.0966,35.0
+510,Hotel Dakozi Living,Kuta,377654.0,332198.0,latih,0.085,23.0
+511,Hotel Karthi Kuta,Kuta,450000.0,274742.0,latih,0.1903,18.0
+512,Hotel Near Beach Ayu inn Kuta,Kuta,220000.0,277211.0,latih,0.0215,35.0
+513,Hotel O Anika Guest House,Kuta,158360.0,428421.0,latih,0.0168,50.0
+514,Hotel O My Home@Bali,Kuta,282655.0,226663.0,latih,0.0583,19.0
+515,Hotel Sanrina Kuta Bali,Kuta,267000.0,349663.0,latih,0.0873,39.0
+516,Hotel Santika Kuta,Kuta,700000.0,596755.0,latih,0.1325,25.0
+517,Ibis Bali Kuta,Kuta,591711.0,435061.0,latih,0.1904,23.0
+518,J Hotel Kuta,Kuta,303080.0,397238.0,latih,0.1015,40.0
+519,Jepun Bali Hotel,Kuta,566189.0,639924.0,uji,0.1648,37.0
+520,Jesens Inn II,Kuta,403844.0,561928.0,latih,0.0918,42.0
+521,Jineswari Kuta,Kuta,777600.0,514071.0,uji,0.2654,23.0
+522,Kimono Spa Hotel,Kuta,270000.0,151498.0,latih,0.058,10.0
+523,Kuta Angel Hotel,Kuta,648125.0,613792.0,latih,0.1631,30.0
+524,Kuta Beach Club Hotel,Kuta,1692181.0,1139489.0,latih,0.6159,41.0
+525,Kuta Beach Hotel,Kuta,483128.0,639262.0,latih,0.1478,43.0
+526,Kuta Central Park Hotel,Kuta,526626.0,1182678.0,latih,0.2002,57.0
+527,Kuta Galleria Hotel,Kuta,726750.0,780912.0,uji,0.1151,33.0
+528,Kuta Paradiso Hotel,Kuta,1253947.0,736301.0,latih,0.3269,24.0
+529,Kuta Suci Guesthouse,Kuta,300000.0,499700.0,latih,0.0758,46.0
+530,Kutabex Beachfront Hotel,Kuta,1000819.0,856214.0,uji,0.1128,24.0
+531,La Walon Hotel,Kuta,492480.0,757648.0,latih,0.1265,47.0
+532,Le Lima,Kuta,302548.0,429475.0,latih,0.0679,41.0
+533,MAMAKA Bali,Kuta,1200629.0,1782913.0,latih,0.2488,52.0
+534,Maithala Villa & Living,Kuta,1400792.0,441770.0,latih,0.3118,17.0
+535,Manggar Indonesia Hotel,Kuta,332130.0,528594.0,uji,0.1046,47.0
+536,Mansu Hotel and Restaurant,Kuta,570910.0,647918.0,latih,0.092,34.0
+537,Masainn Hotel Kuta,Kuta,506432.0,560027.0,latih,0.1572,36.0
+538,Melasti Kuta Beach Hotel & Spa,Kuta,386157.0,1180713.0,latih,0.048,52.0
+539,Mercure Kuta Bali,Kuta,1758856.0,1110895.0,uji,0.3118,25.0
+540,Natasya Kuta Beach Hotel,Kuta,506432.0,502886.0,latih,0.079,27.0
+541,Natya Hotel Kuta,Kuta,744149.0,771545.0,latih,0.2083,36.0
+542,New Puri Asih Hotel,Kuta,648000.0,510727.0,latih,0.1942,25.0
+543,Novotel Bali Ngurah Rai Airport,Kuta,1900000.0,979119.0,latih,0.6128,36.0
+544,Ohana Hotel Kuta,Kuta,477382.0,561627.0,latih,0.1716,39.0
+545,Oki Taru Residence,Kuta,467999.0,388027.0,uji,0.2462,29.0
+546,Ozz Hotel Kuta Bali manage by Ozz Group,Kuta,410400.0,480159.0,latih,0.0352,32.0
+547,POP! Hotel Kuta Beach,Kuta,450000.0,408251.0,uji,0.1373,27.0
+548,Palm Beach Hotel Bali,Kuta,590572.0,657672.0,latih,0.2431,40.0
+549,Pesona Beach Inn,Kuta,180000.0,273419.0,latih,0.0277,41.0
+550,Pondok Sari Kuta,Kuta,435389.0,546289.0,latih,0.1197,39.0
+551,Poppies Bali,Kuta,1679782.0,935699.0,latih,0.676,41.0
+552,Prima Inn,Kuta,627239.0,287034.0,latih,0.1489,11.0
+553,PrimeBiz Hotel Kuta,Kuta,780462.0,894573.0,uji,0.2189,41.0
+554,Puspa Ayu Villas & Apartments,Kuta,1080000.0,678543.0,uji,0.3842,28.0
+555,Quest Hotel Kuta by ASTON,Kuta,477205.0,538221.0,latih,0.1159,35.0
+556,Rabasta Enjoy Kuta,Kuta,446560.0,533514.0,latih,0.0929,36.0
+557,RedDoorz Hostel Near Ngurah Rai Airport Kuta,Kuta,202644.0,161829.0,latih,0.0545,18.0
+558,RedDoorz at De'balcon Accomodation Kuta Bali,Kuta,193433.0,260275.0,latih,0.0589,39.0
+559,Rhadana Hotel,Kuta,1259438.0,619737.0,latih,0.3675,23.0
+560,Risata Bali Resort & Spa,Kuta,1000995.0,1249002.0,latih,0.2972,48.0
+561,Samudra Homestay,Kuta,388889.0,293692.0,latih,0.0752,18.0
+562,Sapta Petala Hotel,Kuta,321325.0,291642.0,latih,0.1082,25.0
+563,Satriya Cottages,Kuta,827934.0,745521.0,latih,0.38,39.0
+564,Seahouse Bali Indah Beach Inn,Kuta,513695.0,643952.0,latih,0.2843,48.0
+565,Sekeca Coliving,Kuta,428410.0,337117.0,latih,0.062,18.0
+566,Serela Kuta,Kuta,182804.0,402382.0,latih,0.0196,48.0
+567,Solaris Hotel Kuta,Kuta,562230.0,492657.0,latih,0.1494,26.0
+568,Sovereign Bali Hotel,Kuta,786484.0,936977.0,latih,0.2453,44.0
+569,Stark Boutique Hotel and Spa,Kuta,507495.0,649951.0,latih,0.1392,41.0
+570,Suardana Inn's,Kuta,324000.0,524271.0,uji,0.0607,45.0
+571,Suka Beach Inn,Kuta,451520.0,525681.0,latih,0.1476,38.0
+572,Sulis Beach Hotel & Spa,Kuta,698448.0,840777.0,latih,0.2978,47.0
+573,Sun Island Hotel & Spa Kuta,Kuta,603326.0,603008.0,latih,0.1571,32.0
+574,Sun Royal Hotel,Kuta,574452.0,629773.0,uji,0.1528,35.0
+575,Sunday Hotel Arshika Sunset Road,Kuta,677639.0,423004.0,latih,0.1089,14.0
+576,Super OYO Townhouse Oak Maxi Hotel Legian,Kuta,326858.0,254896.0,latih,0.0549,18.0
+577,Swiss-Belexpress Kuta Legian,Kuta,625000.0,727833.0,latih,0.2037,41.0
+578,Taman Sari Cottages,Kuta,324000.0,420391.0,latih,0.0816,38.0
+579,Teges Inn Kuta,Kuta,308040.0,489418.0,uji,0.0435,44.0
+580,The All New Stark Boutique Hotel,Kuta,880000.0,570635.0,uji,0.0551,12.0
+581,The Anvaya Beach Resort Bali,Kuta,2541500.0,2488316.0,uji,0.4337,45.0
+582,The Bene Hotel,Kuta,1006480.0,651290.0,latih,0.2131,20.0
+583,The Diana Suite,Kuta,396000.0,397897.0,uji,0.1292,30.0
+584,The Flora Kuta Bali,Kuta,329827.0,576269.0,latih,0.0874,48.0
+585,The Kana Kuta Hotel,Kuta,686225.0,879696.0,uji,0.2177,45.0
+586,The Kubu Hotel,Kuta,251179.0,334604.0,latih,0.0349,37.0
+587,The Kuta Beach Heritage Hotel - Managed by Accor,Kuta,1650440.0,1629960.0,uji,0.2888,38.0
+588,The Pavilion Hotel Kuta,Kuta,667447.0,558176.0,latih,0.2234,28.0
+589,The Radiant Hotel,Kuta,423225.0,502498.0,latih,0.0761,35.0
+590,The Rani Hotel & Spa,Kuta,650444.0,617198.0,latih,0.1633,30.0
+591,The Stones Hotel - Legian Bali,Kuta,2686092.0,1255531.0,latih,0.7807,43.0
+592,The Vira Bali Boutique Hotel & Suite,Kuta,1230387.0,1114708.0,latih,0.4143,41.0
+593,Tirtasuci House,Kuta,414000.0,422431.0,latih,0.2085,35.0
+594,Tribe Bali Kuta Beach,Kuta,1903371.0,1475177.0,latih,0.2672,28.0
+595,Tuban Torres Accommodation,Kuta,266340.0,308176.0,latih,0.0955,35.0
+596,Tusita Boutique Hotel,Kuta,747869.0,614785.0,uji,0.1834,26.0
+597,Urbanview Hotel Grand Pudjawan near Kuta Beach,Kuta,210083.0,459214.0,latih,0.0278,48.0
+598,Wyndham Garden Kuta Beach Bali,Kuta,1003653.0,1000950.0,latih,0.1525,31.0
+599,YELLO Hotel Kuta Beachwalk Bali,Kuta,1050000.0,441168.0,latih,0.5372,30.0
+600,Yan's House Hotel,Kuta,769125.0,576892.0,latih,0.2514,27.0
+601,Yulia Beach Inn Kuta,Kuta,887400.0,662077.0,latih,0.2382,26.0
+602,Zia Hotel Kuta,Kuta,415030.0,955363.0,latih,0.1341,54.0
+603,favehotel Kuta Kartika Plaza,Kuta,604211.0,532610.0,latih,0.1256,25.0
+604,007 Surfhouse Bali,Uluwatu,450000.0,2351074.0,latih,0.4126,71.0
+605,ALMA SHANTI Boutique Hotel,Uluwatu,3576923.0,4336678.0,latih,0.8587,75.0
+606,Adhiloka Uluwatu,Uluwatu,589950.0,1677394.0,uji,0.3147,65.0
+607,Alam Cottage Uluwatu,Uluwatu,2549550.0,1142499.0,latih,0.9222,50.0
+608,Alma Bingin Boutique Hotel,Uluwatu,2755000.0,1868756.0,latih,0.8833,55.0
+609,Amara Uluwatu,Uluwatu,2385818.0,1736485.0,latih,0.8934,58.0
+610,Ashana Hotel,Uluwatu,892943.0,1357200.0,uji,0.5752,69.0
+611,Asri Village Two Uluwatu,Uluwatu,2263680.0,1572956.0,latih,0.7594,49.0
+612,Azona Greens Uluwatu,Uluwatu,654545.0,1622633.0,latih,0.444,70.0
+613,Baliwood Bingin,Uluwatu,3805527.0,2719169.0,latih,0.9004,57.0
+614,Batu Jaran Hill Cottage & villa Lumbung Uluwatu,Uluwatu,910858.0,1701680.0,uji,0.6222,76.0
+615,Batu Lesung Family Homestay,Uluwatu,495000.0,1255267.0,latih,0.3211,65.0
+616,"Bebas Suites - Uluwatu, Bali",Uluwatu,2445818.0,1700482.0,latih,0.8278,53.0
+618,"Bella Vida Resort, Uluwatu",Uluwatu,2308680.0,2442484.0,latih,0.8111,67.0
+619,Bingin Garden Uluwatu,Uluwatu,1295000.0,1300891.0,latih,0.6204,55.0
+620,Bingin Lodge Uluwatu,Uluwatu,2586204.0,1792747.0,latih,0.8563,54.0
+621,Blessing Bali,Uluwatu,697760.0,1559689.0,latih,0.489,72.0
+622,Bodhi Bingin,Uluwatu,3313636.0,1629957.0,uji,0.886,49.0
+623,Brisk Homestay Uluwatu RedPartner,Uluwatu,277799.0,882827.0,latih,0.1903,59.0
+624,Bubble 1 - Romantic Private Pool Love Dome Uluwatu,Uluwatu,4504500.0,1965645.0,latih,0.9051,49.0
+625,Bubble 2 - Sunset Private Pool Dome Uluwatu,Uluwatu,4504500.0,1862998.0,latih,0.7341,40.0
+626,Bubble 3 - Luxury Private Pool Honeymoon Dome Uluwatu,Uluwatu,4504500.0,2839512.0,latih,0.6963,44.0
+627,Bubble 4 - Romantic With Bath Uluwatu,Uluwatu,2894320.0,1231949.0,latih,0.6309,35.0
+628,Bubble 5 - Luxury Honeymoon Dome With Bath Uluwatu,Uluwatu,3289000.0,2339144.0,uji,0.7367,49.0
+629,CARI Surf Camp & Studio's,Uluwatu,3107440.0,2634719.0,uji,0.9028,63.0
+630,Casa White,Uluwatu,2473822.0,1017787.0,latih,0.7849,42.0
+631,"Cemara Hills Uluwatu, The Reserve - Cottages & Villas",Uluwatu,1297350.0,1890683.0,latih,0.6271,70.0
+632,Cove Dmali,Uluwatu,1046250.0,1192381.0,latih,0.5818,58.0
+633,D'Cabin Villa Uluwatu,Uluwatu,3086420.0,5430795.0,uji,0.8158,84.0
+634,Dara Boutique Hotel,Uluwatu,2106000.0,1947134.0,latih,0.8251,62.0
+635,Dreamland Suites - Walk to Dreamland Beach,Uluwatu,1200000.0,1483016.0,latih,0.6099,63.0
+636,"Elysium Bingin #5mins walk to alchemy,bamboo fitness, mexicola",Uluwatu,2500000.0,1489029.0,uji,0.8927,52.0
+637,Evara Hill Homestay,Uluwatu,345206.0,1440702.0,latih,0.1797,59.0
+638,Gandum Villa Complex - Luxury Boutique Stay Uluwatu,Uluwatu,1803514.0,2792702.0,latih,0.7919,80.0
+639,Gravity Boutique Suites,Uluwatu,4465440.0,1852670.0,latih,0.8545,46.0
+640,Gravity Eco Boutique Hotel - Adults Only,Uluwatu,3576000.0,1920771.0,latih,0.9194,52.0
+641,Gypsea Bali,Uluwatu,3452683.0,1814335.0,latih,0.9143,52.0
+642,Hiraya Uluwatu,Uluwatu,1551141.0,1711171.0,latih,0.6984,63.0
+643,Hotel Together Bali,Uluwatu,2299173.0,2809248.0,uji,0.6578,65.0
+644,Jepun Villas Bangalow 2,Uluwatu,495000.0,996127.0,uji,0.3477,63.0
+645,Kala Surf Camp,Uluwatu,1375000.0,2850989.0,latih,0.8119,87.0
+646,Kalia Bingin - Adult only,Uluwatu,3338182.0,2197261.0,latih,0.8756,54.0
+647,Kano Uluwatu,Uluwatu,1890000.0,1719956.0,uji,0.7921,60.0
+648,Kaylora Villa by Tanya Pink,Uluwatu,2500000.0,1875447.0,latih,0.7557,52.0
+649,Khaiyyara Jimbaran Bali,Uluwatu,907200.0,1689255.0,uji,0.4264,66.0
+650,Klapa Resort,Uluwatu,4985319.0,4255426.0,uji,0.896,63.0
+651,Le Cliff Bali,Uluwatu,4177462.0,1696014.0,latih,0.8364,45.0
+652,Le Grande Bali Uluwatu,Uluwatu,1175000.0,2370410.0,latih,0.641,78.0
+653,Lighthouse Bingin - 360 view,Uluwatu,2563636.0,1437929.0,latih,0.8469,49.0
+654,Lulu's Wellness Boutique Villas,Uluwatu,2002909.0,1835491.0,latih,0.6885,55.0
+655,Lunatica Bali,Uluwatu,2700000.0,1950600.0,latih,0.8116,53.0
+656,MAMAKAMI Uluwatu,Uluwatu,2116125.0,2080292.0,latih,0.7385,60.0
+657,Mahameru Uluwatu,Uluwatu,3042327.0,1839061.0,latih,0.8102,49.0
+658,Majestic Balangan,Uluwatu,927273.0,1916134.0,latih,0.6541,79.0
+659,Makai Suites,Uluwatu,1950000.0,2010100.0,latih,0.7634,63.0
+660,Mamo Hotel Uluwatu,Uluwatu,658592.0,1307239.0,uji,0.5339,73.0
+661,Mangga Wangga Living,Uluwatu,567000.0,1431312.0,uji,0.5403,75.0
+662,Mantra Wellness Center,Uluwatu,4037500.0,2752317.0,latih,0.9316,57.0
+663,Mayiki Boutique Hotel,Uluwatu,1968000.0,1726431.0,uji,0.855,62.0
+664,Mira Hotel & Recovery - Sauna & Ice Bath,Uluwatu,4135768.0,2072411.0,latih,0.9228,51.0
+665,Nayandra Uluwatu,Uluwatu,2812500.0,1853512.0,latih,0.8642,53.0
+666,New Kuta Hotel by LORIN,Uluwatu,333200.0,881619.0,latih,0.2595,62.0
+667,ONAYA Bali Resort - Adults Only,Uluwatu,2232000.0,1882419.0,latih,0.8487,60.0
+668,One Degree Sunset Hill Leisure,Uluwatu,1198289.0,1198799.0,latih,0.6154,54.0
+669,Orama Bali,Uluwatu,2599000.0,1452033.0,uji,0.9345,54.0
+670,Padang Padang Inn,Uluwatu,1215000.0,1525252.0,latih,0.6993,68.0
+671,Pecatu GuestHouse,Uluwatu,162000.0,785940.0,latih,0.1512,57.0
+672,PinkCoco Uluwatu - Constant Surprises & for Cool Adults Only,Uluwatu,2089800.0,2130991.0,latih,0.8089,65.0
+674,Pondok Sentana Uluwatu,Uluwatu,1161090.0,1394994.0,latih,0.6668,65.0
+675,Puri Agastya Ungasan,Uluwatu,2399399.0,1710205.0,uji,0.8564,55.0
+676,RONJA Boutique Hotel - Adults Only,Uluwatu,3250000.0,1690435.0,latih,0.8703,49.0
+677,Radisson Blu Resort & Villas Bali Uluwatu,Uluwatu,6171000.0,3165544.0,latih,0.9772,54.0
+678,Rahya Villas Complex by Iji,Uluwatu,2230600.0,1797688.0,latih,0.833,58.0
+679,RedDoorz @ Uluwatu Suites,Uluwatu,300246.0,650644.0,latih,0.261,60.0
+680,Regina Suite,Uluwatu,2227500.0,2144526.0,latih,0.8045,63.0
+681,SDK Homestay Uluwatu,Uluwatu,222490.0,696620.0,latih,0.1148,55.0
+682,Sandat Mas Uluwatu,Uluwatu,1200000.0,1822373.0,uji,0.4999,65.0
+683,Sanjula Uluwatu,Uluwatu,3300300.0,1299699.0,uji,0.9209,49.0
+684,Sardja Uluwatu,Uluwatu,1754611.0,2574568.0,uji,0.7218,75.0
+685,Segredo Uluwatu,Uluwatu,2176364.0,1595711.0,latih,0.8807,57.0
+686,Sola Uluwatu,Uluwatu,1560000.0,2220318.0,latih,0.5605,66.0
+687,Stark villas - modern villa with roof top,Uluwatu,3645000.0,5013641.0,latih,0.8591,79.0
+688,Sun and Moon Bungalow Village,Uluwatu,1530000.0,1793917.0,latih,0.7537,68.0
+689,Sunny Samudra Boutique hotel Uluwatu,Uluwatu,1836000.0,2428385.0,latih,0.8172,76.0
+690,Swiss-Belresort Pecatu,Uluwatu,1333000.0,2313934.0,uji,0.6015,73.0
+691,Tapa Ratan Uluwatu,Uluwatu,1639418.0,1677008.0,uji,0.6697,58.0
+692,Terra Cottages Uluwatu Bali,Uluwatu,3450000.0,2760259.0,latih,0.7784,55.0
+693,The Asa Maia - Bespoke Wellness Resort,Uluwatu,10500000.0,3233482.0,latih,0.9817,50.0
+694,The Balangan Hotel Uluwatu - 2min to Beach & 5min to Bali's Best Golf,Uluwatu,3300000.0,2125932.0,latih,0.9069,55.0
+695,The Elementum,Uluwatu,4252500.0,2429574.0,latih,0.9501,55.0
+696,The Hut Hut,Uluwatu,1200000.0,1651625.0,uji,0.6513,69.0
+697,The Kantun Ungasan,Uluwatu,500000.0,1371245.0,latih,0.2639,62.0
+698,The Korowai,Uluwatu,6190128.0,2046367.0,latih,0.9182,47.0
+699,The Lavana Hi Inn Uluwatu,Uluwatu,1143194.0,1370076.0,latih,0.5424,59.0
+700,The Ledge Uluwatu,Uluwatu,1126570.0,1538400.0,latih,0.478,60.0
+701,The Maja Villa Uluwatu,Uluwatu,2156875.0,1920680.0,latih,0.7253,55.0
+702,The Pande Hill Homestay,Uluwatu,1948949.0,1328605.0,latih,0.8345,53.0
+703,The Room Padang-Padang,Uluwatu,2152662.0,1575936.0,latih,0.8599,56.0
+704,The Soko Bali,Uluwatu,2788750.0,1614337.0,latih,0.8958,52.0
+705,The Tempekan Heritage,Uluwatu,374111.0,2234821.0,latih,0.2822,64.0
+706,The Temple Lodge,Uluwatu,2343853.0,1744421.0,latih,0.7596,52.0
+707,The Warm Sun - Bingin,Uluwatu,1500000.0,1393652.0,latih,0.7725,60.0
+708,The Woods Uluwatu,Uluwatu,2870345.0,1916384.0,latih,0.8577,53.0
+709,Tom's Inn Pecatu,Uluwatu,591299.0,1350937.0,latih,0.464,71.0
+710,Tyde Bali Boutique Hotel,Uluwatu,1200000.0,1657951.0,uji,0.7109,72.0
+711,U Tube Hotel,Uluwatu,995085.0,1495465.0,latih,0.6044,70.0
+712,UMI Resort Uluwatu Bali,Uluwatu,2161238.0,2661269.0,latih,0.8608,76.0
+713,Ulu Cliffhouse Boutique Hotel and Pool Club - Adults Only,Uluwatu,4636364.0,1636101.0,uji,0.9054,47.0
+714,Ulu Penthouse,Uluwatu,1003000.0,1129376.0,uji,0.5985,59.0
+715,Uluwatu Stay's Deluxe Room #6,Uluwatu,1303875.0,1244879.0,latih,0.6063,52.0
+716,Uluwatu Wooden Villa,Uluwatu,648000.0,1487762.0,latih,0.4561,70.0
+717,Umah Sekar Inn Uluwatu,Uluwatu,641249.0,1228462.0,uji,0.5864,75.0
+718,Urbanview Pecatu Residence Bali by RedDoorz,Uluwatu,319397.0,765504.0,uji,0.182,57.0
+719,Villa Valeria,Uluwatu,1827000.0,1567688.0,latih,0.8379,60.0
+720,White Residence by Iji,Uluwatu,1980500.0,1324109.0,latih,0.8696,54.0
+721,YŪN Uluwatu,Uluwatu,3952500.0,2088461.0,uji,0.9165,52.0
+722,Ôkeanos Boutique Hotel - Uluwatu Ungasan,Uluwatu,2067053.0,1754045.0,latih,0.732,54.0
+723,7 Bidadari Hotel Seminyak,Seminyak,488889.0,775766.0,latih,0.2581,54.0
+724,Aloft by Marriott Bali Seminyak,Seminyak,2057000.0,1503829.0,latih,0.789,53.0
+725,Alu Lofts,Seminyak,492480.0,656638.0,latih,0.3387,53.0
+726,Amalfi Hotel Seminyak,Seminyak,597222.0,551464.0,latih,0.4539,44.0
+727,Amerta Seminyak,Seminyak,991280.0,893858.0,latih,0.4817,44.0
+728,Anshel Hotel Seminyak,Seminyak,540000.0,819627.0,latih,0.3024,55.0
+729,Astana Residence,Seminyak,600000.0,699038.0,latih,0.2183,41.0
+730,Astavana Suites Batubelig,Seminyak,1521507.0,1094741.0,latih,0.4828,37.0
+731,Bali Agung Village,Seminyak,1085000.0,1187353.0,latih,0.6279,59.0
+732,Bali Ayu Hotel & Villas 10 Minutes Walking Distance to the Beach,Seminyak,902000.0,848907.0,uji,0.3605,40.0
+733,Bali Karma Sajtra Hotel,Seminyak,787500.0,1111093.0,latih,0.3593,56.0
+734,Bali Yarra Villas - Seminyak,Seminyak,994500.0,783319.0,uji,0.5048,41.0
+735,Baliterraneo Boutique Resort Seminyak,Seminyak,2025000.0,1986967.0,latih,0.6935,58.0
+736,Brown Feather Batu Belig,Seminyak,954845.0,757569.0,latih,0.3892,35.0
+737,Casananta Seminyak,Seminyak,612000.0,545492.0,latih,0.3168,35.0
+738,Chill Hotel Seminyak,Seminyak,1350000.0,1070672.0,latih,0.6022,46.0
+739,Clio Apartment,Seminyak,1190000.0,645184.0,uji,0.7556,44.0
+740,Cove Anantaha Loft & Villa,Seminyak,2085525.0,1063633.0,latih,0.6054,36.0
+742,Cove Renata,Seminyak,481275.0,514053.0,latih,0.2313,38.0
+743,Cove Tevana,Seminyak,1023000.0,634329.0,latih,0.3835,28.0
+744,Cove Urbanest Inn,Seminyak,948600.0,628074.0,latih,0.3509,28.0
+745,Cross Paasha Bali Seminyak,Seminyak,2713846.0,1330539.0,uji,0.7821,44.0
+746,D'Leafy Seminyak,Seminyak,666000.0,779116.0,latih,0.2813,45.0
+747,Destiny Boutique Hotel,Seminyak,660226.0,636885.0,latih,0.3502,40.0
+748,Dialoog Seminyak,Seminyak,1427489.0,1463749.0,latih,0.4422,47.0
+749,"Double - Six, Luxury Hotel - Seminyak",Seminyak,3478171.0,2110995.0,uji,0.5491,36.0
+750,"Four Points by Sheraton Bali, Seminyak",Seminyak,2407900.0,1441633.0,latih,0.8217,49.0
+751,Grand Inkuta,Seminyak,910000.0,940416.0,latih,0.2469,38.0
+752,Grand Mercure Bali Seminyak,Seminyak,2970308.0,1506731.0,latih,0.8841,49.0
+753,HARRIS Hotel Seminyak,Seminyak,920000.0,1262554.0,latih,0.4812,60.0
+754,Happy Together By Kresna Hospitality,Seminyak,496000.0,885787.0,latih,0.2794,58.0
+755,Homely Bali at Kayu Aya,Seminyak,673650.0,711669.0,latih,0.2827,40.0
+756,Hotel O Panen House,Seminyak,340564.0,379748.0,uji,0.1614,36.0
+757,Hygge Hotel and Villas Seminyak,Seminyak,1998586.0,1456308.0,uji,0.5645,41.0
+758,IZE Seminyak by LifestyleRetreats,Seminyak,1834709.0,1400559.0,latih,0.7313,51.0
+759,Jambuluwuk Oceano Seminyak Hotel,Seminyak,980000.0,1654129.0,latih,0.5823,72.0
+760,JeKa Escotel & Loft,Seminyak,796950.0,1139112.0,latih,0.335,55.0
+761,Kamaniiya Petitenget Seminyak,Seminyak,812500.0,1426756.0,latih,0.408,64.0
+762,Kanvaz Village Resort Seminyak,Seminyak,2466667.0,1817707.0,latih,0.8859,58.0
+763,Kashantee Village,Seminyak,1436600.0,1004066.0,latih,0.6108,42.0
+764,Kayumas Seminyak Resort,Seminyak,2158200.0,1587997.0,uji,0.7606,51.0
+765,Kresna By The Sea By Kresna Hospitality,Seminyak,1102500.0,935176.0,latih,0.4935,42.0
+766,Kubu Cempaka Seminyak,Seminyak,1496000.0,1111299.0,latih,0.6196,45.0
+767,Kubu Petitenget Suite Seminyak,Seminyak,566485.0,940320.0,latih,0.2972,57.0
+768,LOI Mansion Managed by ARM One Hundred,Seminyak,935000.0,1032507.0,latih,0.3181,44.0
+769,Leedon Villa Seminyak by Ini Vie Hospitality - Newly Opening,Seminyak,4171477.0,1863547.0,latih,0.8026,44.0
+770,Liberta Seminyak Hotel,Seminyak,453600.0,693586.0,latih,0.1335,47.0
+771,Lloyd's Inn Bali,Seminyak,821061.0,817576.0,latih,0.3565,41.0
+772,Lotus Tirta Seminyak,Seminyak,544000.0,922844.0,latih,0.2829,57.0
+773,Lux Village and K Resort,Seminyak,1612342.0,1058444.0,uji,0.5354,37.0
+774,Melo Suites Hotel,Seminyak,522000.0,583548.0,latih,0.4598,52.0
+775,Metland Seva Seminyak - Formerly Horison Ultima Seminyak,Seminyak,972000.0,1397445.0,uji,0.4549,61.0
+777,Nikhila Seminyak Bali,Seminyak,397035.0,789339.0,uji,0.1323,53.0
+778,Niramaya Villa,Seminyak,585000.0,688654.0,latih,0.3381,48.0
+779,Palette Argya Santi Suites And Villas,Seminyak,737380.0,544505.0,latih,0.5368,40.0
+780,Palette Hotel Seminyak,Seminyak,853400.0,541772.0,uji,0.3046,24.0
+781,Pandawa All Suites Hotel,Seminyak,1209600.0,1155174.0,latih,0.429,44.0
+782,Pelangi Bali Hotel & Spa,Seminyak,1900000.0,2040596.0,latih,0.4807,51.0
+783,Primera Hotel Seminyak,Seminyak,1339800.0,773977.0,latih,0.6414,39.0
+784,Puri Cendana Resort Bali,Seminyak,735000.0,821123.0,uji,0.2785,42.0
+785,Puri Saron Hotel Seminyak,Seminyak,1480000.0,1491824.0,latih,0.3339,41.0
+786,Raja Gardens Hotel,Seminyak,1000000.0,858731.0,latih,0.5857,48.0
+787,Rama Residence Seminyak,Seminyak,1306500.0,1526582.0,latih,0.5675,59.0
+788,Ranala Coliving,Seminyak,638133.0,946171.0,latih,0.1782,48.0
+789,SOLTERRA SEMINYAK Boutique Hotel & Spa Powered by Archipelago,Seminyak,841236.0,1260467.0,latih,0.2518,52.0
+790,Sans Vibes Astana Residence Seminyak,Seminyak,725040.0,658573.0,latih,0.2007,30.0
+791,Seminyak Lagoon All Suites Hotel,Seminyak,922740.0,1141364.0,latih,0.3492,50.0
+792,Seminyak Paradiso Hotel,Seminyak,770000.0,1020729.0,uji,0.4066,56.0
+793,Seminyak Square Hotel And Villas,Seminyak,826000.0,1426929.0,latih,0.3933,63.0
+794,Sky Suites,Seminyak,950000.0,928401.0,latih,0.3764,42.0
+795,Soraya Apartment Seminyak,Seminyak,500000.0,686902.0,latih,0.2751,50.0
+796,Svarna Suites Seminyak,Seminyak,601715.0,812060.0,latih,0.3073,51.0
+797,THE HAVEN Bali Seminyak,Seminyak,1816763.0,1330233.0,latih,0.7485,51.0
+798,Tanaga CoLiving,Seminyak,875000.0,840020.0,latih,0.4517,45.0
+799,Tepi Segara Seminyak,Seminyak,1386000.0,938546.0,latih,0.3899,30.0
+800,The Akasha Seminyak Bali Boutique Hotel,Seminyak,2666666.0,1293748.0,latih,0.7821,44.0
+801,The Aswana Seminyak,Seminyak,422604.0,796059.0,latih,0.1841,54.0
+802,The Capital Hotel and Resort Seminyak,Seminyak,566800.0,1026262.0,latih,0.2476,56.0
+803,The Colony Hotel Bali,Seminyak,3979000.0,1467558.0,latih,0.9001,47.0
+804,The Fields Hotel and Apartment,Seminyak,420000.0,684345.0,latih,0.3269,58.0
+805,The Green Zhurga Suite Seminyak,Seminyak,791304.0,1105851.0,latih,0.2711,51.0
+806,The Isvara by Cove,Seminyak,810750.0,532369.0,latih,0.4792,34.0
+807,The Kon's Villa Bali Seminyak,Seminyak,4224000.0,3448232.0,uji,0.9,61.0
+808,The Lavana Ceria Guesthouse Seminyak,Seminyak,382600.0,404227.0,latih,0.1056,31.0
+809,The Legian Sunset Residence,Seminyak,763800.0,735808.0,latih,0.3742,41.0
+810,"The Oberoi, Bali",Seminyak,9490635.0,2291245.0,uji,0.8823,45.0
+811,The Taman Ayu Seminyak 10 Minute walking to the BEACH,Seminyak,450000.0,1138401.0,uji,0.2148,59.0
+812,Tijili Hotel Seminyak,Seminyak,920106.0,960592.0,latih,0.4457,48.0
+814,Umalas Suites,Seminyak,630916.0,1013261.0,latih,0.2782,55.0
+815,Vansari Hotel,Seminyak,504630.0,807269.0,latih,0.2919,56.0
+816,Viva Dash Hotel Seminyak,Seminyak,1163550.0,1447959.0,uji,0.5462,60.0
+817,White Residence - Art & Boutique Villas,Seminyak,1865465.0,1187429.0,latih,0.8095,50.0
+818,Y&J,Seminyak,441000.0,545848.0,uji,0.2289,44.0
+819,d'primahotel Petitenget Seminyak 2,Seminyak,850000.0,1174833.0,latih,0.3056,52.0
+820,d'primahotel Seminyak,Seminyak,900000.0,767223.0,latih,0.3978,38.0
+821,de Vins Sky Hotel Seminyak,Seminyak,849944.0,1568407.0,latih,0.4392,66.0
+822,djabu Seminyak Hotel,Seminyak,850500.0,838014.0,latih,0.4247,44.0
+823,favehotel Sunset Seminyak,Seminyak,640288.0,800680.0,latih,0.2403,45.0
+824,iSuite by Ekosistem,Seminyak,4098600.0,839840.0,latih,0.9058,46.0
+825,voco Bali Seminyak by IHG,Seminyak,1573701.0,1284291.0,latih,0.6283,48.0
+826,AMP Beach House,Nusa Penida,1235250.0,1168473.0,latih,0.5947,51.0
+827,Abasan Hill Hotel and Spa,Nusa Penida,352800.0,677486.0,latih,0.4293,67.0
+828,Akatara Hotel,Nusa Penida,528220.0,479722.0,latih,0.6532,53.0
+829,Alana Penida Hotel,Nusa Penida,1399000.0,1043167.0,latih,0.7709,52.0
+830,Alma Nusa Penida,Nusa Penida,949091.0,684803.0,latih,0.8201,54.0
+831,Apsarri Private Villa,Nusa Penida,1746750.0,1554811.0,latih,0.8602,62.0
+832,Arunika Cottage,Nusa Penida,419364.0,445696.0,latih,0.6569,59.0
+833,Barton Beach Inn,Nusa Penida,257025.0,608197.0,latih,0.1153,54.0
+834,Beachfront Luxury Dome Villas - Gamat Bay Resort,Nusa Penida,3675752.0,1704288.0,latih,0.9303,51.0
+836,Bintang Penida Resort,Nusa Penida,497250.0,721292.0,uji,0.4689,62.0
+837,Blue Harbor Beachfront Villas & Resto,Nusa Penida,1485000.0,1403243.0,latih,0.8104,62.0
+838,Cactus Village Penida,Nusa Penida,6480000.0,2318909.0,uji,0.9768,51.0
+839,Coconut Hill Cottage,Nusa Penida,398618.0,488698.0,uji,0.3348,49.0
+840,D' Artha Cottage,Nusa Penida,261324.0,602287.0,latih,0.3206,64.0
+841,Dangin Kubu,Nusa Penida,450000.0,567125.0,latih,0.5497,61.0
+842,De Vindra Resort,Nusa Penida,1767000.0,897772.0,latih,0.8618,48.0
+844,Dipenida Bali,Nusa Penida,468180.0,576762.0,latih,0.5358,60.0
+845,Dragonfly,Nusa Penida,400000.0,789013.0,latih,0.4859,70.0
+846,Dudu Cottage Nusa Penida,Nusa Penida,685163.0,655748.0,uji,0.6301,54.0
+847,Emana Aruna,Nusa Penida,2068000.0,2819391.0,latih,0.8351,78.0
+848,Gara Gara Sea View,Nusa Penida,1355623.0,882774.0,latih,0.898,55.0
+849,Grand Yuna Hotel Nusa Penida,Nusa Penida,654341.0,747539.0,latih,0.6899,64.0
+850,Green Coco Suite by AGATA,Nusa Penida,1297326.0,825292.0,latih,0.8406,51.0
+851,Griyatama Bungalow,Nusa Penida,450000.0,483925.0,latih,0.6638,60.0
+852,Hideout Sunset,Nusa Penida,400000.0,593589.0,latih,0.411,60.0
+853,Hotel Arsa Santhi Nusa Penida,Nusa Penida,675951.0,581121.0,latih,0.7251,55.0
+854,Innora Jungle Resort And Spa,Nusa Penida,779399.0,1027630.0,latih,0.8258,76.0
+855,Juan Beach Bungalow,Nusa Penida,585000.0,1001222.0,latih,0.4103,63.0
+856,Jukung Cottage,Nusa Penida,784080.0,733483.0,latih,0.8109,62.0
+857,Kamasan Nusa Penida By Reccoma,Nusa Penida,657862.0,707382.0,latih,0.7734,66.0
+858,Kelingking Green Village,Nusa Penida,1269900.0,734372.0,uji,0.8189,48.0
+859,Kelingking Mesari Villa and Spa,Nusa Penida,944775.0,877380.0,latih,0.7992,61.0
+860,Kelingking Sunset Point Hotel,Nusa Penida,728190.0,606835.0,latih,0.6952,52.0
+861,Kelingking Tropical,Nusa Penida,1734000.0,740416.0,latih,0.8869,48.0
+862,Kepaon Gari Inn,Nusa Penida,427500.0,572404.0,latih,0.662,69.0
+863,Kesari Penida by Mahaprana Home,Nusa Penida,310697.0,607078.0,latih,0.3898,65.0
+864,Kibu Kauh Sunrise Cottage,Nusa Penida,243000.0,375371.0,latih,0.3868,60.0
+865,Klumpu Hill Villas Nusa Penida,Nusa Penida,409500.0,561449.0,latih,0.3035,51.0
+866,LA Beach Nusa Penida,Nusa Penida,445500.0,518314.0,latih,0.5615,58.0
+867,La Marrocco Villas - Only Adults & Beachfront Snorkeling,Nusa Penida,1755314.0,985622.0,latih,0.7683,45.0
+868,La PAYANA House Penida,Nusa Penida,1900000.0,774381.0,latih,0.8951,48.0
+869,MY BOO PRIVATE by DRAGONFLY,Nusa Penida,343636.0,458119.0,latih,0.2462,48.0
+870,Mambo Beach Resort,Nusa Penida,1713261.0,1272762.0,latih,0.7649,52.0
+871,Maruti Beach Villas,Nusa Penida,1003300.0,804847.0,latih,0.3856,35.0
+872,Maskot Penida Cottage,Nusa Penida,292320.0,515514.0,uji,0.278,57.0
+873,Noosa Dive Resort,Nusa Penida,1325455.0,882408.0,uji,0.5998,40.0
+874,Nuansa Garden Cottages & Dormitories,Nusa Penida,654545.0,608436.0,latih,0.4342,43.0
+875,Nusa Pelangi Bungalow,Nusa Penida,504000.0,550598.0,uji,0.6374,59.0
+876,Nusava Boutique Hotel,Nusa Penida,1275000.0,837315.0,uji,0.8247,51.0
+877,Ogix Cliff Paradise,Nusa Penida,539000.0,885194.0,uji,0.4928,67.0
+878,Palma House Kelingking,Nusa Penida,411188.0,414619.0,latih,0.5374,51.0
+879,Pandawa Resort & Spa Seaview,Nusa Penida,476100.0,797010.0,latih,0.5348,69.0
+880,Paradisehill Sea View & Spa,Nusa Penida,409500.0,562722.0,latih,0.2935,51.0
+881,Penida Hills,Nusa Penida,560000.0,586073.0,latih,0.6334,57.0
+882,Penida View Village - Infinity pool & Volcano View,Nusa Penida,1620000.0,837591.0,uji,0.8324,47.0
+883,Pi Karya Beach,Nusa Penida,348500.0,785210.0,uji,0.198,57.0
+884,Pini Sentana Village Nusa Penida,Nusa Penida,707135.0,767967.0,latih,0.5996,57.0
+885,Plumeria NP,Nusa Penida,756299.0,680811.0,latih,0.6079,50.0
+886,Putri Nusa Beach,Nusa Penida,567721.0,635173.0,latih,0.3861,48.0
+887,RR Cottage,Nusa Penida,409500.0,719597.0,latih,0.4478,66.0
+888,Radjes Bungalow Nusa Penida,Nusa Penida,403830.0,489663.0,uji,0.5205,58.0
+889,SPICE TRADER,Nusa Penida,1985500.0,624568.0,uji,0.8512,44.0
+890,Saka Boutique Hotel,Nusa Penida,405000.0,642676.0,latih,0.6081,72.0
+891,Samplangan Penida Resort,Nusa Penida,1538250.0,795081.0,uji,0.8674,49.0
+892,Samuh Sunset Nusa Penida,Nusa Penida,1443640.0,538201.0,latih,0.7694,41.0
+893,Santhi Laba Bungalow,Nusa Penida,700000.0,387324.0,latih,0.7755,45.0
+894,Sea La Vie Resort Nusa Penida,Nusa Penida,1238536.0,888729.0,latih,0.581,41.0
+895,Sebrang Hills Bungalow,Nusa Penida,283500.0,548079.0,latih,0.5734,74.0
+896,Secret Triangle,Nusa Penida,621216.0,609746.0,uji,0.646,55.0
+897,Semabu Hills Hotel Nusa Penida,Nusa Penida,1298279.0,577988.0,latih,0.8489,46.0
+898,Sun Colada Villas & Spa,Nusa Penida,315000.0,439039.0,latih,0.4163,58.0
+899,Sundi Cottage Penida,Nusa Penida,579150.0,387860.0,uji,0.315,26.0
+900,Tanah Damai Hotel,Nusa Penida,1445000.0,685328.0,uji,0.8797,48.0
+901,The Kama,Nusa Penida,1560038.0,829711.0,uji,0.895,51.0
+902,The MG Villa & SPA,Nusa Penida,1052011.0,642441.0,latih,0.7977,48.0
+904,The Palms Penida,Nusa Penida,580475.0,666452.0,latih,0.7374,67.0
+905,The Puncak Santhi Inn,Nusa Penida,350000.0,409508.0,latih,0.4122,51.0
+906,The Raja Lima hotel,Nusa Penida,1083896.0,555038.0,uji,0.7412,42.0
+907,The Sebali Penida Beach Resort,Nusa Penida,2410299.0,1333951.0,latih,0.8159,48.0
+908,The Siantar Luxury Villa And Spa,Nusa Penida,643500.0,777091.0,latih,0.4064,52.0
+909,The Tamban Jukung,Nusa Penida,486200.0,548398.0,uji,0.4879,53.0
+910,The Umah Prahu,Nusa Penida,325000.0,845714.0,latih,0.3419,66.0
+911,Tinggian Hill Retreat,Nusa Penida,421740.0,615863.0,latih,0.3632,57.0
+912,Udãra Hideaway Villa,Nusa Penida,787500.0,738382.0,latih,0.6844,56.0
+914,Varigata Private Villa Nusa Penida,Nusa Penida,1237091.0,1013988.0,latih,0.7451,54.0
+915,Villa Kalliste,Nusa Penida,1964617.0,672386.0,latih,0.9182,48.0
+916,Villa Karilla,Nusa Penida,2290909.0,673435.0,uji,0.8805,45.0
+917,Villa Olala Penida,Nusa Penida,540000.0,331882.0,latih,0.5941,38.0
+918,Visual inn,Nusa Penida,227000.0,465341.0,uji,0.2514,59.0
+919,AQ-VA Hotel & Villas Seminyak,Legian,873180.0,988343.0,latih,0.3302,46.0
+920,Adi Dharma Hotel Legian,Legian,1282500.0,820780.0,latih,0.394,29.0
+921,Amaris Hotel Dewi Sri - Bali,Legian,450000.0,467071.0,latih,0.1063,31.0
+922,Ammara Legian By Vilarisi - 8 Minute Walk To The Beach,Legian,340000.0,478184.0,latih,0.1166,43.0
+923,Arthur Suites Villa,Legian,540000.0,630802.0,latih,0.1474,38.0
+924,Astagina Resort Villa and Spa,Legian,1796710.0,848356.0,uji,0.6046,35.0
+925,Bali Sun Tropical Hotel & Spa - formerly The Sun Hotel & Spa Legian,Legian,490000.0,714905.0,latih,0.1978,49.0
+926,Bliss Surfer Hotel Legian,Legian,661500.0,844171.0,latih,0.2571,47.0
+927,Boss Legian Hotel Powered by Archipelago,Legian,507804.0,700581.0,latih,0.186,46.0
+928,Brits Hotel Legian,Legian,1017135.0,730099.0,latih,0.1895,22.0
+929,Champlung Mas Hotel Legian,Legian,633930.0,586933.0,latih,0.2092,31.0
+930,Collection O Budget Door Legian Inn @Poppies Road,Legian,347909.0,266904.0,uji,0.1368,21.0
+931,Collection O Legian Near Pantai Kuta Formerly Premium Legian,Legian,323606.0,180348.0,latih,0.1014,12.0
+932,Collection O at Jalan Padma near Legian Beach,Legian,380809.0,418382.0,uji,0.2237,39.0
+933,Conjioo Hotel Kuta Managed By MHM,Legian,665600.0,739666.0,latih,0.1716,37.0
+934,Cove De Tinaya,Legian,395250.0,420435.0,latih,0.1534,34.0
+935,Dewi Sri Hotel,Legian,546250.0,730227.0,latih,0.2167,46.0
+936,Duo Legian Hotel,Legian,225000.0,297838.0,uji,0.0426,37.0
+937,Fairfield by Marriott Bali Legian,Legian,1391500.0,1016586.0,uji,0.6108,44.0
+938,Fourteen Roses Beach Hotel,Legian,1227600.0,605638.0,latih,0.4348,27.0
+939,"Fourteen Roses Boutique Hotel, Kuta",Legian,1482975.0,1168719.0,latih,0.5362,42.0
+940,FuramaXclusive Ocean Beach Seminyak Bali,Legian,1249500.0,1315031.0,latih,0.2874,40.0
+941,Grand Kumala Hotel - Hotel Kumala Legian Kuta Bali,Legian,547350.0,578319.0,uji,0.2905,41.0
+942,Grand Kuta Hotel and Residence,Legian,737100.0,746756.0,latih,0.2972,39.0
+943,Grand La Walon Hotel,Legian,983250.0,831238.0,latih,0.5373,44.0
+944,Grand Livio Kuta Hotel,Legian,787500.0,752553.0,latih,0.3126,38.0
+945,Grand Sinar Indah,Legian,697000.0,758369.0,latih,0.3539,45.0
+946,Grandmas Plus Hotel Legian,Legian,668013.0,547318.0,latih,0.4021,37.0
+947,Guest House Simalem,Legian,241141.0,246359.0,latih,0.0788,29.0
+948,Hotel Kumala Pantai,Legian,1814815.0,1905298.0,latih,0.3476,43.0
+949,Hotel NEO+ Kuta Legian by ASTON,Legian,1421681.0,690797.0,latih,0.5352,31.0
+950,"Hotel Neo - Kuta, Jelantik",Legian,523347.0,426777.0,latih,0.3303,33.0
+951,Hotel O Nan Berlian Inn,Legian,173749.0,187236.0,latih,0.0474,29.0
+952,Hotel Sinar Bali Legian,Legian,988806.0,506341.0,latih,0.5133,31.0
+953,Hotel Terrace at Kuta,Legian,908160.0,743908.0,latih,0.3321,33.0
+954,J4 Hotels Legian,Legian,671962.0,696254.0,latih,0.2305,37.0
+955,Kamini Legian Hotel,Legian,364500.0,569899.0,uji,0.0734,45.0
+956,Kampi Hotel Legian,Legian,578510.0,1082559.0,uji,0.0721,48.0
+957,Kusnadi Hotel,Legian,672300.0,828600.0,latih,0.2627,46.0
+958,Kuta Paradise 777,Legian,288000.0,556898.0,latih,0.0723,49.0
+959,Legian Beach Hotel,Legian,2124490.0,1940355.0,latih,0.4563,43.0
+960,Legian Paradiso Hotel,Legian,538769.0,945038.0,latih,0.2004,53.0
+961,Legian Village Beach Resort - CHSE Certified,Legian,712216.0,542521.0,latih,0.1879,24.0
+962,Legian Village Hotel - CHSE Certified,Legian,719279.0,734984.0,uji,0.3558,42.0
+963,Loft Legian Hotel Bali,Legian,642538.0,347491.0,latih,0.3741,25.0
+964,Lumbung Sari Hotel Legian,Legian,435161.0,548695.0,latih,0.1519,41.0
+965,Luminor Hotel Legian Seminyak - Bali,Legian,1559250.0,836666.0,latih,0.5345,33.0
+966,Mercure Bali Legian,Legian,1542750.0,1101456.0,latih,0.7017,47.0
+967,Mina Pelasa Hotel,Legian,800000.0,749882.0,uji,0.3313,38.0
+968,Nadi Hotel Legian,Legian,606900.0,679170.0,latih,0.1944,38.0
+969,New Garden View Resort,Legian,882353.0,570852.0,latih,0.323,26.0
+970,Ossotel Legian,Legian,1319500.0,818395.0,latih,0.5785,38.0
+971,Palette Legian Beach,Legian,811502.0,550964.0,uji,0.3009,26.0
+972,Paradise Inn,Legian,350000.0,350291.0,latih,0.1876,33.0
+973,Pearl Boutique Hotel-Tranquility for Adults,Legian,1750000.0,653258.0,uji,0.6437,35.0
+974,Puri Dewa Bharata Hotel & Villas,Legian,430000.0,1251474.0,latih,0.1147,55.0
+975,Puri Raja Hotel,Legian,1618200.0,1282013.0,latih,0.2646,29.0
+976,Quest Vibe Dewi Sri Bali,Legian,793047.0,967483.0,latih,0.2447,45.0
+977,Rama Garden Hotel Bali,Legian,1480000.0,1006240.0,latih,0.5958,41.0
+978,Restu Bali Hotel,Legian,475000.0,582999.0,latih,0.1766,41.0
+979,SN Guest House near Trans Studio Mall Bali,Legian,244868.0,247256.0,latih,0.0567,27.0
+980,Samsara Inn,Legian,422500.0,680938.0,latih,0.1467,49.0
+981,Sandat Hotel Legian,Legian,422223.0,642511.0,latih,0.1133,46.0
+982,"Sari Bunga Hotel - Legian, walking distance to Legian Beach",Legian,699600.0,709391.0,uji,0.2463,37.0
+983,Sevn Legian,Legian,691308.0,1032389.0,uji,0.2783,53.0
+984,Siesta Legian,Legian,480000.0,657386.0,latih,0.1851,45.0
+985,Simpang Inn Hotel,Legian,355556.0,604997.0,uji,0.1148,48.0
+986,Solia Legian Bali,Legian,813750.0,1073431.0,latih,0.3135,51.0
+988,Sun Island Hotel & Spa Legian,Legian,718952.0,683368.0,uji,0.2438,34.0
+989,Suriwathi Hotel and Villas Legian,Legian,792000.0,674076.0,latih,0.1807,27.0
+990,THE 1O1 Bali Fontana Seminyak,Legian,1463372.0,1100727.0,uji,0.5715,43.0
+991,TS SUITES Seminyak Bali,Legian,2662000.0,1034615.0,uji,0.6942,37.0
+992,Taman Ayu Legian Hotel,Legian,600601.0,723388.0,latih,0.1733,41.0
+993,The Akmani Legian,Legian,1131909.0,1057152.0,latih,0.5546,49.0
+994,The Bandha Hotel & Suites,Legian,1800000.0,1965612.0,uji,0.3447,45.0
+995,The Grey Boutique Inn,Legian,500000.0,648068.0,latih,0.2061,45.0
+996,The Jayakarta Bali Beach Resort,Legian,945907.0,2106807.0,latih,0.3446,64.0
+997,The Lagoon Bali Pool Hotel and Suites,Legian,1003922.0,761300.0,uji,0.4061,35.0
+998,The Lokha Legian Resort & Spa,Legian,1564800.0,1173912.0,latih,0.5294,41.0
+999,The Magani Hotel and Spa,Legian,1160000.0,1168710.0,latih,0.4477,46.0
+1000,The Mahata,Legian,1487226.0,803644.0,latih,0.6408,38.0
+1001,The Niche Bali,Legian,722500.0,804814.0,latih,0.2446,41.0
+1002,The ONE Legian,Legian,754400.0,1094762.0,latih,0.3052,54.0
+1003,The Rivavi Legian,Legian,480337.0,920247.0,latih,0.1287,52.0
+1004,The Tandibayang Hotel & Villas,Legian,792000.0,606787.0,latih,0.1953,24.0
+1005,Townhouse Oak Legian Near Kuta Beach Formerly Sayang Maha Merta,Legian,326299.0,341535.0,uji,0.0733,30.0
+1006,Townhouse Oak Legian Near Legian Beach Formerly Sayang Maha Merta,Legian,321190.0,531426.0,latih,0.0522,45.0
+1007,Townhouse Oak Su's Cottage Near Legian Beach,Legian,913260.0,634154.0,latih,0.3408,28.0
+1008,Tribe Bali Legian,Legian,1169509.0,1048084.0,latih,0.5406,46.0
+1009,Uns Hotel - Bali,Legian,913750.0,837210.0,latih,0.2891,35.0
+1010,ABISHA Hotel Sanur,Sanur,692602.0,836211.0,latih,0.2618,45.0
+1011,ARTOTEL Sanur Bali,Sanur,2265040.0,1356758.0,latih,0.7377,45.0
+1012,Abian Harmony Hotel,Sanur,660363.0,948010.0,latih,0.3495,56.0
+1013,Akana Boutique Hotel,Sanur,1615305.0,1233492.0,latih,0.5632,43.0
+1014,Akaya Bali,Sanur,1782000.0,1065196.0,latih,0.6043,38.0
+1015,Ananda's Sanur by ABM,Sanur,760950.0,520242.0,uji,0.3028,26.0
+1016,"Andaz Bali, By Hyatt",Sanur,8141218.0,3413233.0,latih,0.8868,48.0
+1017,Anindya Sanur,Sanur,571618.0,951528.0,latih,0.2862,56.0
+1018,Aquarius Beach Hotel,Sanur,1033600.0,982180.0,latih,0.4019,42.0
+1019,Arena Living,Sanur,842105.0,969787.0,latih,0.3664,48.0
+1020,Ari Putri Hotel,Sanur,712800.0,1088070.0,uji,0.2998,55.0
+1021,Bali Beach Hotel,Sanur,6125190.0,2784857.0,latih,0.8251,45.0
+1022,Bali Senia Hotel,Sanur,456570.0,845586.0,uji,0.1641,53.0
+1023,Besakih Beach Hotel,Sanur,2462400.0,1458995.0,latih,0.427,29.0
+1024,Bumi Ayu Bungalow Sanur,Sanur,649539.0,1030840.0,latih,0.2292,53.0
+1025,Capital O 2166 Elitya Stay,Sanur,287846.0,503792.0,uji,0.0672,47.0
+1026,Chendana Homestay Bali,Sanur,272426.0,280771.0,latih,0.0558,28.0
+1027,Collection O Bali Sanur near Bali Mandara Hospital,Sanur,1011059.0,390456.0,latih,0.4143,23.0
+1028,Collection O Sanur Near Bali Exotic Marine Park,Sanur,261829.0,443471.0,uji,0.0394,45.0
+1029,Cove Dahayu Sanctuary,Sanur,454886.0,483774.0,latih,0.1649,35.0
+1030,Cove De Pavilla,Sanur,448154.0,468979.0,latih,0.0769,30.0
+1031,Cove Jivva Nattaya,Sanur,726967.0,786462.0,latih,0.2234,38.0
+1032,Cove Ransha Stay,Sanur,633439.0,707627.0,latih,0.1614,37.0
+1033,Flash Back Bungalow,Sanur,4800000.0,578391.0,latih,0.7727,39.0
+1034,Four Star by Trans Hotel,Sanur,847350.0,1511643.0,latih,0.178,53.0
+1035,Grand Palace Hotel Sanur - Bali,Sanur,1035500.0,1244090.0,uji,0.289,46.0
+1036,Griya Santrian a Beach Resort And Spa,Sanur,2942231.0,2686277.0,latih,0.5932,50.0
+1037,Griya Shanti,Sanur,2656719.0,1339490.0,latih,0.6991,40.0
+1038,Harsono Boutique Resort Bali,Sanur,1667250.0,2116250.0,latih,0.5165,60.0
+1039,Holiday Inn Bali Sanur by IHG,Sanur,2247745.0,1372685.0,latih,0.6996,43.0
+1040,Home 21 Bali,Sanur,397139.0,993730.0,latih,0.0592,51.0
+1041,Inna Sindhu Beach Hotel & Resort,Sanur,1196732.0,1365552.0,latih,0.2753,43.0
+1042,InterContinental Bali Sanur Resort by IHG,Sanur,6699808.0,2665293.0,uji,0.8226,44.0
+1043,Kesumasari Living,Sanur,1450922.0,1024214.0,uji,0.4282,33.0
+1044,M3 Sanur Hotel,Sanur,669043.0,585428.0,latih,0.3907,38.0
+1045,Mahalaksmi Boutique Hotel,Sanur,631800.0,909246.0,uji,0.1579,46.0
+1046,"Maison Aurelia Sanur, Bali - By Préférence",Sanur,2132000.0,1572471.0,latih,0.6628,47.0
+1047,Manzelejepun Villa & Pavilion,Sanur,906806.0,1578862.0,latih,0.3434,60.0
+1048,Marine Bay Sanur,Sanur,1312856.0,817872.0,uji,0.3785,28.0
+1049,Mercure Resort Sanur,Sanur,1551825.0,1518601.0,latih,0.3307,39.0
+1050,Nesa Sanur Bali,Sanur,644598.0,1147907.0,latih,0.3503,61.0
+1051,Olivia Sanur Workstay Suites,Sanur,345303.0,711652.0,latih,0.0545,49.0
+1052,Palette Signature Hotel,Sanur,1747979.0,611463.0,uji,0.4659,25.0
+1053,Paras Paros Marina Lodge,Sanur,396000.0,763133.0,latih,0.1068,51.0
+1054,Parigata Resorts and Spa,Sanur,1202653.0,936576.0,latih,0.3689,33.0
+1055,Peneeda View Beach Hotel,Sanur,1241901.0,1317658.0,uji,0.2567,39.0
+1056,Pitaloka Hotel Sanur By DeWizZ Management,Sanur,419175.0,823455.0,uji,0.0958,50.0
+1057,Prime Plaza Hotel Sanur – Bali,Sanur,940947.0,1347791.0,uji,0.392,58.0
+1058,Puri Mesari Hotel,Sanur,798336.0,1039543.0,latih,0.2282,46.0
+1059,Puri Sading Hotel,Sanur,900315.0,920100.0,latih,0.2843,39.0
+1060,Puri Tempo Doeloe Boutique Hotel,Sanur,2778295.0,900065.0,uji,0.5859,31.0
+1061,Ramayana Hotel,Sanur,550000.0,618875.0,uji,0.2922,43.0
+1062,RedDoorz Plus at Sunrise Hotel Sanur,Sanur,253836.0,351612.0,latih,0.114,43.0
+1063,Respati Beach Hotel,Sanur,1574640.0,1980802.0,latih,0.3002,48.0
+1064,Samurai Hotel Sanur,Sanur,377207.0,566544.0,latih,0.0677,43.0
+1065,Sans Vibes Puri Mango Hotel Sanur,Sanur,519835.0,514581.0,latih,0.1163,29.0
+1066,Sanur Agung Hotel,Sanur,302400.0,618776.0,uji,0.0686,50.0
+1067,Sanur Agung Suite,Sanur,394482.0,763921.0,uji,0.1356,52.0
+1068,Sanur House,Sanur,1708800.0,1510731.0,latih,0.6084,49.0
+1069,Sanur Lodge,Sanur,680625.0,820687.0,latih,0.2606,45.0
+1070,Sanur Seaview Hotel,Sanur,561330.0,695000.0,latih,0.1627,41.0
+1071,Sativa Sanur Cottages,Sanur,1113548.0,993010.0,latih,0.3035,34.0
+1072,Segara Agung Boutique Hotel,Sanur,756903.0,865166.0,uji,0.2834,44.0
+1073,Stana Puri Gopa Hotel,Sanur,575000.0,905563.0,latih,0.236,53.0
+1074,Svarna Hotel,Sanur,654364.0,717811.0,latih,0.2117,38.0
+1075,Swastika Bungalows,Sanur,1021190.0,2068459.0,uji,0.5344,73.0
+1076,Taksu Sanur Hotel,Sanur,1775612.0,1858094.0,latih,0.6337,57.0
+1077,Taman Agung Hotel,Sanur,866250.0,821443.0,latih,0.3412,39.0
+1078,Tamukami Hotel,Sanur,880012.0,1197999.0,latih,0.4285,57.0
+1079,The Alantara Sanur,Sanur,2645991.0,1897715.0,latih,0.6936,47.0
+1080,The Kayangan Sanur,Sanur,2014038.0,1205934.0,latih,0.7144,44.0
+1081,The Mavila Sanur,Sanur,3367003.0,1896184.0,uji,0.8766,51.0
+1082,The Meru Sanur,Sanur,7624470.0,2901842.0,latih,0.8358,44.0
+1083,The Yogasari Sanur,Sanur,450000.0,629210.0,latih,0.1503,45.0
+1084,Villa Alita Sanur By Lensa Hospitality,Sanur,297500.0,1112870.0,latih,0.0578,53.0
+1085,Villa Kampung Kecil Boutique Hotel,Sanur,2090000.0,1919394.0,latih,0.7044,56.0
+1086,Villa Puri Ayu,Sanur,899438.0,1027464.0,latih,0.3901,49.0
+1087,dè Dayuh Guest House,Sanur,346750.0,610913.0,latih,0.1197,49.0
+1088,eL Hotel & Resort Bali Sanur,Sanur,3078000.0,1872035.0,latih,0.5855,38.0
+1090,Amaris Hotel Teuku Umar,Denpasar,508300.0,582528.0,latih,0.0463,32.0
+1091,Aralea Coliving,Denpasar,650000.0,771461.0,latih,0.0901,36.0
+1092,Aston Denpasar Hotel & Convention,Denpasar,923271.0,853508.0,latih,0.1441,28.0
+1093,Azana Boutique Hotel Denpasar,Denpasar,846667.0,718173.0,uji,0.147,25.0
+1094,Bahtera Guest House,Denpasar,252000.0,384934.0,uji,0.0376,42.0
+1095,Bali Paradise City Hotel,Denpasar,276080.0,460169.0,latih,0.0274,44.0
+1096,Bali True Living,Denpasar,630000.0,506172.0,latih,0.2122,27.0
+1097,Catur Adi Putra Hotel Denpasar-Bali,Denpasar,420000.0,332464.0,latih,0.0773,19.0
+1098,Choice Stay Hotel Denpasar,Denpasar,1242000.0,684711.0,latih,0.2942,21.0
+1099,City of Aventus Hotel - Denpasar,Denpasar,944941.0,692221.0,uji,0.0856,17.0
+1100,Cityzen Renon Hotel,Denpasar,952000.0,342099.0,latih,0.2341,14.0
+1101,Collection O Near Bajra Sandi Monumen Formerly Grand Pondok Puri Ayu,Denpasar,303994.0,239566.0,latih,0.0456,18.0
+1102,Collection O Near Bali Royal Hospital Renon Formerly JC BoutiqueA Hotel,Denpasar,375655.0,303024.0,uji,0.0473,19.0
+1103,Cove Kanaya,Denpasar,418965.0,256159.0,latih,0.0365,10.0
+1104,Cove Matahari Senja,Denpasar,389437.0,338380.0,latih,0.0595,22.0
+1105,Cove Ruma Coliving,Denpasar,460000.0,473101.0,latih,0.0704,29.0
+1106,Cove Tripuri House Bali,Denpasar,497317.0,348833.0,uji,0.1071,17.0
+1107,Dee Mansion Bali,Denpasar,464768.0,631333.0,latih,0.0538,39.0
+1108,Ganandra Stay Denpasar,Denpasar,300516.0,251248.0,latih,0.0335,19.0
+1109,Ganga Hotel & Apartment,Denpasar,396000.0,555145.0,uji,0.0594,40.0
+1110,Grand Santhi Hotel,Denpasar,630000.0,768134.0,latih,0.0757,36.0
+1111,Griya Pastoral,Denpasar,650000.0,836024.0,latih,0.1609,42.0
+1112,HARRIS Hotel and Conventions Denpasar Bali,Denpasar,734760.0,1026006.0,latih,0.1699,46.0
+1113,Hotel Candra Adigraha,Denpasar,250000.0,253020.0,latih,0.0334,26.0
+1114,Hotel O Ratu,Denpasar,230224.0,266692.0,latih,0.0348,32.0
+1115,Hotel Puri Agung Darmadi Bukit Tunggal 24 Denpasar,Denpasar,135000.0,362849.0,latih,0.0176,50.0
+1116,Ibis Styles Bali Denpasar,Denpasar,557259.0,580758.0,uji,0.1341,32.0
+1117,Inna Bali Heritage Hotel,Denpasar,459000.0,765288.0,latih,0.09,47.0
+1118,Kedin's Inn,Denpasar,399000.0,566745.0,latih,0.0527,40.0
+1119,Kundalini Shakta Yoga Meditasi,Denpasar,343636.0,484832.0,latih,0.0402,40.0
+1120,Laisky Residence Bali,Denpasar,225000.0,444785.0,latih,0.0329,47.0
+1121,Maha Jaya Hotel Bali,Denpasar,297500.0,437811.0,uji,0.0239,40.0
+1122,Mahajaya Hotel Denpasar,Denpasar,325000.0,328262.0,latih,0.0171,25.0
+1123,Mahana Living,Denpasar,729000.0,767936.0,latih,0.1589,34.0
+1124,Mira Guest House,Denpasar,300000.0,400166.0,latih,0.0315,37.0
+1125,Neo Denpasar by ASTON,Denpasar,724809.0,722014.0,latih,0.1414,31.0
+1126,Nirmala Hotel & Convention Centre,Denpasar,532950.0,666854.0,latih,0.0387,35.0
+1127,Omatha Village,Denpasar,637972.0,636717.0,latih,0.1289,30.0
+1128,Praja Hotel,Denpasar,740000.0,408650.0,latih,0.1672,15.0
+1129,Puri Samaritan,Denpasar,567000.0,210800.0,uji,0.1039,7.0
+1130,Puri Saron Denpasar Hotel,Denpasar,561600.0,587685.0,uji,0.055,28.0
+1131,Quest San Denpasar by ASTON,Denpasar,780328.0,620621.0,uji,0.1426,23.0
+1132,RedDoorz Plus near Mall Bali Galeria 2,Denpasar,425304.0,392210.0,latih,0.0372,23.0
+1133,RedDoorz at Hotel Dewata Indah Denpasar,Denpasar,265528.0,191783.0,latih,0.0227,14.0
+1134,RedDoorz at Serenity Inn Teuku Umar Denpasar,Denpasar,321386.0,191496.0,latih,0.0317,9.0
+1135,The Bali Rama City Hotel,Denpasar,373500.0,418776.0,latih,0.0423,31.0
+1136,The Banyumas Villa,Denpasar,931487.0,864371.0,latih,0.2401,33.0
+1137,The Rooms Apartment Bali by ARM Hospitality,Denpasar,850000.0,349350.0,latih,0.1195,9.0
+1138,The Yani Hotel Bali,Denpasar,359731.0,491442.0,latih,0.0291,38.0
+1139,Tiga Naga Villa,Denpasar,605000.0,631089.0,latih,0.1353,32.0
+1140,Townhouse Oak Princess Keisha,Denpasar,606148.0,363833.0,latih,0.1458,15.0
+1141,Urbanview Hotel Taman Suci Denpasar Bali,Denpasar,361880.0,258771.0,uji,0.0472,15.0
+1142,Urbanview Hotel Wayan Mansion,Denpasar,536800.0,342579.0,latih,0.0842,14.0
+1143,Urbanview Noja Guest House near Living World Denpasar,Denpasar,280972.0,415925.0,latih,0.033,41.0
+1144,b Hotel Bali & Spa,Denpasar,792000.0,1006449.0,latih,0.2756,48.0
+1145,ABISHA Resort Jimbaran,Jimbaran,527157.0,733837.0,uji,0.4588,60.0
+1146,AYANA Segara Bali,Jimbaran,6563392.0,1787266.0,latih,0.7063,36.0
+1147,Balangan Sea View Bungalow,Jimbaran,511569.0,1222269.0,uji,0.0987,53.0
+1148,Bali Breezz Hotel,Jimbaran,374289.0,673666.0,uji,0.1853,53.0
+1149,Bali Paragon Resort Hotel,Jimbaran,836260.0,1257368.0,latih,0.4175,61.0
+1150,Bali Stuti Jimbaran Inn,Jimbaran,724500.0,1339931.0,latih,0.3671,63.0
+1151,Baliem Resort Jimbaran,Jimbaran,817152.0,1297838.0,latih,0.2254,53.0
+1152,Balquisse Heritage Hotel,Jimbaran,5873125.0,837482.0,latih,0.898,45.0
+1153,Best Western Kamala Jimbaran,Jimbaran,892500.0,706452.0,latih,0.3285,32.0
+1154,Cove Chara,Jimbaran,449217.0,562623.0,latih,0.2586,46.0
+1155,Cove Nuansa Home,Jimbaran,291566.0,685990.0,latih,0.1256,54.0
+1156,Del Cielo Villa Jimbaran,Jimbaran,1008436.0,709625.0,latih,0.3953,32.0
+1157,FOX Hotel Jimbaran Beach Bali,Jimbaran,856807.0,947347.0,latih,0.3291,45.0
+1158,"Four Points by Sheraton Bali, Ungasan",Jimbaran,1415700.0,1001761.0,latih,0.4298,33.0
+1159,GWK View Boutique Hotel and Serviced Residence,Jimbaran,220712.0,924814.0,latih,0.0754,54.0
+1160,Green Hill Inn,Jimbaran,500000.0,558941.0,latih,0.2147,39.0
+1161,Hotel Puri Bambu,Jimbaran,1008000.0,947405.0,latih,0.5494,49.0
+1162,Infinity8 Bali - 8 Min to Nusa Dua,Jimbaran,761600.0,895170.0,latih,0.2461,43.0
+1163,Kampung 168,Jimbaran,317782.0,960414.0,latih,0.1042,54.0
+1164,Kos 168 Jimbaran,Jimbaran,301524.0,803894.0,latih,0.0511,51.0
+1165,Kubu GWK Resort,Jimbaran,1112202.0,729706.0,latih,0.293,24.0
+1166,Kupu Kupu Jimbaran Beach Club & Spa,Jimbaran,2182950.0,1437677.0,uji,0.5045,35.0
+1167,La Santa Rosa,Jimbaran,1699975.0,1010706.0,latih,0.692,42.0
+1168,Liberta Hotel Jimbaran,Jimbaran,678786.0,620556.0,latih,0.2731,34.0
+1169,MaxOneHotels at Bukit Jimbaran,Jimbaran,548059.0,616929.0,latih,0.1602,37.0
+1170,Nagara Boutique Hotel,Jimbaran,1620000.0,745569.0,latih,0.5903,34.0
+1171,Nirmala Heritage Hotel,Jimbaran,558333.0,667588.0,latih,0.2569,44.0
+1172,OYO Collection O 91125 Puri Dewa Bharata,Jimbaran,167748.0,317413.0,latih,0.0378,47.0
+1173,Palette Resort Argya Santi Jimbaran,Jimbaran,952638.0,491980.0,uji,0.5885,35.0
+1174,Parigata Resorts Jimbaran,Jimbaran,1350000.0,637699.0,latih,0.5126,30.0
+1175,Platinum Hotel Jimbaran Beach Bali,Jimbaran,1808028.0,1977479.0,latih,0.4088,48.0
+1176,Poco Poco villas by Aayan,Jimbaran,4651200.0,1160648.0,latih,0.8187,42.0
+1177,Rebels Point,Jimbaran,450000.0,686131.0,latih,0.249,53.0
+1178,RedDoorz at Villa Krisna Balangan Beach,Jimbaran,180894.0,221977.0,latih,0.0701,36.0
+1180,Sachi Guest House,Jimbaran,505369.0,716801.0,latih,0.2248,49.0
+1182,The Baliem Hotel,Jimbaran,802988.0,741185.0,uji,0.201,31.0
+1183,The Bingin Sari Jimbaran,Jimbaran,318845.0,698241.0,uji,0.1195,53.0
+1184,The Kirana Ungasan,Jimbaran,813120.0,651935.0,latih,0.2711,29.0
+1185,The Open House Jimbaran Bali,Jimbaran,3465314.0,1289286.0,latih,0.9103,48.0
+1186,The Sintesa Jimbaran Bali,Jimbaran,620103.0,771275.0,latih,0.1466,40.0
+1187,The Xotic Jimbaran Bali,Jimbaran,528791.0,350713.0,latih,0.2329,22.0
+1188,Tropico Jimbaran Bali,Jimbaran,351615.0,619152.0,latih,0.1253,50.0
+1189,Urbanview Hotel WG Jimbaran Bali,Jimbaran,184044.0,201354.0,uji,0.0798,32.0
+1190,Villa Puri Royan Jimbaran,Jimbaran,468348.0,445029.0,latih,0.3325,38.0
+1191,Vivaldi Jimbaran,Jimbaran,171113.0,622208.0,uji,0.0554,52.0
+1192,Watermark Hotel & Spa Bali,Jimbaran,2720857.0,966580.0,uji,0.7051,37.0
+1193,White Palm Uluwatu - Wellness & Recovery Retreat - 2 Min Walk to Balangan Beach,Jimbaran,1850000.0,2008934.0,latih,0.4986,52.0
+1194,Zena Surf Suite,Jimbaran,835036.0,1050941.0,uji,0.301,49.0
+1195,Zuri Express Jimbaran,Jimbaran,419458.0,714457.0,latih,0.1446,50.0
+1197,Amaris Hotel Pratama Nusa Dua,Nusa Dua,400000.0,813055.0,latih,0.0856,50.0
+1198,Amaroossa Suite Bali,Nusa Dua,524323.0,566751.0,uji,0.1761,36.0
+1199,Ammara Viila Jimbaran By Aishwarya Bali International,Nusa Dua,340000.0,512437.0,latih,0.111,45.0
+1200,Amnaya Resort Nusa Dua,Nusa Dua,2051591.0,1953612.0,latih,0.6544,55.0
+1202,Anagata 3 Tanjung Benoa Bali,Nusa Dua,4027725.0,300340.0,latih,0.7482,37.0
+1203,Anagata Hotels and Resorts Tanjung Benoa,Nusa Dua,743617.0,611894.0,latih,0.2188,28.0
+1205,Bali Nusa Dua Hotel,Nusa Dua,1444545.0,1426446.0,latih,0.5443,50.0
+1206,Bali Sunshine Nusa Dua,Nusa Dua,1323915.0,1464945.0,latih,0.4567,51.0
+1207,Benoa Sea Suites and Villas,Nusa Dua,1189292.0,1369080.0,latih,0.2113,41.0
+1209,Casa Siligita Nusa Dua,Nusa Dua,346500.0,628650.0,latih,0.0921,49.0
+1210,Cove D Ancak Villa and Bungalow,Nusa Dua,1245038.0,802676.0,latih,0.3374,26.0
+1211,Cove Jiwana Villa,Nusa Dua,1082556.0,897388.0,latih,0.2895,31.0
+1213,Djati Retreat & Yoga Lounge by Pertama Stay,Nusa Dua,2406830.0,774051.0,latih,0.6716,35.0
+1214,Graha Socio Hotel Nusa Dua Bali,Nusa Dua,1785000.0,1173761.0,latih,0.5872,39.0
+1215,Grand Hyatt Bali,Nusa Dua,5131565.0,2411999.0,latih,0.7934,44.0
+1216,Grand Whiz Hotel Nusa Dua Bali,Nusa Dua,1385736.0,995963.0,latih,0.5467,40.0
+1217,Green D'mel Bali,Nusa Dua,869738.0,1375545.0,latih,0.3798,60.0
+1218,Hilton Garden Inn Bali Nusa Dua,Nusa Dua,1104442.0,1400246.0,latih,0.3941,53.0
+1219,Hotel Santika Siligita Nusa Dua,Nusa Dua,851000.0,1603744.0,latih,0.2415,57.0
+1220,Ion Bali Benoa,Nusa Dua,517946.0,978325.0,latih,0.1361,52.0
+1221,Kawitris Hidden Homestay,Nusa Dua,1125000.0,1239118.0,uji,0.3384,45.0
+1222,Kiara Beachtown Nusa Dua,Nusa Dua,2600000.0,2445905.0,latih,0.4425,44.0
+1223,Kotoa Villa 68,Nusa Dua,352800.0,1226011.0,latih,0.0502,52.0
+1224,Kubu Benoa Guest House,Nusa Dua,454177.0,1512017.0,latih,0.2028,60.0
+1226,Mahogany Hotel,Nusa Dua,722222.0,815483.0,latih,0.1672,37.0
+1227,Marriott's Bali Nusa Dua Terrace,Nusa Dua,6171000.0,1810559.0,latih,0.7879,41.0
+1228,Marriott’s Bali Nusa Dua Gardens,Nusa Dua,3985438.0,1348252.0,latih,0.7126,37.0
+1229,Mercure Bali Nusa Dua,Nusa Dua,703010.0,1125998.0,latih,0.2559,54.0
+1230,Nivasa Hotel,Nusa Dua,444445.0,614811.0,latih,0.1226,43.0
+1231,Novotel Bali Benoa,Nusa Dua,1948100.0,2146232.0,latih,0.3647,46.0
+1232,Novotel Bali Nusa Dua,Nusa Dua,2899112.0,1761346.0,latih,0.8566,51.0
+1233,Otia Villa Nusa Dua by Premier Hospitality Asia,Nusa Dua,2255045.0,1168215.0,latih,0.3404,23.0
+1234,Palm Bamboo Hotel,Nusa Dua,797850.0,1278851.0,latih,0.306,57.0
+1235,Palm Garden Bali,Nusa Dua,903150.0,955936.0,latih,0.4114,47.0
+1236,Pandawa Hill Resort,Nusa Dua,642118.0,1177634.0,latih,0.1907,54.0
+1237,Peninsula Beach Resort,Nusa Dua,3078000.0,1698646.0,latih,0.7444,44.0
+1238,Plagoo Holiday Hotel,Nusa Dua,1019241.0,1230153.0,latih,0.2981,47.0
+1240,Puri Pandawa Resort,Nusa Dua,632907.0,1574900.0,latih,0.3723,67.0
+1241,RedDoorz near ITDC Nusa Dua,Nusa Dua,293863.0,398861.0,latih,0.0532,39.0
+1242,Renaissance Bali Nusa Dua Resort,Nusa Dua,3968800.0,2478564.0,latih,0.9183,55.0
+1243,SOL by Meliá Benoa Bali - All Inclusive,Nusa Dua,2054425.0,1778945.0,latih,0.2455,31.0
+1244,Santai Suites Nusa Dua,Nusa Dua,1320000.0,1291263.0,latih,0.5176,49.0
+1245,Sunrise Aventus Hotel Nusa Dua,Nusa Dua,1054301.0,1081016.0,latih,0.2001,35.0
+1246,The Akasea Villa Bali,Nusa Dua,810000.0,856077.0,uji,0.3487,44.0
+1248,The Crystal Luxury Bay Resort Nusa Dua,Nusa Dua,676660.0,891062.0,latih,0.1686,43.0
+1249,The Lavana Kanha Homestay near Pantai Pandawa,Nusa Dua,691416.0,355807.0,latih,0.0993,10.0
+1250,The Lerina Hotel Nusa Dua,Nusa Dua,516600.0,1091938.0,latih,0.1327,53.0
+1251,The Nest Hotel Nusa Dua,Nusa Dua,1800000.0,1228848.0,uji,0.643,43.0
+1252,The Wangsa Hotel and Villas Benoa,Nusa Dua,1638000.0,781820.0,latih,0.458,27.0
+1253,Tijili Hotel Benoa,Nusa Dua,1524079.0,2285735.0,latih,0.3411,57.0
+1254,Urbanview Hotel Rasa Sayang Inn Tanjung Benoa Bali,Nusa Dua,319397.0,496167.0,latih,0.0838,45.0
+1255,VOUK Hotel and Suites Nusa Dua Bali,Nusa Dua,1362900.0,1670143.0,latih,0.4904,57.0
+1256,Vidi Boutique Hotel,Nusa Dua,601200.0,777724.0,latih,0.1557,42.0
+1258,Agung Lembongan Bungalow,Nusa Lembongan,350000.0,554001.0,latih,0.3981,61.0
+1259,Alinn Villas,Nusa Lembongan,765993.0,1097094.0,latih,0.4562,61.0
+1260,Aura Cottage,Nusa Lembongan,1791000.0,1553418.0,latih,0.7305,55.0
+1261,Aurora Beach View,Nusa Lembongan,869400.0,1309166.0,latih,0.7488,77.0
+1262,Bagus Dream Beach Villa Lembongan,Nusa Lembongan,510000.0,1228794.0,latih,0.3381,65.0
+1263,Blue Sky Villa Ceningan by ABM,Nusa Lembongan,774900.0,739579.0,latih,0.7147,58.0
+1264,Butterfly Villas Nusa Ceningan,Nusa Lembongan,1500000.0,1055862.0,latih,0.9489,59.0
+1265,Casa Coco,Nusa Lembongan,1472727.0,780674.0,latih,0.9054,51.0
+1266,D'Camel Hotel Lembongan,Nusa Lembongan,560000.0,465807.0,uji,0.6719,51.0
+1267,D'Muncuk Huts Lembongan,Nusa Lembongan,1355219.0,998950.0,latih,0.6496,46.0
+1268,Dinatah Lembongan Villas,Nusa Lembongan,397044.0,642419.0,latih,0.5796,71.0
+1269,El Campo Mushroom,Nusa Lembongan,1656000.0,749145.0,latih,0.8658,47.0
+1271,Island Cabanas Nusa Lembongan,Nusa Lembongan,720357.0,615423.0,uji,0.782,57.0
+1272,Karang Agartha Lembongan,Nusa Lembongan,315000.0,485718.0,latih,0.7246,77.0
+1273,Kov Ceningan,Nusa Lembongan,495000.0,886967.0,latih,0.302,59.0
+1274,La Gautch Bungalow,Nusa Lembongan,1800000.0,1332449.0,latih,0.8429,56.0
+1275,Le Biu garden View,Nusa Lembongan,560000.0,624569.0,latih,0.6844,63.0
+1276,Lembongan Cempaka Villa & Restaurant by ABM,Nusa Lembongan,650760.0,439445.0,latih,0.5856,40.0
+1277,Lembongan Small Heaven Bungalow,Nusa Lembongan,1111500.0,1060190.0,latih,0.9029,67.0
+1278,Linda Beach Hotel,Nusa Lembongan,1000000.0,1117648.0,latih,0.7063,64.0
+1279,Mamamia Island Villa,Nusa Lembongan,688500.0,977765.0,latih,0.8447,80.0
+1280,Mushroom Beach Bungalows,Nusa Lembongan,600000.0,834583.0,latih,0.4192,58.0
+1281,Nusa Indah Onai Hotel,Nusa Lembongan,900000.0,1002644.0,latih,0.6131,59.0
+1282,Nusa Veranda Sunset Villas & Restaurant,Nusa Lembongan,581184.0,859151.0,latih,0.8015,79.0
+1283,Nusa View - Oceanfront Rentals,Nusa Lembongan,632553.0,843049.0,latih,0.762,74.0
+1284,Nyuh Gading HILL,Nusa Lembongan,1090932.0,802080.0,latih,0.8132,54.0
+1285,Oasis Boutique Villas,Nusa Lembongan,1620000.0,1110083.0,latih,0.9272,57.0
+1286,Paluh Beach Huts,Nusa Lembongan,720000.0,711895.0,uji,0.7207,59.0
+1287,Paus Putih Hotel,Nusa Lembongan,1239000.0,1176002.0,latih,0.6873,56.0
+1288,Pemedal Beach Resort,Nusa Lembongan,1758319.0,1332095.0,latih,0.8442,57.0
+1289,Pondooks Joglo,Nusa Lembongan,776160.0,704848.0,latih,0.8249,61.0
+1290,"Puri Sari Villas, Restaurant and Bar",Nusa Lembongan,556364.0,585366.0,latih,0.5846,55.0
+1291,Queen Villa,Nusa Lembongan,585000.0,587627.0,latih,0.7828,63.0
+1292,Radiance Ocean View Private Villas Lembongan,Nusa Lembongan,4374000.0,4687795.0,latih,0.966,75.0
+1293,Rama Garden Lembongan,Nusa Lembongan,1333166.0,516880.0,latih,0.8431,45.0
+1294,Secret Garden Bungalows,Nusa Lembongan,300000.0,596069.0,latih,0.4437,68.0
+1295,Su Casa Boutique Hotel,Nusa Lembongan,2097805.0,557606.0,latih,0.9414,48.0
+1296,Suka Beach Bungalow,Nusa Lembongan,495000.0,582563.0,latih,0.5514,59.0
+1297,Sunset Hill Lembongan,Nusa Lembongan,565850.0,735295.0,latih,0.7526,72.0
+1298,THE ULU Beach Club and Bungalows,Nusa Lembongan,1254545.0,1150245.0,uji,0.7148,56.0
+1299,The House of The Rising Tide Boutique Hotel,Nusa Lembongan,2727273.0,2141866.0,latih,0.8928,60.0
+1300,The Old Island Huts,Nusa Lembongan,765000.0,649341.0,latih,0.6709,51.0
+1301,The Palm Grove Villas,Nusa Lembongan,1109940.0,780726.0,latih,0.8568,55.0
+1302,The Parnas,Nusa Lembongan,680000.0,837035.0,latih,0.8222,74.0
+1303,The Pulau Bungalow,Nusa Lembongan,396000.0,613818.0,latih,0.6156,71.0
+1304,The Sweat Villa Warung and Spa,Nusa Lembongan,675000.0,828596.0,latih,0.6664,66.0
+1305,Tigerlillys Boutique Hotel,Nusa Lembongan,1078759.0,554654.0,latih,0.8841,50.0
+1306,Tropical Garden by TANIS,Nusa Lembongan,770000.0,1117780.0,latih,0.4733,62.0
+1307,WALET PARADISE Ceningan Villa,Nusa Lembongan,480000.0,907651.0,latih,0.6388,77.0
+1308,Wellhouse Villas,Nusa Lembongan,1020000.0,577842.0,latih,0.8948,52.0
+1309,Abian Bali Resort Amed,Amed,400500.0,518970.0,latih,0.2349,46.0
+1310,Alam Bali Beach Resort,Amed,700000.0,985517.0,latih,0.2573,50.0
+1311,Amed Cafe & Hotel Kebun Wayan,Amed,574452.0,820007.0,latih,0.5653,66.0
+1312,Amed Santorini Villa,Amed,1251000.0,1229191.0,latih,0.5634,51.0
+1313,Amed Sea Resort,Amed,600000.0,531947.0,latih,0.2973,34.0
+1314,Amed Sunset Beach,Amed,617500.0,1209269.0,latih,0.2052,56.0
+1315,Anda Amed Villas & Spa,Amed,1112650.0,1719793.0,latih,0.5573,68.0
+1316,Anugerah Villas,Amed,427500.0,557852.0,latih,0.2736,48.0
+1317,Arungan Villas,Amed,980000.0,1279595.0,uji,0.7188,71.0
+1318,Ayunan Beach Villas Amed,Amed,4154220.0,2708951.0,uji,0.7045,45.0
+1319,Bali Diversity Dive Resort,Amed,750000.0,722971.0,latih,0.4216,43.0
+1320,Beehive Cottages,Amed,1000000.0,396851.0,latih,0.7328,39.0
+1321,Blue Earth Village,Amed,977500.0,572816.0,latih,0.4123,28.0
+1322,Bukit Adi,Amed,1250000.0,474840.0,latih,0.4942,27.0
+1323,Bunga Laut Bungalow,Amed,706800.0,538156.0,latih,0.4803,38.0
+1324,COCONUT BEACH BUNGALOWs & WARUNG 2,Amed,350000.0,710330.0,latih,0.1106,52.0
+1325,Dhita Bila Bungalows & Dive,Amed,205000.0,369956.0,latih,0.0892,48.0
+1326,Emocean Beach Boutique Dive Resort,Amed,1890000.0,872597.0,uji,0.464,27.0
+1327,Gunung Agung Timur,Amed,1063525.0,431311.0,latih,0.447,25.0
+1328,Ibus Beach Hotel,Amed,1579500.0,1237524.0,latih,0.5917,45.0
+1329,Jaya Villa,Amed,583800.0,989101.0,latih,0.3034,58.0
+1330,Jemeluk Beach Bungalows,Amed,500000.0,732222.0,latih,0.2492,51.0
+1331,Jepun Hill Studios & Amed Jepun Divers,Amed,1500000.0,806055.0,latih,0.7605,44.0
+1332,Kelapa Cottage,Amed,504000.0,629840.0,latih,0.237,45.0
+1333,Le Jardin,Amed,720000.0,650141.0,latih,0.5853,49.0
+1334,Mejore Beach Hotel,Amed,800800.0,917333.0,latih,0.2031,40.0
+1335,Melasti Mountain Villas Amed,Amed,1140000.0,1043429.0,latih,0.5359,47.0
+1336,Oasis,Amed,1080800.0,963215.0,latih,0.6276,51.0
+1337,Ocean Resort Amed,Amed,500000.0,741001.0,latih,0.1767,48.0
+1338,Pakel's Bali Villas,Amed,380000.0,922055.0,uji,0.0693,52.0
+1339,Salt Resort & Spa,Amed,896000.0,2021666.0,uji,0.411,68.0
+1340,Sama Villa Amed,Amed,1773270.0,586378.0,latih,0.7693,40.0
+1341,Seamount Hotel Amed,Amed,810000.0,1264484.0,latih,0.2704,54.0
+1342,Sukun Babonsay Villas,Amed,1060000.0,894504.0,latih,0.7831,57.0
+1343,The Padi Amed,Amed,405000.0,462412.0,latih,0.1408,36.0
+1344,Villa Sky Dancer - Bali,Amed,972000.0,1155152.0,latih,0.296,46.0
+1345,Villa di Amed,Amed,495000.0,594471.0,latih,0.2969,47.0
+1346,1000 Dream Bungalow,Lovina,1361603.0,847079.0,latih,0.3967,29.0
+1347,Alamanda Lovina Resort,Lovina,1806250.0,761332.0,latih,0.8527,46.0
+1348,Aneka Lovina Villas & Spa,Lovina,980000.0,927126.0,uji,0.2668,35.0
+1349,Astina Hotel,Lovina,350000.0,914177.0,latih,0.0793,53.0
+1350,Azana Style Hotel Lovina Bali,Lovina,522500.0,512755.0,latih,0.2167,34.0
+1351,Bali Paradise Hotel Boutique Resort,Lovina,712000.0,644114.0,latih,0.382,39.0
+1352,Bali Taman Beach Resort & Spa Lovina,Lovina,880600.0,1043118.0,latih,0.2498,44.0
+1353,Binaria Museum Hotel,Lovina,815000.0,593472.0,latih,0.5772,42.0
+1354,Brits Resort Lovina,Lovina,1236000.0,509861.0,latih,0.536,30.0
+1355,Gama Stay,Lovina,193500.0,332891.0,latih,0.1356,50.0
+1356,Grand Melka Hotel,Lovina,900000.0,429723.0,latih,0.4939,29.0
+1357,Hotel Chonos,Lovina,214500.0,382093.0,latih,0.0962,48.0
+1358,Hotel Dupa,Lovina,134865.0,299207.0,latih,0.1017,52.0
+1359,Hotel My New Lovina,Lovina,585000.0,525727.0,latih,0.3304,36.0
+1360,Ju'Blu Hotel,Lovina,750000.0,532451.0,latih,0.5958,42.0
+1361,K's Beach Resort,Lovina,1250000.0,612446.0,uji,0.5034,30.0
+1362,Kubu Elsa Bali,Lovina,770000.0,557317.0,latih,0.6266,44.0
+1363,Lemon Tree Hotel Bali,Lovina,617500.0,441935.0,latih,0.5069,38.0
+1364,Lovina Beach Club & Resort,Lovina,1679483.0,1500556.0,latih,0.5051,45.0
+1365,Lovina Beach Hotel,Lovina,285000.0,661766.0,latih,0.0877,52.0
+1366,Lovina Haven Boutique Resort,Lovina,1555200.0,1149758.0,latih,0.3575,31.0
+1367,Lovinalife Room & Cafe,Lovina,617400.0,421753.0,latih,0.4398,33.0
+1368,Lusa Beach Studios Lovina,Lovina,1050000.0,529808.0,uji,0.4992,30.0
+1369,Padmasari Resort Lovina,Lovina,2430000.0,902308.0,latih,0.6921,37.0
+1370,Penginapan Sedap Malam,Lovina,150000.0,320769.0,latih,0.1718,55.0
+1371,Puri Saron Hotel Baruna Beach Lovina,Lovina,714000.0,718257.0,latih,0.1561,32.0
+1372,Rambutan Boutique Hotel,Lovina,550000.0,963177.0,latih,0.4764,67.0
+1373,Rini hotel,Lovina,373091.0,490691.0,latih,0.3192,51.0
+1374,Rumi Bumi Lovina - A Home For Unhurried Days,Lovina,631125.0,453720.0,latih,0.3428,30.0
+1375,Suma Beach Hotel,Lovina,475200.0,975548.0,latih,0.1281,53.0
+1376,THE LAVIANA HOTEL,Lovina,746999.0,522191.0,latih,0.4601,35.0
+1377,Taman Lily's Hotel,Lovina,200000.0,361077.0,latih,0.1298,50.0
+1378,The Central Lovina Hotel & Restaurant,Lovina,380000.0,498812.0,uji,0.1977,45.0
+1379,Villa Lumbalumba,Lovina,655500.0,642283.0,uji,0.583,52.0
+1380,Villa Manayasa,Lovina,526500.0,631759.0,latih,0.5227,58.0
+1381,Arkaluna Resort & Adventure,Kintamani,2850998.0,1655278.0,latih,0.915,53.0
+1382,Arkatama Lumbung Bali Kintamani with Lake View,Kintamani,486818.0,513864.0,latih,0.2827,40.0
+1383,Batur Cabins,Kintamani,4200000.0,1485944.0,uji,0.9278,48.0
+1384,Belvilla Break Coffee Kintamani,Kintamani,733481.0,503938.0,latih,0.3702,30.0
+1385,Belvilla Serene Paradise Resort Batur Hot Spring,Kintamani,360850.0,476992.0,latih,0.1953,45.0
+1386,Black Lava Camp Kintamani,Kintamani,448332.0,1128699.0,latih,0.1986,58.0
+1387,Black Wood Cabin,Kintamani,1425600.0,603042.0,uji,0.7585,41.0
+1388,Break Villa Kintamani,Kintamani,642068.0,458120.0,latih,0.2127,23.0
+1389,Bukit Catu Bungalows,Kintamani,360000.0,1503749.0,latih,0.2137,61.0
+1390,Caldera Hotel & Restaurant,Kintamani,463388.0,1076187.0,uji,0.3023,63.0
+1391,Danu Kuning Villa,Kintamani,638182.0,1185074.0,latih,0.3839,64.0
+1392,El Lago Hotel,Kintamani,956181.0,724896.0,latih,0.6429,46.0
+1393,Faro Cabin Kintamani,Kintamani,717709.0,894446.0,uji,0.4021,53.0
+1394,Kamaru Villa Kintamani,Kintamani,723601.0,1341826.0,latih,0.5703,73.0
+1395,Kintamani Sari Hills,Kintamani,821947.0,878525.0,latih,0.6569,59.0
+1396,Lava Mist Kintamani,Kintamani,1328400.0,979089.0,uji,0.795,53.0
+1397,Lava Sky Kintamani,Kintamani,1046115.0,718202.0,latih,0.6113,42.0
+1398,Mount Valley Inn Kintamani,Kintamani,2490750.0,2843955.0,uji,0.7516,67.0
+1399,Mountain Peak Kintamani,Kintamani,567000.0,573538.0,uji,0.4506,47.0
+1400,Payang Cabin Kintamani,Kintamani,896670.0,668926.0,latih,0.5791,43.0
+1401,Pondok Devana Kintamani,Kintamani,1093500.0,906516.0,latih,0.7664,55.0
+1402,Pramana Zahill Kintamani,Kintamani,1139871.0,1514706.0,uji,0.6831,70.0
+1403,Ruma Mahavidna,Kintamani,1088640.0,1258844.0,latih,0.4986,55.0
+1404,Segara Healing Bali Natural Hot Spring,Kintamani,355500.0,714554.0,latih,0.1783,55.0
+1405,Stone Ridge Kintamani,Kintamani,2211786.0,1056630.0,latih,0.8354,46.0
+1406,Tegal Sari Cabin Kintamani,Kintamani,1093500.0,990097.0,latih,0.8027,60.0
+1407,The Casa Lunamoon,Kintamani,890463.0,806210.0,latih,0.3084,35.0
+1408,The Witari Kintamani,Kintamani,856575.0,888822.0,uji,0.6455,58.0
+1409,Tira Vilagna Suites & Spa,Kintamani,1325464.0,1099795.0,latih,0.8017,57.0
+1410,Tropical Kasbah Omara,Kintamani,6127650.0,1639858.0,latih,0.9523,48.0
+1411,Atres Sari Resort,Munduk,609443.0,853992.0,latih,0.6822,71.0
+1412,BINTANG MUNDUK,Munduk,1100000.0,929085.0,latih,0.8217,59.0
+1413,Camaradvipa Retreat Munduk,Munduk,1053000.0,1392194.0,latih,0.7993,75.0
+1414,Geriya Sena,Munduk,493107.0,753242.0,latih,0.6478,73.0
+1415,Giriwood Hotel & Villa,Munduk,2105000.0,1041683.0,latih,0.9554,53.0
+1416,Gumi Ayu EcoStay,Munduk,1001160.0,722715.0,latih,0.8524,55.0
+1417,Kraras Munduk The Room & DonBiyu Rooftop Rendezvous Restaurant,Munduk,498950.0,581331.0,latih,0.7459,68.0
+1418,Lesong Hotel and Restaurant,Munduk,1210970.0,1039703.0,latih,0.9169,64.0
+1420,MAYURA BALI VILLA,Munduk,1530000.0,1138503.0,latih,0.9231,60.0
+1421,Manigelang Villa,Munduk,828000.0,1197996.0,latih,0.8438,81.0
+1422,Merlyn Meadows Retreat,Munduk,901120.0,944073.0,latih,0.6821,60.0
+1423,Munduk Cabins,Munduk,9294615.0,928072.0,uji,0.9938,50.0
+1424,Munduk Harum Cabin,Munduk,405000.0,869522.0,latih,0.6815,81.0
+1425,Munduk Heaven Luxury Villas,Munduk,1240839.0,857029.0,latih,0.8288,53.0
+1426,Munduk Tentrem Resort,Munduk,4140000.0,1205443.0,latih,0.9812,50.0
+1427,"Ocean & Mountain View Villa, Waterfalls, Munduk Eco-Luxe by Santrian",Munduk,4663471.0,1911752.0,latih,0.986,52.0
+1428,"Puri Sunny Guest House , Munduk",Munduk,540000.0,918209.0,latih,0.6937,77.0
+1429,Shankara Munduk Bali,Munduk,3729375.0,1578062.0,uji,0.965,52.0
+1431,Swar Bali Lodge,Munduk,459491.0,871035.0,latih,0.6934,80.0
+1432,Tegal Luwih Cabin,Munduk,573750.0,756608.0,latih,0.7608,73.0
+1433,VILLA IPSA,Munduk,834546.0,958734.0,latih,0.704,65.0
+1434,Wimala Farm House,Munduk,972972.0,1168410.0,latih,0.7595,70.0
+1437,Cinze Villas and Hot Spring,Kubupenlokan,1661750.0,1761159.0,latih,0.4897,51.0
+1438,Hotel Segara Kedisan Kintamani,Kubupenlokan,412364.0,759147.0,latih,0.0754,48.0
+1439,Inaka Cabin And Natural Hot Springs Kintamani,Kubupenlokan,1761818.0,727377.0,latih,0.4909,28.0
+1440,Kintamani Breeze,Kubupenlokan,908708.0,984055.0,latih,0.4346,49.0
+1441,Lake Batur Villa,Kubupenlokan,739152.0,664009.0,latih,0.1937,29.0
+1443,Maisaba Kintamani Luxury Cabin and Bistro,Kubupenlokan,1750000.0,788287.0,uji,0.4703,27.0
+1444,Mastaka Villa Kintamani,Kubupenlokan,990000.0,679600.0,latih,0.4359,33.0
+1445,Mount Valley Inn,Kubupenlokan,1865455.0,3340342.0,latih,0.5129,69.0
+1446,Mountview Bali,Kubupenlokan,463636.0,460145.0,uji,0.2221,34.0
+1447,Pulestis Glamping,Kubupenlokan,687930.0,468408.0,latih,0.1166,17.0
+1448,Rumah pinggan private pool,Kubupenlokan,834545.0,1248358.0,latih,0.2504,52.0
+1449,Sari Sky Bali,Kubupenlokan,985608.0,591309.0,latih,0.2389,20.0
+1450,Star Hill Kintamani,Kubupenlokan,542005.0,750166.0,latih,0.2566,50.0
+1453,The Dream Hill Bali - Kintamani,Kubupenlokan,1728000.0,1352202.0,latih,0.5104,41.0
+1454,The Infinity Kintamani With Natural Hot Spring,Kubupenlokan,818182.0,828426.0,latih,0.5111,50.0
+1455,Tiing Bali,Kubupenlokan,357873.0,354208.0,latih,0.1172,29.0
+1456,Tribhuwana Padma Lake Resort,Kubupenlokan,999999.0,1007833.0,uji,0.2584,37.0
+1457,Umah Nanda Kintamani,Kubupenlokan,371809.0,483494.0,latih,0.1983,44.0
+1458,Under hill bali,Kubupenlokan,834545.0,1004565.0,latih,0.159,40.0
+1459,Volcano Cabins,Kubupenlokan,494409.0,623766.0,uji,0.1376,41.0
+1460,Bali Jungle Resort,Tegalalang,412269.0,760639.0,latih,0.4537,67.0
+1461,Campuhan Sebatu Resort,Tegalalang,1363417.0,840332.0,latih,0.9324,55.0
+1462,Casa De Brillo Tegallalang,Tegalalang,540000.0,1078126.0,latih,0.5622,74.0
+1463,Casa Maddu,Tegalalang,1453500.0,1165863.0,latih,0.8465,58.0
+1464,Danakha Villa Ubud,Tegalalang,990000.0,663906.0,uji,0.7698,49.0
+1465,Graha Dwarkavati Ubud by Sidhi Hospitality Experiences,Tegalalang,426026.0,921516.0,latih,0.5523,75.0
+1466,Grand Campuhan,Tegalalang,1813050.0,1083180.0,latih,0.8771,52.0
+1467,Hoshi Jungle Resort by Dhananjaya Hospitality,Tegalalang,2662710.0,992757.0,latih,0.9619,50.0
+1468,Jungleight Bali,Tegalalang,5957973.0,3413926.0,latih,0.9885,57.0
+1469,Lawani Resort,Tegalalang,1332936.0,1384769.0,latih,0.8837,70.0
+1470,Maru Fortuna by Aayan,Tegalalang,1056000.0,1055713.0,latih,0.8425,66.0
+1471,Sebatu Paradise Villa,Tegalalang,797977.0,617907.0,uji,0.6484,47.0
+1472,Sebatu Tulen Villa,Tegalalang,792000.0,848368.0,latih,0.8282,68.0
+1473,Tanta Escape,Tegalalang,842724.0,929362.0,latih,0.7264,64.0
+1474,The Alugara Suite & Spa,Tegalalang,481414.0,2009783.0,uji,0.627,81.0
+1475,The Lumbung Jaya Resort,Tegalalang,2770200.0,1285338.0,uji,0.9266,50.0
+1476,ULU Valley Retreat,Tegalalang,2330934.0,2109768.0,latih,0.921,66.0
+1477,Ubud nadi villa,Tegalalang,526500.0,943028.0,latih,0.5934,73.0
+1478,Uma Sebatu Villa Ubud,Tegalalang,1200000.0,2046722.0,uji,0.8923,87.0
+1479,ArtVilla Sidemen River,Sidemen,673200.0,901655.0,latih,0.9909,85.0
+1480,Arta dani villas,Sidemen,900000.0,755013.0,latih,0.9969,67.0
+1481,Lumbung Umaluah Villa,Sidemen,630000.0,641850.0,latih,0.9971,74.0
+1482,Makna Homestay and Spa,Sidemen,1087500.0,613184.0,latih,0.9983,57.0
+1483,Papahan Bali,Sidemen,800000.0,937086.0,latih,0.9942,80.0
+1484,Pondok Kukuh Sidemen,Sidemen,400000.0,535937.0,uji,0.9925,85.0
+1485,Rumah Sidemen,Sidemen,519750.0,810925.0,latih,0.9944,91.0
+1486,The River Island Sidemen,Sidemen,1400000.0,891738.0,latih,0.9973,59.0
+1487,Unik Cottage,Sidemen,1215000.0,870962.0,latih,0.9939,62.0
+1488,Velonia Iseh,Sidemen,432540.0,803074.0,latih,0.9886,94.0
+1491,Eclipse Kerobokan,Kerobokan,315000.0,359988.0,latih,0.3779,49.0
+1492,Koji Collection,Kerobokan,760500.0,511593.0,latih,0.799,50.0
+1493,Mailaku House,Kerobokan,368443.0,482657.0,latih,0.6068,65.0
+1494,Metta Agara,Kerobokan,612000.0,509061.0,latih,0.7328,54.0
+1495,Pondok Syariah Denpasar Mitra RedDoorz,Kerobokan,217007.0,185237.0,uji,0.3764,37.0
+1496,Puri Rama Guest House Denpasar Bali,Kerobokan,449190.0,283823.0,uji,0.6676,42.0
+1497,RedDoorz @ Jalan Gunung Talang Mahendradatta,Kerobokan,283649.0,338604.0,latih,0.4706,55.0
+1500,Urbanview Hotel Arta Guna Casa Mahendradatta,Kerobokan,227170.0,140692.0,uji,0.3324,25.0
+1503,Container Smart Stay CSS,Bedugul,507141.0,838368.0,latih,0.3211,58.0
+1504,Dedanau Hotel,Bedugul,1187521.0,1137648.0,latih,0.6573,55.0
+1505,Kabinku Bali,Bedugul,950000.0,1410168.0,latih,0.6581,72.0
+1507,Mesari Hill Glamping,Bedugul,1305000.0,1091114.0,uji,0.5657,45.0
+1508,Pelangi Homestay Bedugul RedPartner,Bedugul,237685.0,528327.0,uji,0.0723,51.0
+1509,Pondanu Cabins By The Lake,Bedugul,1649531.0,1797371.0,latih,0.6986,62.0
+1510,Pondanu Living,Bedugul,1147500.0,986962.0,latih,0.6868,53.0
+1511,Puncak Lestari Villa Bedugul by BIJAK,Bedugul,720000.0,654256.0,latih,0.3801,39.0
+1512,Sai Wana Cabin Bedugul,Bedugul,1575000.0,786721.0,latih,0.5942,35.0
+1514,Umah lumbung bedugul,Bedugul,650000.0,989826.0,uji,0.3566,58.0
+1515,Warung Rekreasi Bedugul,Bedugul,1505880.0,958651.0,uji,0.6398,41.0
+1516,Bali Palms Resort,Candidasa,1170000.0,899888.0,latih,0.848,57.0
+1517,Bali Seascape Beach Club,Candidasa,1002375.0,1316703.0,latih,0.9008,80.0
+1518,Bungalow Geringsing,Candidasa,517500.0,798115.0,latih,0.7792,79.0
+1520,Ganesh Beach Hotel,Candidasa,850000.0,1147007.0,latih,0.8582,79.0
+1521,Hotel Genggong,Candidasa,1519035.0,899515.0,latih,0.878,52.0
+1522,Neano Escape,Candidasa,3320000.0,661820.0,uji,0.9857,50.0
+1523,Nusa Indah Candidasa,Candidasa,1470150.0,1140941.0,uji,0.9398,62.0
+1525,Rama Shinta Hotel Candidasa,Candidasa,775977.0,632086.0,latih,0.9535,64.0
+1526,Sagara Candidasa by AHM,Candidasa,1033290.0,1473400.0,latih,0.9359,85.0
+1527,Temple Cafe & Seaside Cottages,Candidasa,376470.0,487123.0,latih,0.9114,80.0
+1528,The ARIRAS Resort,Candidasa,911250.0,486968.0,latih,0.9031,51.0
+1529,The Water Garden Hotel,Candidasa,660363.0,640194.0,uji,0.924,69.0
+1530,Balian Seaview Surf Villas,Balian,300000.0,563813.0,latih,0.2689,58.0
+1532,Collection O Dukuh Segara Guest House,Balian,317108.0,438635.0,latih,0.1646,45.0
+1533,Collection O near Nusa Penida Beach formerly Exotic Nusa Penida,Balian,301910.0,151787.0,latih,0.2947,20.0
+1534,Collection O near Pantai Nusadua formerly Palm Bamboo Hotel,Balian,1221443.0,359091.0,uji,0.7926,41.0
+1535,Dancenter Premium Legian Hotel,Balian,442525.0,255573.0,uji,0.4934,32.0
+1536,Hotel O near Garuda Wisnu Kencana formerly Bukit Hijau Residence,Balian,309290.0,484564.0,uji,0.3684,59.0
+1538,Hotel O near Mookiland Park Bali formerly Wiranti Jeneng Guest House,Balian,433097.0,450312.0,latih,0.4677,49.0
+1540,Pondok Hari Baik,Balian,1080000.0,847385.0,latih,0.6047,45.0
+1541,Townhouse Oak @lebak Bene Near Kuta Beach,Balian,300419.0,281756.0,latih,0.1882,31.0
+1543,Bubble 6 - Romantic Bath Bubble Stay Ubud,Tampaksiring,2818345.0,1110915.0,latih,0.9988,53.0
+1544,Bubble 7 - Cozy Bubble Retreat White Bath Ubud,Tampaksiring,2818345.0,1106077.0,uji,0.9988,53.0
+1545,Bubble 8 - Private Pool Jungle Escape Ubud,Tampaksiring,3162340.0,1101261.0,latih,0.999,52.0
+1547,Casa Fortuna Villa Ubud by Mahaputra,Tampaksiring,521033.0,1112496.0,uji,0.966,95.0
+1549,Kailash Romantic 1BR Ricefield Villa Ubud with Private Pool,Tampaksiring,1875000.0,1571823.0,latih,0.9967,67.0
+1550,Kawiya Healing Retreat Sanctuary By Bali Cabin,Tampaksiring,793962.0,2785767.0,latih,0.9835,99.0
+1551,Puri Diamond Villas,Tampaksiring,1081575.0,2678805.0,latih,0.9965,98.0
+1554,Agrapana Beach Villa - True Exotic Balinese Experience,Gianyar,1547265.0,2893523.0,uji,0.3406,62.0
+1555,Bubble Hotel Bali Ubud - Adults Only,Gianyar,2632396.0,650480.0,latih,0.8303,42.0
+1556,Dante Guesthouse,Gianyar,658750.0,349774.0,latih,0.2682,19.0
+1557,Gianyar Hotel,Gianyar,324000.0,456816.0,latih,0.1455,45.0
+1558,Kubu Selat Villa and Glamping,Gianyar,454500.0,410163.0,latih,0.1513,27.0
+1559,Odessa Village by GenuineHost,Gianyar,702308.0,810142.0,uji,0.2146,41.0
+1560,Puri Saron Hotel Madangan - Gianyar,Gianyar,735469.0,577408.0,latih,0.2703,29.0
+1561,RV Hotel Gianyar,Gianyar,499800.0,737765.0,latih,0.1409,46.0
+1562,Rumah Luwih Bali by IHG,Gianyar,1626939.0,1928819.0,latih,0.3814,50.0
+1563,Taman Prakerti Bhuana Hotel,Gianyar,1134000.0,1023441.0,latih,0.2837,34.0
+1564,Tiny House Gianyar RedPartner,Gianyar,203770.0,341579.0,latih,0.0485,45.0
+1566,Villa Casablanca Surf Keramas,Gianyar,874800.0,1322402.0,latih,0.4207,61.0
+1567,Winy House,Gianyar,217739.0,415100.0,latih,0.0538,48.0
