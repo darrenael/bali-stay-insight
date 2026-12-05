@@ -1,0 +1,24 @@
+[theme]
+base = "light"
+primaryColor = "#0095AE"
+backgroundColor = "#F7EEE5"
+secondaryBackgroundColor = "#FFE8D1"
+textColor = "#2A1F1D"
+baseRadius = "0.5rem"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+headingFont = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+showWidgetBorder = true
+redColor = "#9F0909"
+blueColor = "#0A8598"
+blueBackgroundColor = "#DDF4F8"
+blueTextColor = "#06505C"
+
+[theme.sidebar]
+primaryColor = "#0095AE"
+textColor = "#0A3D4D"
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+enableStaticServing = true
