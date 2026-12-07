@@ -103,6 +103,10 @@ st.html("""<style>
 .info .ii {color: #0A6E80; font-size: .8em;}
 .info[open] .ii {color: #fff; background: #0A6E80; border-radius: 50%; padding: 0 .25em;}
 .info .mut {font-size: clamp(11px, .85vw, 14px); margin-top: .2rem;}
+.st-key-cari {gap: .2rem !important; flex-wrap: nowrap !important;}
+.st-key-cari [data-testid="stElementContainer"]:has(input) {flex: 1 1 auto;}
+.st-key-det_q_hapus button {padding: 0 .3rem; min-height: 0;}
+.st-key-det_q_hapus button span {color: #0A6E80;}
 </style>""")
 
 # --- judul + navigasi (rasio kolom SAMA di semua halaman supaya ukuran tombol tidak berubah)
@@ -135,8 +139,22 @@ with kiri:
     with st.container(key="card_daftar"):
         st.html('<div class="ct">Daftar Rekomendasi Hotel</div>')
         c1, c2 = st.columns([1, 1], vertical_alignment="center")
-        q = c1.text_input("Cari hotel", placeholder="Cari nama hotel…", icon=":material/search:", label_visibility="collapsed")
-        pilihan = st.pills("Saring", [*KRITERIA, *FAS], selection_mode="multi", label_visibility="collapsed", key="det_saring") or []
+        with c1.container(horizontal=True, vertical_alignment="center", gap=None, key="cari"):
+            q = st.text_input("Cari hotel", placeholder="Cari nama hotel…", icon=":material/search:", label_visibility="collapsed", key="det_q")
+            if q:   # tombol × untuk mengosongkan pencarian
+                st.button("", icon=":material/close:", key="det_q_hapus", type="tertiary", help="Hapus pencarian",
+                          on_click=lambda: S.update(det_q=""))
+        # fasilitas ikut pilihan di Market Overview (S.fas_pilih); kriteria (sarapan, pembatalan, beachfront) disimpan di S.krit_pilih
+        S.setdefault("fas_pilih", [])
+        S.setdefault("krit_pilih", [])
+        S["det_saring"] = [x for x in S.krit_pilih if x in KRITERIA] + [x for x in S.fas_pilih if x in FAS]
+
+        def simpan_saring():
+            S.krit_pilih = [x for x in S.det_saring if x in KRITERIA]
+            S.fas_pilih = [x for x in S.det_saring if x in FAS]
+
+        pilihan = st.pills("Saring", [*KRITERIA, *FAS], selection_mode="multi", label_visibility="collapsed", key="det_saring",
+                           on_change=simpan_saring) or []
         fl = [x for x in pilihan if x in KRITERIA]
         ff = [x for x in pilihan if x in FAS]
         vs = v[v.nama.str.contains(q, case=False, regex=False, na=False)] if q else v
