@@ -14,6 +14,8 @@ NAMA_SKOR = "Value Score"
 S = st.session_state
 S.setdefault("beh_tab", "A")
 TEAL, MERAH, GELAP = "#0095AE", "#CD0B0B", "#1b1b1b"
+# toolbar grafik: hanya tombol "reset zoom" (muncul saat kursor di atas grafik); klik dua kali di grafik juga mengembalikan tampilan
+CFG = {"displayModeBar": "hover", "modeBarButtons": [["resetScale2d"]], "displaylogo": False}
 
 # semua angka di halaman ini dibaca dari data/model.json (dibuat oleh prep_data.py dari dataset final)
 M = json.load(open("data/model.json", encoding="utf-8"))
@@ -147,6 +149,7 @@ table.bd .bdg {background: #0095AE; color: #fff; border-radius: 999px; padding: 
        border-radius: .6vw; padding: .7vw 1vw; margin: .3vw 0 .8vw;}
 .rek {display: grid; grid-template-columns: 1fr 1fr; gap: 2.4vw;}
 ul.li {margin: .2vw 0 0; padding-left: 1.2vw;} ul.li li {font-size: clamp(12px, .94vw, 16px); color: #1b1b1b; line-height: 1.5; margin-bottom: .35vw;}
+[data-testid="stPlotlyChart"] .nsdrag, [data-testid="stPlotlyChart"] .ndrag, [data-testid="stPlotlyChart"] .sdrag {pointer-events: none !important;}   /* label faktor/wilayah tidak bisa ditarik naik-turun; zoom kotak tetap bisa */
 </style>""")
 aktif = S.beh_tab.lower()
 st.html(f"<style>.st-key-tab_{aktif} button {{background: {TEAL} !important; border-color: {TEAL} !important;}} .st-key-tab_{aktif} button p {{color: #fff !important;}}</style>")
@@ -265,7 +268,7 @@ with kd.container(key="card_data", height="stretch"):
     kosong = dict(list(M["kosong"].items())[:10])
     fig = bar_efek(kosong, lambda v: dec(v, 1) + "%", 240, warna_tunggal=MERAH)
     fig.update_layout(margin=dict(r=45))   # ruang untuk label persen di ujung batang
-    st.plotly_chart(fig, width="stretch", config={"displayModeBar": False}, key="pl_kosong")
+    st.plotly_chart(fig, width="stretch", config=CFG, key="pl_kosong")
     st.html('<div class="kc">Sebagian besar kosong bersifat wajar: <i>harga_asli_rp</i> hanya terisi kalau hotel sedang diskon, '
             'dan <i>rating_skor</i> kosong untuk hotel yang belum punya ulasan. '
             'Harga, koordinat, wilayah, sarapan, pembatalan, dan diskon terisi 100%.</div>')
@@ -276,6 +279,8 @@ with kc.container(key="card_catatan", height="stretch"):
             'Belum ada luas kamar, tipe kamar mewah, atau bintang hotel.</li>'
             f'<li>Daftar {M["n_wilayah"]} wilayah mengikuti filter Booking.com pada satu tanggal; Tanah Lot dan Tabanan digabung ke Canggu karena tidak ada di daftar itu.</li>'
             f'<li>{num(ALUR["dihapus"])} hotel dihapus karena harga atau info kamarnya tidak tersedia; {num(M["n_hotel"] - M["n_model"])} hotel tanpa rating tidak ikut dimodelkan.</li>'
+            '<li>Harga diambil pada 9 September 2026, jauh sebelum tanggal menginap. Menjelang libur Natal harga cenderung naik, '
+            'jadi harga di Booking.com saat ini bisa berbeda (umumnya lebih mahal) dari harga di dashboard.</li>'
             '<li>Clustering sempat diuji untuk mengelompokkan hotel, tetapi tidak dilanjutkan karena kelompok yang terbentuk tidak terpisah dengan jelas.</li>'
             '</ul>')
 
@@ -318,7 +323,7 @@ with st.container(key="card_model"):
             ticks = dict(type="log", tickvals=[.2, .5, 1, 2, 5, 10, 20], ticktext=["0,2", "0,5", "1", "2", "5", "10", "20"], gridcolor="rgba(0,0,0,.08)")
             fig.update_xaxes(title="Harga aktual", **ticks)
             fig.update_yaxes(title="Harga wajar (prediksi model)", **ticks)
-            st.plotly_chart(grafik(fig, 360), width="stretch", config={"displayModeBar": False}, key="pl_scatter")
+            st.plotly_chart(grafik(fig, 360), width="stretch", config=CFG, key="pl_scatter")
             st.html(f'<div class="kc">Titik biru tua = data uji, biru muda = data latih. Garis putus-putus: harga aktual sama dengan harga wajar; '
                     f'titik di atas garis berarti hotel lebih murah dari harga wajarnya. R² latih {dec(REG["r2_latih"])}, R² uji {dec(REG["r2_uji"])}; '
                     f'rata-rata prediksi meleset sekitar ×{dec(np.exp(REG["rmse_log"]), 1)} dari harga aktual.</div>')
@@ -330,7 +335,7 @@ with st.container(key="card_model"):
             wil = sorted(((k, v) for k, v in ef.items() if k.startswith("Wilayah")), key=lambda kv: kv[1])
             pilihan = {**fitur, **dict(wil[-3:]), **dict(wil[:1])}   # semua fitur + 3 wilayah termahal + 1 termurah
             st.plotly_chart(bar_efek({k: (np.exp(v) - 1) * 100 for k, v in pilihan.items()}, lambda v: f"{v:+.0f}%".replace("-", "−")),
-                            width="stretch", config={"displayModeBar": False}, key="pl_efek")
+                            width="stretch", config=CFG, key="pl_efek")
             st.html(f'<div class="kc">Persen = perubahan harga yang berkaitan dengan faktor itu, dengan faktor lain tetap. Wilayah dibandingkan dengan '
                     f'{M["pembanding"]}. Ini hubungan dalam data, bukan sebab-akibat.</div>')
     else:
@@ -350,7 +355,7 @@ with st.container(key="card_model"):
                     f'<div class="lgd"><i style="background:{TEAL}"></i>menaikkan peluang<i style="background:{MERAH}"></i>menurunkan peluang</div>')
             top = dict(sorted(KLS["pengaruh"].items(), key=lambda kv: -abs(kv[1]))[:12])
             st.plotly_chart(bar_efek(top, lambda v: f"{v:+.2f}".replace(".", ",").replace("-", "−")), width="stretch",
-                            config={"displayModeBar": False}, key="pl_impb")
+                            config=CFG, key="pl_impb")
             st.html(f'<div class="kc">12 faktor dengan pengaruh terbesar. Angka = koefisien regresi logistik dari data yang sudah distandarkan, '
                     f'jadi besarnya bisa dibandingkan antarfaktor. Wilayah dibandingkan dengan {M["pembanding"]}.</div>')
 
