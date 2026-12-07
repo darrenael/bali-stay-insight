@@ -134,7 +134,9 @@ with kiri:
         st.html('<div class="tx rumus"><i>P</i><sub>harga</sub> = peringkat persentil seberapa murah harga hotel dibanding harga wajarnya (0–1)<br>'
                 '<i>P</i><sub>rating</sub> = peluang hotel mendapat rating ≥ 8,5 (0–1)</div>'
                 f'<span class="lg" style="background:#D5EEDD">≥ 70 🎁 {LENCANA}</span><span class="lg" style="background:#FFF0C8">50–69 Worth a Look</span>'
-                '<span class="lg" style="background:#F9D5CF">&lt; 50 Think Twice</span>')
+                '<span class="lg" style="background:#F9D5CF">&lt; 50 Think Twice</span>'
+                '<div class="tx" style="font-size:.9em; color:#555; margin-top:.2vw;"><i>Catatan:</i> label merah tidak berarti hotel '
+                'tersebut buruk, hanya harganya relatif kurang sepadan dibandingkan hotel lain dengan kualitas serupa.</div>')
 
     with st.container(key="card_daftar"):
         st.html('<div class="ct">Daftar Rekomendasi Hotel</div>')
