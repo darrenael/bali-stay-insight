@@ -7,7 +7,7 @@ pg = st.navigation([
     st.Page("app_pages/home.py", title="Home", icon=":material/home:", default=True),
     st.Page("app_pages/eksplorasi.py", title="Market Overview", icon=":material/map:"),
     st.Page("app_pages/detail.py", title="Hotel Finder", icon=":material/hotel:"),
-    st.Page("app_pages/behind.py", title="Insights", icon=":material/science:"),
+    st.Page("app_pages/behind.py", title="Insights", icon=":material/lightbulb:"),
     st.Page("app_pages/about.py", title="About", icon=":material/info:"),   # halaman paralel, dibuka dari sidebar / Home
 ], position="hidden")
 
@@ -32,7 +32,15 @@ SB_CSS = """<style>
 .fl {font-size: 14.77px; font-weight: 700; color: #0A3D4D; border-bottom: 1px solid #0A3D4D; padding-bottom: 2px; margin: 10px 0 2px;}
 .ends {display: flex; justify-content: space-between; font-size: 12.24px; font-weight: 700; color: #0A3D4D; margin-top: -13px;}
 .chip.plus {display: inline-block; font-size: 14.77px; font-weight: 700; color: #0A3D4D; border: 1px solid #0095AE; border-radius: 999px; padding: 2px 11px;}
-.st-key-wil {background: rgba(160,245,255,.55); border-radius: 14px; padding: 12px 12px 8px;}
+.st-key-wil {background: rgba(160,245,255,.55); border-radius: 14px; padding: 12px 12px 8px; gap: 6px;}
+.st-key-wil [data-testid="stButtonGroup"] button {background: rgba(255,255,255,.55); border: 1px solid #0095AE; border-radius: 999px; min-height: 0; padding: 2px 11px;}
+.st-key-wil [data-testid="stButtonGroup"] button p {font-size: 14.77px; font-weight: 700; color: #0A3D4D;}
+.st-key-wil [data-testid="stButtonGroup"] button[aria-pressed="true"] {background: #0A6E80; border-color: #0A6E80;}
+.st-key-wil [data-testid="stButtonGroup"] button[aria-pressed="true"] p {color: #fff;}
+.st-key-wil_toggle button, .st-key-wil_reset button {padding: 0; min-height: 0;}
+.st-key-wil_toggle button p, .st-key-wil_reset button p, .st-key-wil_toggle button span {font-size: 12.24px; font-weight: 700; color: #0A3D4D;}
+.st-key-wil_reset button p {color: #0A6E80; text-decoration: underline;}
+.wil-ket {font-size: 11.5px; font-weight: 600; color: #0A3D4D; opacity: .8; padding-left: 2px;}
 [class*="st-key-rm_"] button {background: #0095AE; border: none; border-radius: 999px; padding: 2px 11px; min-height: 0; width: auto;}
 [class*="st-key-rm_"] button p {font-size: 14.77px; font-weight: 700; color: #fff;}
 .st-key-pop button {background: transparent; border: none; padding: 0; min-height: 0; justify-content: flex-start;}
@@ -97,20 +105,7 @@ if ADA_SIDEBAR:
 if pg.title in ("Market Overview", "Hotel Finder"):  # filter global, sinkron di dua halaman ini
     h = load()[0]
     lok = sorted(h.lokasi.unique())
-    S.setdefault("f_lokasi", list(lok))  # default: semua wilayah, supaya KPI awal = seluruh Bali
-
-    def toggle(r):
-        s = set(S.f_lokasi)
-        (s.add if S[f"w_{r}"] else s.discard)(r)
-        S.f_lokasi, S.w_all = [x for x in lok if x in s], len(s) == len(lok)
-
-    def hapus(r):
-        S.f_lokasi, S[f"w_{r}"], S.w_all = [x for x in S.f_lokasi if x != r], False, False
-
-    def semua():
-        S.f_lokasi = list(lok) if S.w_all else []
-        for r in lok:
-            S[f"w_{r}"] = S.w_all
+    S.setdefault("wil_pilih", [])   # wilayah yang dipilih (disimpan di luar widget supaya awet antarhalaman); kosong = semua wilayah
 
     harga = grid(bulat(h.harga_rp.min(), False) / 1e6, bulat(h.harga_rp.max(), True) / 1e6, [(1, .05), (3, .1), (10, .5), (1e9, 1)])
     rating = [x / 2 for x in range(math.floor(h.rating_skor.min()) * 2, 21)]
@@ -119,20 +114,33 @@ if pg.title in ("Market Overview", "Hotel Finder"):  # filter global, sinkron di
     with st.sidebar:
         st.html('<div class="fl">Wilayah</div>')
         with st.container(key="wil"):
-            n = berapa_chip(S.f_lokasi)
-            with st.container(horizontal=True, gap="small", wrap=True):
-                for r in S.f_lokasi[:n]:
-                    st.button(f"{r} ×", key=f"rm_{lok.index(r)}", on_click=hapus, args=(r,))
-                if n < len(S.f_lokasi):
-                    st.html(f'<span class="chip plus">+{len(S.f_lokasi) - n}</span>')
-            if not S.f_lokasi:
-                st.caption("Belum ada wilayah dipilih")
-            lain = len(lok) - len(S.f_lokasi)
-            with st.popover(f"{lain} wilayah lain" if lain else "Semua wilayah terpilih", width="stretch", key="pop"):
-                st.checkbox("Semua wilayah", value=len(S.f_lokasi) == len(lok), key="w_all", on_change=semua)
-                with st.container(height=280):
-                    for r in lok:
-                        st.checkbox(r, value=r in S.f_lokasi, key=f"w_{r}", on_change=toggle, args=(r,))
+            # chip wilayah: awalnya tidak ada yang aktif (= semua wilayah); klik untuk memilih, klik lagi untuk membatalkan.
+            # Yang tampil: 8 wilayah dengan hotel terbanyak; sisanya dibuka lewat "+N wilayah lainnya". Posisi chip tidak pernah berpindah.
+            S.setdefault("wil_buka", False)
+            populer = list(h.lokasi.value_counts().index[:8])
+            atas = populer
+            bawah = [x for x in lok if x not in atas]
+            n_bawah = sum(x in bawah for x in S.wil_pilih)   # pilihan yang tersembunyi saat daftar lainnya ditutup
+
+            def simpan(kunci, grup):   # ganti pilihan di satu grup chip, pilihan di grup lain (mungkin sedang tersembunyi) tetap
+                lain = [x for x in S.wil_pilih if x not in grup]
+                S.wil_pilih = [x for x in lok if x in set(S[kunci]) | set(lain)]
+
+            S["wil_a"] = [x for x in S.wil_pilih if x in atas]
+            st.pills("Wilayah", atas, selection_mode="multi", key="wil_a", on_change=simpan, args=("wil_a", atas), label_visibility="collapsed")
+            if bawah:
+                if S.wil_buka:
+                    S["wil_b"] = [x for x in S.wil_pilih if x in bawah]
+                    st.pills("Wilayah lainnya", bawah, selection_mode="multi", key="wil_b", on_change=simpan, args=("wil_b", bawah), label_visibility="collapsed")
+                st.button(("Sembunyikan" if S.wil_buka else f"+{len(bawah)} wilayah lainnya" + (f" ({n_bawah} dipilih)" if n_bawah else "")),
+                          key="wil_toggle", type="tertiary",
+                          icon=":material/expand_less:" if S.wil_buka else ":material/expand_more:",
+                          on_click=lambda: S.update(wil_buka=not S.wil_buka))
+            with st.container(horizontal=True, vertical_alignment="center", gap="small"):
+                st.html(f'<div class="wil-ket">{"Semua wilayah ditampilkan" if not S.wil_pilih else str(len(S.wil_pilih)) + " wilayah dipilih"}</div>', width="content")
+                if S.wil_pilih:
+                    st.button("Reset", key="wil_reset", type="tertiary", on_click=lambda: S.update(wil_pilih=[]))
+        S.f_lokasi = [x for x in lok if x in set(S.wil_pilih)] or list(lok)   # dipakai halaman lain; kosong = semua wilayah
         st.html('<div class="fl">Rentang Harga</div>')
         hg = st.select_slider("Rentang harga", harga, value=(harga[0], harga[-1]), format_func=fmt_rp, key="f_harga", label_visibility="collapsed")
         st.html(f'<div class="ends"><span>{fmt_rp(hg[0])}</span><span>{fmt_rp(hg[1])}</span></div>')
