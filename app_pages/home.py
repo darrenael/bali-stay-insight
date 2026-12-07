@@ -429,7 +429,7 @@ st.html("""
     const ctx = canvas.getContext("2d");
 
     const particles = [];
-    const particleCount = 500;
+    const particleCount = 1000;
     const groundStep = 2;
 
     let snowGround = [];
@@ -456,20 +456,15 @@ st.html("""
 
     // SESUAIKAN TUMPUKAN
     function resizeGround() {
-        const newLength = Math.ceil(width / groundStep) + 1;
+    const newLength = Math.ceil(width / groundStep) + 1;
 
-        if (snowGround.length === 0) {
-            snowGround = new Array(newLength).fill(0);
-            return;
-        }
+    // Pertahankan ketinggian salju yang sudah terbentuk
+    const currentLevel = snowGround.length > 0
+        ? snowGround[0]
+        : 0;
 
-        snowGround.length = newLength;
-
-        for (let i = 0; i < newLength; i++) {
-            if (snowGround[i] === undefined) {
-                snowGround[i] = 0;
-            }
-        }
+    // Seluruh permukaan memiliki tinggi yang sama
+    snowGround = new Array(newLength).fill(currentLevel);
     }
 
     // MEMBUAT BUTIR SALJU
@@ -486,28 +481,13 @@ st.html("""
 
     // MENAMBAHKAN SALJU KE TUMPUKAN
     function addSnowToGround(x, size) {
-        const i = Math.floor(x / groundStep);
 
-        if (i < 0 || i >= snowGround.length) return;
+    // Setiap salju yang mendarat menambah
+    // ketinggian secara merata di seluruh layar
+    const increase = size * 0.008;
 
-        // BAGIAN TENGAH
-        snowGround[i] += size * 1.4;
-
-        // BAGIAN SAMPING
-        for (let distance = 1; distance <= 3; distance++) {
-            const amount = distance === 1
-                ? size * 0.65
-                : distance === 2
-                    ? size * 0.3
-                    : size * 0.1;
-
-            if (i - distance >= 0) {
-                snowGround[i - distance] += amount;
-            }
-
-            if (i + distance < snowGround.length) {
-                snowGround[i + distance] += amount;
-            }
+    for (let i = 0; i < snowGround.length; i++) {
+        snowGround[i] += increase;
         }
     }
 
