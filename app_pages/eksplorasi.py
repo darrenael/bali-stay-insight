@@ -8,6 +8,7 @@ dec = lambda x, d=2: f"{x:.{d}f}".replace(".", ",")
 rpj = rp
 NAV = [("home", "app_pages/home.py", "Home"), ("eks", "app_pages/eksplorasi.py", "Market Overview"),
        ("det", "app_pages/detail.py", "Hotel Finder"), ("beh", "app_pages/behind.py", "Insights")]
+S = st.session_state
 FAS = {"Swimming Pool": "pool", "Private Pool": "private_pool", "Spa": "spa", "Gym": "gym", "Restoran": "restoran", "Bar": "bar"}
 
 # semua ukuran dalam vw: ukuran Figma (frame 1920) / 1920 * 100
@@ -48,6 +49,9 @@ st.html("""<style>
 .cta-tx {font-size: 1.04vw; color: #111;}
 .st-key-cta a {background: #0095AE; border-radius: .6vw; justify-content: center; padding: .8vw 0 !important;}
 .st-key-cta a p {color: #fff !important; font-size: 1.04vw !important; font-weight: 700;}
+.st-key-wt {gap: .4rem !important;}   /* "Warna titik:" menempel ke tombol Harga | Rating */
+.st-key-fas_hapus button p {font-size: clamp(11px, .85vw, 14px); color: #0A6E80; font-weight: 600;}
+[data-testid="stPlotlyChart"] .nsdrag, [data-testid="stPlotlyChart"] .ndrag, [data-testid="stPlotlyChart"] .sdrag {pointer-events: none !important;}   /* label faktor/wilayah tidak bisa ditarik naik-turun; zoom kotak tetap bisa */
 </style>""")
 
 v, total = filtered(), len(load()[0])
@@ -85,9 +89,9 @@ SEDIKIT = "Data terlalu sedikit untuk dibandingkan antarwilayah. Longgarkan filt
 v = v.assign(juta=v.harga_rp / 1e6)
 a, b = st.columns([1.5, 1], gap="small")
 with a.container(key="card_peta", height="stretch"):
-    kj, kw = st.columns([3, 2], vertical_alignment="center")
+    kj, kw = st.columns([3, 2], vertical_alignment="top")   # judul rata atas, sejajar dengan judul kartu distribusi di sebelahnya
     kj.html('<div class="ct">Peta Sebaran Hotel</div>')
-    with kw.container(horizontal=True, horizontal_alignment="right", vertical_alignment="center", gap="small"):
+    with kw.container(horizontal=True, horizontal_alignment="right", vertical_alignment="center", gap=None, key="wt"):
         st.html('<div class="ket" style="margin:0">Warna titik:</div>', width="content")
         ukur = st.segmented_control("Warna titik", ["Harga", "Rating"], default="Harga", label_visibility="collapsed")
     if ukur != "Rating":   # 5 kelas kuantil supaya beberapa vila mewah tidak membuat hotel lain sewarna semua
@@ -182,7 +186,15 @@ with c.container(key="card_kuartil", height="stretch"):
 with d.container(key="card_fasilitas", height="stretch"):
     st.html('<div class="ct">Cari Hotel Berdasarkan Fasilitas</div>')
     u = v
-    pilih = st.pills("Wajib ada", list(FAS), selection_mode="multi", label_visibility="collapsed") or []
+    # pilihan fasilitas disimpan di S.fas_pilih, dipakai bersama tabel Daftar Rekomendasi Hotel di Hotel Finder
+    S.setdefault("fas_pilih", [])
+    S["eks_fas"] = [x for x in S.fas_pilih if x in FAS]
+    with st.container(horizontal=True, vertical_alignment="center", gap="small", key="fas_bar"):
+        pilih = st.pills("Wajib ada", list(FAS), selection_mode="multi", label_visibility="collapsed", key="eks_fas",
+                         on_change=lambda: S.update(fas_pilih=list(S.eks_fas))) or []
+        if pilih:
+            st.button("Hapus pilihan", icon=":material/close:", key="fas_hapus", type="tertiary",
+                      on_click=lambda: S.update(fas_pilih=[]))
     for p in pilih:
         u = u[u[FAS[p]] == 1]
     if u.empty:
