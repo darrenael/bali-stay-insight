@@ -45,41 +45,40 @@ h, _ = load()
 M = json.load(open("data/model.json", encoding="utf-8"))
 
 st.html("""<style>
-@import url("https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL@24,500,1");
-.stApp {background: #FFEFE3 url("app/static/pasar.jpg") center / cover fixed no-repeat !important;}
-[data-testid="stAppViewContainer"], [data-testid="stMain"], [data-testid="stHeader"] {background: transparent !important;}
-.block-container, [data-testid="stMainBlockContainer"] {max-width: 100% !important; padding: 1.6vw 2.2vw 3vw 2.2vw !important;}
-
-.judul {font-size: 2.44vw; font-weight: 700; color: #1b1b1b; line-height: 1.15;}
 .sub {font-size: clamp(12px, .94vw, 16px); color: #55666e; margin-top: .2vw;}
-.st-key-ke_dash a {background: #0095AE; border-radius: 999px; justify-content: center; padding: .55vw 1.6vw !important;}
-.st-key-ke_dash a:hover {background: #0A6E80;}
+.st-key-ke_dash a {background: #0095AE; border-radius: 999px; justify-content: center; padding: .55vw 1.6vw !important;
+                   box-shadow: 0 6px 16px rgba(0,149,174,.20); transition: background-color .2s ease, transform .2s ease, box-shadow .2s ease;}
+.st-key-ke_dash a:hover {background: #0A6E80; transform: translateY(-2px); box-shadow: 0 8px 20px rgba(10,110,128,.25);}
+.st-key-ke_dash a:active {transform: scale(0.98) !important;}
 .st-key-ke_dash a p, .st-key-ke_dash a span {color: #fff !important; font-size: clamp(13px, 1.04vw, 18px) !important; font-weight: 700;}
 
-.kpis {display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: .8rem;}
-.kpi {position: relative; background: rgba(255,255,255,.7); border: .12vw solid rgba(255,255,255,.9); border-radius: 1vw; padding: .7rem 3.6rem .7rem 1rem;}
-.kl {font-size: clamp(11px, .9vw, 15px); font-weight: 600; color: #0A6E80; line-height: 1.2;}
-.kv {font-size: clamp(18px, 1.75vw, 29px); font-weight: 800; color: #1b1b1b; line-height: 1.1; white-space: nowrap; margin: .3rem 0;}
-.ks {font-size: clamp(10px, .83vw, 14px); color: #555; line-height: 1.2;}
-.ik {position: absolute; top: .7rem; right: .7rem; font-family: "Material Symbols Rounded"; font-size: 22px; color: #0095AE;
-     background: #DDF4F8; width: 2.4rem; height: 2.4rem; border-radius: 50%; display: flex; align-items: center; justify-content: center;}
-
-[class*="st-key-card"] {background: rgba(255,255,255,.55); border: .12vw solid rgba(255,255,255,.9); border-radius: 1.2vw; padding: 1.2vw 1.4vw;}
 .bk {display: grid; grid-template-columns: auto 1fr; column-gap: 1vw;}
 .bk .ic {width: clamp(34px, 2.6vw, 46px); height: clamp(34px, 2.6vw, 46px); border-radius: 50%; background: #0095AE; color: #fff;
-         display: flex; align-items: center; justify-content: center; font-family: "Material Symbols Rounded"; font-size: clamp(18px, 1.4vw, 24px);}
-.ct {font-size: clamp(14px, 1.2vw, 21px); font-weight: 700; color: #111; margin-bottom: .4vw;}
+         display: flex; align-items: center; justify-content: center; font-family: "Material Symbols Rounded"; font-size: clamp(18px, 1.4vw, 24px);
+         box-shadow: 0 4px 12px rgba(0,149,174,.20);}
+.ct-row {justify-content: flex-start; margin-bottom: .6rem;}
 .tx {font-size: clamp(12px, .94vw, 16px); color: #1b1b1b; line-height: 1.6;}
 ol.tj {margin: 0; padding-left: 1.2em;} ol.tj li {font-size: clamp(12px, .94vw, 16px); color: #1b1b1b; line-height: 1.55; margin-bottom: .35vw;}
 
-.info {display: grid; grid-template-columns: max-content 1fr; gap: .45vw 1.2vw; font-size: clamp(12px, .94vw, 16px); line-height: 1.4;}
-.info .k {font-weight: 700; color: #0A6E80;} .info .v {color: #1b1b1b;}
+.info {display: grid; grid-template-columns: max-content 1fr; gap: .45vw 1.2vw; font-size: clamp(12px, .94vw, 16px); line-height: 1.45;}
+.info .k {font-weight: 700; color: #0A6E80; padding-bottom: 4px; border-bottom: 1px solid rgba(10,61,77,.07);}
+.info .v {color: #1b1b1b; padding-bottom: 4px; border-bottom: 1px solid rgba(10,61,77,.07);}
 table.kol {width: 100%; border-collapse: collapse; font-size: clamp(11px, .85vw, 14px);}
 table.kol th {text-align: left; color: #0A6E80; font-weight: 700; padding: .4vw .6vw; border-bottom: .12vw solid #0095AE;}
-table.kol td {padding: .45vw .6vw; border-bottom: 1px solid rgba(0,0,0,.07); color: #1b1b1b; vertical-align: top; line-height: 1.4;}
+table.kol td {padding: .48vw .6vw; border-bottom: 1px solid rgba(0,0,0,.07); color: #1b1b1b; vertical-align: top; line-height: 1.4;}
 table.kol td:first-child {font-weight: 700; white-space: nowrap;}
-table.kol code {font-family: inherit; font-size: .95em; background: #DDF4F8; color: #0A6E80; border-radius: .3vw; padding: 0 .3vw;}
-.kc {font-size: clamp(11px, .85vw, 14px); color: #55666e; line-height: 1.45; margin-top: .6vw;}
+table.kol code {font-family: inherit; font-size: .92em; font-weight: 600; background: #E4F6FA; color: #0A6E80;
+                border: 1px solid rgba(0,149,174,.22); border-radius: 6px; padding: 1px 6px; display: inline-block; margin: 1px 2px 1px 0;}
+.kc {font-size: clamp(11px, .85vw, 14px); color: #55666e; line-height: 1.45; margin-top: .7vw;}
+
+@media (max-width: 640px) {
+    .st-key-ke_dash, .st-key-ke_dash a {width: 100% !important; padding: 10px 16px !important;}
+    .info {grid-template-columns: 1fr !important; gap: 2px !important;}
+    .info .k {border-bottom: none; padding-bottom: 0; margin-top: 6px;}
+    .info .v {padding-bottom: 6px;}
+    table.kol {display: block; overflow-x: auto; -webkit-overflow-scrolling: touch;}
+    table.kol td:first-child {white-space: normal;}
+}
 </style>""")
 
 # --- judul + tombol masuk dashboard
@@ -110,7 +109,7 @@ with b.container(key="card_tujuan", height="stretch"):
 
 # --- data overview
 with st.container(key="card_data"):
-    st.html('<div class="ct">Data Overview</div>')
+    st.html('<div class="ct-row"><span class="ct-ico">table_chart</span><span class="ct">Data Overview</span></div>')
     c, d = st.columns([1, 1.9], gap="large")
     c.html('<div class="info">' + "".join(f'<div class="k">{k}</div><div class="v">{v}</div>' for k, v in INFO_DATA) + "</div>"
            '<div class="kc">Rincian pembersihan data dan kondisi data '
