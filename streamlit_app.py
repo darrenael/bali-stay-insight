@@ -202,8 +202,6 @@ input, textarea {
     to   {opacity: 1; translate: 0 0;}
 }
 
-[data-testid="stMain"] [class*="st-key-nav_"] a {border-radius: 999px !important; padding: .55vw 0 !important;}
-[data-testid="stMain"] [class*="st-key-nav_"] a p {line-height: 2 !important;}
 
 [data-testid="stMainBlockContainer"] > div > [data-testid="stVerticalBlock"] > *,
 [data-testid="stMainBlockContainer"] > [data-testid="stVerticalBlock"] > * {
@@ -224,7 +222,6 @@ input, textarea {
 [data-testid="stMainBlockContainer"] {
     transition: opacity .16s ease-out, translate .16s ease-out;
 }
-[data-testid="stMain"] [data-testid="stMainBlockContainer"] {padding-top: .7vw !important;}   /* jarak atas halaman lebih rapat, berlaku di semua page */
 
 .keluar [data-testid="stMainBlockContainer"] {
     opacity: 0;
