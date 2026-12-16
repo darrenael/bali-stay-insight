@@ -4,7 +4,7 @@
 [data-testid="stAppViewContainer"], [data-testid="stMain"] {background: transparent !important;}
 [data-testid="stHeader"] {background: transparent !important; pointer-events: none !important; height: 2.8rem !important;}
 [data-testid="stHeader"] button, [data-testid="stHeader"] a {pointer-events: auto !important;}
-.block-container, [data-testid="stMainBlockContainer"] {max-width: 100% !important; padding: clamp(10px, .8vw, 16px) 2.2vw 3vw 2.2vw !important;}
+.block-container, [data-testid="stMainBlockContainer"] {max-width: 100% !important; padding: clamp(44px, 2.8vw, 54px) 2.2vw 3vw 2.2vw !important;}
 [data-testid="stMainBlockContainer"] [data-testid="stElementContainer"]:has(style):not(:has(div:not([data-testid="stHtml"]), p, h1, h2, h3, span, a, button, img, svg, iframe, ul, ol, table, input)) {display: none !important;}
 
 /* Header & Navigasi Atas */
@@ -16,6 +16,7 @@
     display: flex !important;
     align-items: center !important;
     justify-content: center !important;
+    position: relative; z-index: 10;
     min-height: clamp(38px, 3.1vw, 50px) !important;
     background: rgba(255,255,255,.88);
     backdrop-filter: blur(8px);
