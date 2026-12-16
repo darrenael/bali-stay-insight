@@ -172,10 +172,14 @@
                 initializeSnow();
             }
             started = true;
-            if (animationId === null && !document.hidden) {
+            lastStepTime = performance.now();
+            if (document.hidden) {
+                startBackgroundLoop();
+            } else if (animationId === null) {
                 animate();
             }
         } else {
+            stopBackgroundLoop();
             if (animationId !== null) {
                 cancelAnimationFrame(animationId);
                 animationId = null;
@@ -822,15 +826,46 @@
     }
 
     // ANIMASI UTAMA
-    function animate() {
-        if (removed || document.hidden || !snowEnabled) {
-            animationId = null;
-            return;
-        }
+    let bgInterval = null;
+    let lastStepTime = performance.now();
 
-        bgCtx.clearRect(0, 0, width, height);
-        teamCtx.clearRect(0, 0, width, height);
-        cardsCtx.clearRect(0, 0, width, height);
+    function stopBackgroundLoop() {
+        if (bgInterval !== null) {
+            clearInterval(bgInterval);
+            bgInterval = null;
+        }
+    }
+
+    function catchUpBackgroundSteps(maxFrames) {
+        const now = performance.now();
+        const elapsedMs = now - lastStepTime;
+        const frames = Math.min(maxFrames, Math.floor(elapsedMs / (1000 / 60)));
+        if (frames > 0) {
+            for (let f = 0; f < frames; f++) {
+                stepPhysics(false);
+            }
+            lastStepTime = now;
+        }
+    }
+
+    function startBackgroundLoop() {
+        if (bgInterval !== null || removed || !started || !snowEnabled) return;
+        lastStepTime = performance.now();
+        bgInterval = setInterval(() => {
+            if (removed || !snowEnabled || !document.hidden) {
+                stopBackgroundLoop();
+                return;
+            }
+            catchUpBackgroundSteps(90);
+        }, 1000);
+    }
+
+    function stepPhysics(doDraw) {
+        if (doDraw) {
+            bgCtx.clearRect(0, 0, width, height);
+            teamCtx.clearRect(0, 0, width, height);
+            cardsCtx.clearRect(0, 0, width, height);
+        }
 
         const { scrollY, docHeight } = getDocumentMetrics();
         const teamBox = getTeamBoxRect(scrollY);
@@ -874,7 +909,7 @@
                 }
             }
 
-            if (!landed) {
+            if (doDraw && !landed) {
                 const viewY = snow.y - scrollY;
                 if (viewY + snow.size >= -10 && viewY - snow.size <= height + 10) {
                     bgCtx.beginPath();
@@ -925,7 +960,7 @@
                 }
             }
 
-            if (!landed) {
+            if (doDraw && !landed) {
                 const viewY = snow.y - scrollY;
                 if (viewY + snow.size >= -10 && viewY - snow.size <= height + 10) {
                     teamCtx.beginPath();
@@ -982,7 +1017,7 @@
                 }
             }
 
-            if (!landed) {
+            if (doDraw && !landed) {
                 const viewY = snow.y - scrollY;
                 if (viewY + snow.size >= -12 && viewY - snow.size <= height + 12) {
                     drawSnowflakeCrystal(
@@ -1019,6 +1054,7 @@
                 continue;
             }
 
+            if (doDraw) {
             const viewY = p.y - scrollY;
             if (viewY + p.size >= -12 && viewY - p.size <= height + 12) {
                 const targetCtx = p.layer === "card" ? cardsCtx : teamCtx;
@@ -1026,6 +1062,7 @@
                 targetCtx.arc(p.x, viewY, p.size, 0, Math.PI * 2);
                 targetCtx.fillStyle = `rgba(255,255,255,${p.opacity})`;
                 targetCtx.fill();
+            }
             }
         }
 
@@ -1043,20 +1080,30 @@
             }
         });
 
-        drawBgGround(scrollY, docHeight);
-        drawBoxGround(teamCtx, teamGround, teamBox, scrollY, TEAM_CONFIG.groundStep);
-        cardBoxes.forEach((box, idx) => {
-            if (cardStates[idx]) {
-                drawBoxGround(
-                    cardsCtx,
-                    cardStates[idx].ground,
-                    box,
-                    scrollY,
-                    CARD_CONFIG.groundStep
-                );
-            }
-        });
+        if (doDraw) {
+            drawBgGround(scrollY, docHeight);
+            drawBoxGround(teamCtx, teamGround, teamBox, scrollY, TEAM_CONFIG.groundStep);
+            cardBoxes.forEach((box, idx) => {
+                if (cardStates[idx]) {
+                    drawBoxGround(
+                        cardsCtx,
+                        cardStates[idx].ground,
+                        box,
+                        scrollY,
+                        CARD_CONFIG.groundStep
+                    );
+                }
+            });
+        }
+    }
 
+    function animate() {
+        if (removed || document.hidden || !snowEnabled) {
+            animationId = null;
+            return;
+        }
+        lastStepTime = performance.now();
+        stepPhysics(true);
         animationId = requestAnimationFrame(animate);
     }
 
@@ -1068,7 +1115,12 @@
         if (!initialized) {
             initializeSnow();
         }
-        animate();
+        lastStepTime = performance.now();
+        if (document.hidden) {
+            startBackgroundLoop();
+        } else {
+            animate();
+        }
     }
 
     // TAB TIDAK AKTIF
@@ -1078,8 +1130,15 @@
                 cancelAnimationFrame(animationId);
                 animationId = null;
             }
-        } else if (started && snowEnabled && animationId === null && !removed) {
-            animate();
+            startBackgroundLoop();
+        } else {
+            stopBackgroundLoop();
+            if (started && snowEnabled && !removed) {
+                catchUpBackgroundSteps(600);
+                if (animationId === null) {
+                    animate();
+                }
+            }
         }
     }
 
@@ -1089,6 +1148,7 @@
 
         removed = true;
         clearTimeout(startTimer);
+        stopBackgroundLoop();
 
         if (animationId !== null) {
             cancelAnimationFrame(animationId);

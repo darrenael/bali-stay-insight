@@ -187,6 +187,7 @@ if ADA_SIDEBAR:  # bagian bawah sidebar, sama di semua halaman: tombol About (at
 KARTU = ['[class*="st-key-card"]', '[class*="st-key-kartu"]', ".spek", ".bawah-kotak", ".kpi", ".mini", ".lk"]
 st.html("""<style>
 .stApp {transition: background-color .3s ease;}
+[data-testid="stMainBlockContainer"] [data-testid="stElementContainer"]:has(style):not(:has(div:not([data-testid="stHtml"]), p, h1, h2, h3, span, a, button, img, svg, iframe, ul, ol, table, input)) {display: none !important;}
 html, body, .stApp, [data-testid="stAppViewContainer"], [data-testid="stMain"], [data-testid="stSidebar"] {
     cursor: url("app/static/pesawat.svg") 10 2, auto !important;
 }
