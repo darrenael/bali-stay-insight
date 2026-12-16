@@ -34,7 +34,7 @@ SB_CSS = """<style>
 .ends {display: flex; justify-content: space-between; font-size: 12.24px; font-weight: 700; color: #0A3D4D; margin-top: -13px;}
 .chip.plus {display: inline-block; font-size: 14.77px; font-weight: 700; color: #0A3D4D; border: 1px solid #0095AE; border-radius: 999px; padding: 2px 11px;}
 .st-key-wil {background: rgba(255,255,255,.78); border: 1px solid rgba(0,149,174,.18); border-radius: 14px; padding: 12px 12px 8px; gap: 6px; box-shadow: 0 4px 16px rgba(10,61,77,.04);}
-.st-key-wil [data-testid="stButtonGroup"] button {background: rgba(230,248,252,.78); border: 1px solid rgba(0,149,174,.45); border-radius: 999px; min-height: 0; padding: 2px 11px; transition: background-color .18s ease, transform .18s ease;}
+.st-key-wil [data-testid="stButtonGroup"] button {background: rgba(230,248,252,.78); border: 1px solid rgba(0,149,174,.45); border-radius: 999px; min-height: 0; padding: 2px 11px; transition: background-color .35s ease, transform .55s cubic-bezier(0.16, 1, 0.3, 1);}
 .st-key-wil [data-testid="stButtonGroup"] button:hover {background: #D4F2F9; transform: translateY(-1px);}
 .st-key-wil [data-testid="stButtonGroup"] button p {font-size: 14.77px; font-weight: 700; color: #0A3D4D;}
 .st-key-wil [data-testid="stButtonGroup"] button[aria-pressed="true"] {background: #0095AE; border-color: #0095AE;}
@@ -52,7 +52,7 @@ SB_CSS = """<style>
 [data-testid="stSidebar"] [data-testid="stSlider"] {margin-top: -8px;}
 [data-testid="stPopoverBody"] label p {font-weight: 700;}
 .st-key-sb_nav {margin-top: 14px;}
-.st-key-sb_nav a {background: #0095AE; border-radius: 999px; justify-content: center; padding: 6px 0; transition: background-color .2s ease, transform .2s ease;}
+.st-key-sb_nav a {background: #0095AE; border-radius: 999px; justify-content: center; padding: 6px 0; transition: background-color .35s ease, transform .55s cubic-bezier(0.16, 1, 0.3, 1);}
 .st-key-sb_nav a:hover {background: #0A6E80; transform: translateY(-1px);}
 .st-key-sb_nav a:active {transform: scale(0.98) !important;}
 .st-key-sb_nav a p, .st-key-sb_nav a span {color: #fff !important; font-size: 14.77px; font-weight: 700;}
@@ -206,7 +206,7 @@ input, textarea {
 
 [data-testid="stMainBlockContainer"] > div > [data-testid="stVerticalBlock"] > *,
 [data-testid="stMainBlockContainer"] > [data-testid="stVerticalBlock"] > * {
-    animation: muncul .38s cubic-bezier(.22, 1, .36, 1) backwards;
+    animation: muncul .75s cubic-bezier(0.16, 1, 0.3, 1) backwards;
 }
 [data-testid="stMainBlockContainer"] > div > [data-testid="stVerticalBlock"] > *:nth-child(n+3),
 [data-testid="stMainBlockContainer"] > [data-testid="stVerticalBlock"] > *:nth-child(n+3) {animation-delay: .05s;}
@@ -214,7 +214,7 @@ input, textarea {
 [data-testid="stMainBlockContainer"] > [data-testid="stVerticalBlock"] > *:nth-child(n+5) {animation-delay: .10s;}
 
 [data-testid="stMainBlockContainer"] [data-testid="stColumn"] {
-    animation: muncul .38s cubic-bezier(.22, 1, .36, 1) backwards;
+    animation: muncul .75s cubic-bezier(0.16, 1, 0.3, 1) backwards;
 }
 [data-testid="stMainBlockContainer"] [data-testid="stColumn"]:nth-child(2) {animation-delay: .06s;}
 [data-testid="stMainBlockContainer"] [data-testid="stColumn"]:nth-child(3) {animation-delay: .12s;}
@@ -229,8 +229,14 @@ input, textarea {
     translate: 0 -6px;
 }
 
-KARTU {transition: transform .25s ease, box-shadow .25s ease;}
-KARTU:hover {transform: translateY(-4px); box-shadow: 0 10px 24px rgba(10,110,128,.12);}
+KARTU {
+    will-change: transform;
+    transition: transform 1s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 1s cubic-bezier(0.16, 1, 0.3, 1), background-color .45s ease, border-color .45s ease !important;
+}
+KARTU:hover {
+    transform: translateY(-6px) !important;
+    box-shadow: 0 16px 36px rgba(10,110,128,.12) !important;
+}
 
 [data-stale="true"] {opacity: 1 !important; transition: none !important;}
 [data-testid="stStatusWidget"] {visibility: hidden;}

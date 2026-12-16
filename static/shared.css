@@ -2,9 +2,9 @@
 
 .stApp {background: #FFEFE3 url("app/static/pasar.jpg") center / cover fixed no-repeat !important;}
 [data-testid="stAppViewContainer"], [data-testid="stMain"] {background: transparent !important;}
-[data-testid="stHeader"] {background: transparent !important; pointer-events: none !important; height: 2.8rem !important;}
-[data-testid="stHeader"] button, [data-testid="stHeader"] a {pointer-events: auto !important;}
-.block-container, [data-testid="stMainBlockContainer"] {max-width: 100% !important; padding: clamp(44px, 2.8vw, 54px) 2.2vw 3vw 2.2vw !important;}
+[data-testid="stHeader"], [data-testid="stToolbar"] {background: transparent !important; pointer-events: none !important;}
+[data-testid="stHeader"] button, [data-testid="stHeader"] a, [data-testid="stToolbar"] button, [data-testid="stToolbar"] a {pointer-events: auto !important;}
+.block-container, [data-testid="stMainBlockContainer"] {max-width: 100% !important; padding: clamp(52px, 3.3vw, 62px) 2.2vw 3vw 2.2vw !important;}
 [data-testid="stMainBlockContainer"] [data-testid="stElementContainer"]:has(style):not(:has(div:not([data-testid="stHtml"]), p, h1, h2, h3, span, a, button, img, svg, iframe, ul, ol, table, input)) {display: none !important;}
 
 /* Header & Navigasi Atas */
@@ -24,7 +24,7 @@
     border-radius: 999px !important;
     padding: 0 12px !important;
     box-shadow: 0 4px 14px rgba(0,0,0,.04);
-    transition: background-color .2s ease, transform .2s ease, box-shadow .2s ease;
+    transition: background-color .35s ease, transform .7s cubic-bezier(0.16, 1, 0.3, 1), box-shadow .7s cubic-bezier(0.16, 1, 0.3, 1);
 }
 [class*="st-key-nav_"] a:hover {background: #E6F8FC !important; transform: translateY(-2px); box-shadow: 0 6px 18px rgba(10,110,128,.10);}
 [class*="st-key-nav_"] a:active {transform: scale(0.98) !important;}
@@ -32,6 +32,20 @@
 [class*="st-key-nav_"] a p {font-size: clamp(12px, 1.04vw, 18px) !important; font-weight: 600; color: #111; margin: 0 !important; line-height: 1.2 !important;}
 
 /* Kartu Glassmorphism & Header Kartu */
+[class*="st-key-card"],
+.kpi,
+.mini,
+.lk {
+    transition: transform 1s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 1s cubic-bezier(0.16, 1, 0.3, 1), background-color .45s ease, border-color .45s ease !important;
+    will-change: transform;
+}
+[class*="st-key-card"]:hover,
+.kpi:hover,
+.mini:hover,
+.lk:hover {
+    transform: translateY(-6px) !important;
+    box-shadow: 0 16px 36px rgba(10,110,128,.12) !important;
+}
 [class*="st-key-card"] {
     background: rgba(255,255,255,.58);
     backdrop-filter: blur(12px);
@@ -98,7 +112,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    transition: transform .22s ease;
+    transition: transform .65s cubic-bezier(0.16, 1, 0.3, 1);
 }
 .kpi:hover .ik {transform: scale(1.08);}
 
@@ -153,7 +167,7 @@
     border-radius: 999px !important;
     padding: 8px 22px !important;
     box-shadow: 0 6px 16px rgba(0,149,174,.22);
-    transition: background-color .2s ease, transform .2s ease;
+    transition: background-color .3s ease, transform .55s cubic-bezier(0.16, 1, 0.3, 1), box-shadow .55s cubic-bezier(0.16, 1, 0.3, 1);
 }
 .st-key-empty_reset button:hover {background: #0A6E80 !important; transform: translateY(-2px);}
 .st-key-empty_reset button:active {transform: scale(0.98) !important;}
@@ -182,7 +196,7 @@
     opacity: 0;
     pointer-events: none;
     transform: translateY(8px);
-    transition: opacity .22s ease, transform .22s ease, background-color .2s ease;
+    transition: opacity .35s ease, transform .55s cubic-bezier(0.16, 1, 0.3, 1), background-color .3s ease;
 }
 #bsi-top-btn.tampil {
     opacity: 1;

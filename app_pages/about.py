@@ -47,7 +47,7 @@ M = json.load(open("data/model.json", encoding="utf-8"))
 st.html("""<style>
 .sub {font-size: clamp(12px, .94vw, 16px); color: #55666e; margin-top: .2vw;}
 .st-key-ke_dash a {background: #0095AE; border-radius: 999px; justify-content: center; padding: .55vw 1.6vw !important;
-                   box-shadow: 0 6px 16px rgba(0,149,174,.20); transition: background-color .2s ease, transform .2s ease, box-shadow .2s ease;}
+                   box-shadow: 0 6px 16px rgba(0,149,174,.20); transition: background-color .35s ease, transform .65s cubic-bezier(0.16, 1, 0.3, 1), box-shadow .65s cubic-bezier(0.16, 1, 0.3, 1);}
 .st-key-ke_dash a:hover {background: #0A6E80; transform: translateY(-2px); box-shadow: 0 8px 20px rgba(10,110,128,.25);}
 .st-key-ke_dash a:active {transform: scale(0.98) !important;}
 .st-key-ke_dash a p, .st-key-ke_dash a span {color: #fff !important; font-size: clamp(13px, 1.04vw, 18px) !important; font-weight: 700;}

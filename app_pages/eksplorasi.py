@@ -38,7 +38,7 @@ st.html("""<style>
 .st-key-cta [data-testid="stElementContainer"], .st-key-cta [data-testid="stPageLink"], .st-key-cta a {width: 100% !important;}
 .cta-tx {font-size: clamp(13px, 1.04vw, 18px); color: #111;}
 .st-key-cta a {background: #0095AE; border-radius: clamp(8px, .6vw, 12px); justify-content: center; padding: .8vw 0 !important;
-               transition: background-color .2s ease, transform .2s ease;}
+               transition: background-color .35s ease, transform .65s cubic-bezier(0.16, 1, 0.3, 1), box-shadow .65s cubic-bezier(0.16, 1, 0.3, 1);}
 .st-key-cta a:hover {background: #0A6E80 !important; transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0,149,174,.25);}
 .st-key-cta a:active {transform: scale(0.98) !important;}
 .st-key-cta a p {color: #fff !important; font-size: clamp(13px, 1.04vw, 18px) !important; font-weight: 700;}

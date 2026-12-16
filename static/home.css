@@ -19,7 +19,7 @@
 .block-container,
 [data-testid="stMainBlockContainer"] {
     max-width: 100% !important;
-    padding: 3.5vw 3.6vw 4.8rem 4vw !important;
+    padding: 1.8vw 3.6vw 4.8rem 4vw !important;
 }
 
 [data-testid="stMainBlockContainer"] {
@@ -187,7 +187,7 @@
     padding: .8vw 0 !important;
     min-height: 0 !important;
     margin-top: 0;
-    transition: background-color .2s ease;
+    transition: background-color .35s ease, transform .55s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 [class*="st-key-kartu"] a:hover {
@@ -284,8 +284,8 @@
 .tim .ft img {width: 100%; height: 100%; object-fit: cover;}
 .tim .nm {font-size: clamp(12px, 1vw, 17px); font-weight: 800; color: #111; line-height: 1.25;}
 .tim .nim {font-size: clamp(10px, .8vw, 13px); color: #0A6E80; font-weight: 700; margin-top: .25vw;}
-.st-key-ke_about a {background: #7AE0EE; border-radius: 999px; padding: .55vw 1.6vw !important;}
-.st-key-ke_about a:hover {background: #3DD5EA;}
+.st-key-ke_about a {background: #7AE0EE; border-radius: 999px; padding: .55vw 1.6vw !important; transition: background-color .35s ease, transform .55s cubic-bezier(0.16, 1, 0.3, 1);}
+.st-key-ke_about a:hover {background: #3DD5EA; transform: translateY(-2px);}
 .st-key-ke_about a p, .st-key-ke_about a span {color: #111 !important; font-weight: 700; font-size: clamp(13px, 1.1vw, 19px) !important;}
 
 [data-testid="stMain"] {
@@ -297,19 +297,23 @@
     content: none !important;
 }
 .st-key-tim,
-[class*="st-key-kartu"] {
-    transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease !important;
+[class*="st-key-kartu"],
+.spek,
+.bawah-kotak {
+    transition: transform 1s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 1s cubic-bezier(0.16, 1, 0.3, 1) !important;
     will-change: transform;
 }
 .st-key-tim:hover,
-[class*="st-key-kartu"]:hover {
+[class*="st-key-kartu"]:hover,
+.spek:hover,
+.bawah-kotak:hover {
     transform: translateY(-6px) !important;
     box-shadow: 0 16px 36px rgba(0,0,0,.10) !important;
 }
 
 /* Micro-interaction foto anggota tim */
 .tim .ft {
-    transition: transform 0.22s ease, box-shadow 0.22s ease;
+    transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.65s cubic-bezier(0.16, 1, 0.3, 1);
 }
 .tim > div:hover .ft {
     transform: scale(1.06);
@@ -328,13 +332,13 @@
     }
 }
 .logo1, .sub, .isi, .spek {
-    animation: fadeUpIn 0.45s ease-out both;
+    animation: fadeUpIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 [class*="st-key-kartu"] {
-    animation: fadeUpIn 0.45s ease-out 0.08s both;
+    animation: fadeUpIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.08s both;
 }
 .st-key-tim {
-    animation: fadeUpIn 0.45s ease-out 0.16s both;
+    animation: fadeUpIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.16s both;
 }
 
 /* Responsif tablet & HP */

@@ -121,8 +121,8 @@ st.html("""<style>
 .lk {position: relative; display: flex; flex-direction: column; gap: .35vw;
      background: rgba(255,255,255,.78); border: .12vw solid rgba(255,255,255,.95); border-radius: clamp(12px, 1vw, 18px);
      padding: clamp(12px, .9vw, 16px) clamp(12px, 1vw, 18px); box-shadow: 0 4px 14px rgba(0,0,0,.04);
-     transition: transform .2s ease, border-color .2s ease, background-color .2s ease, box-shadow .2s ease; cursor: pointer; user-select: none;}
-.lk:hover {transform: translateY(-3px); border-color: #3DD5EA; background: rgba(230,248,252,.92); box-shadow: 0 8px 20px rgba(10,110,128,.08);}
+     transition: transform 1s cubic-bezier(0.16, 1, 0.3, 1), border-color .45s ease, background-color .45s ease, box-shadow 1s cubic-bezier(0.16, 1, 0.3, 1); cursor: pointer; user-select: none;}
+.lk:hover {transform: translateY(-6px); border-color: #3DD5EA; background: rgba(230,248,252,.92); box-shadow: 0 16px 36px rgba(10,110,128,.12);}
 .lk:not(:last-child)::after {content: "→"; position: absolute; right: -1.25vw; top: 50%; transform: translateY(-50%);
      font-size: clamp(13px, 1.1vw, 20px); font-weight: 800; color: #0095AE; line-height: 1;}
 .lk .no {width: clamp(24px, 1.9vw, 34px); height: clamp(24px, 1.9vw, 34px); border-radius: 50%; background: #0095AE; color: #fff;
@@ -158,7 +158,7 @@ st.html("""<style>
 
 [class*="st-key-tab_"] button {background: rgba(255,255,255,.78); border: .12vw solid rgba(255,255,255,.95);
                                border-radius: clamp(10px, .8vw, 14px); padding: .65vw 0; min-height: 0;
-                               box-shadow: 0 4px 12px rgba(0,0,0,.04); transition: all .2s ease;}
+                               box-shadow: 0 4px 12px rgba(0,0,0,.04); transition: transform .55s cubic-bezier(0.16, 1, 0.3, 1), background-color .35s ease, border-color .35s ease, box-shadow .55s cubic-bezier(0.16, 1, 0.3, 1);}
 [class*="st-key-tab_"] button:hover {background: #E6F8FC; border-color: #7AE0EE; transform: translateY(-1px);}
 [class*="st-key-tab_"] button:active {transform: scale(0.98) !important;}
 [class*="st-key-tab_"] button p {font-size: clamp(13px, 1.04vw, 18px); font-weight: 600; color: #111;}

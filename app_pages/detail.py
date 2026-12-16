@@ -101,7 +101,7 @@ st.html("""<style>
 .st-key-btnbook {display: flex; align-items: flex-end;}
 .st-key-btnbook a {background: #0095AE; border: none; border-radius: clamp(8px, .6vw, 12px); padding: .65vw 1.5vw !important; min-height: 0 !important;
                    white-space: nowrap; gap: .5vw; width: max-content !important; min-width: max-content;
-                   transition: background-color .2s ease, transform .2s ease, box-shadow .2s ease;}
+                   transition: background-color .35s ease, transform .65s cubic-bezier(0.16, 1, 0.3, 1), box-shadow .65s cubic-bezier(0.16, 1, 0.3, 1);}
 .st-key-btnbook a:hover {background: #0A6E80 !important; transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,149,174,.24);}
 .st-key-btnbook a:active {transform: scale(0.98) !important;}
 .st-key-btnbook a p {color: #fff !important; font-size: clamp(12px, .94vw, 16px) !important; font-weight: 700; line-height: 1.2 !important;}
@@ -109,7 +109,7 @@ st.html("""<style>
 
 [class*="st-key-sim_"] button {justify-content: flex-start; background: rgba(255,255,255,.76); backdrop-filter: blur(8px);
                                 border: .12vw solid rgba(255,255,255,.92); border-radius: clamp(10px, .9vw, 16px);
-                                padding: .55vw .95vw; min-height: 0; box-shadow: 0 4px 12px rgba(0,0,0,.04); transition: all .2s ease;}
+                                padding: .55vw .95vw; min-height: 0; box-shadow: 0 4px 12px rgba(0,0,0,.04); transition: transform .65s cubic-bezier(0.16, 1, 0.3, 1), background-color .35s ease, border-color .35s ease, box-shadow .65s cubic-bezier(0.16, 1, 0.3, 1);}
 [class*="st-key-sim_"] button div {justify-content: flex-start !important;}
 [class*="st-key-sim_"] button p {font-size: clamp(12px, .94vw, 16px); text-align: left; color: #111;}
 [class*="st-key-sim_"] button:hover {border-color: #3DD5EA; background: rgba(230,248,252,.90); transform: translateY(-2px); box-shadow: 0 6px 16px rgba(10,110,128,.09);}
